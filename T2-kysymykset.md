@@ -439,10 +439,13 @@ Vrt. 53008 (sama kuva) ja 53033 (rinnakkaispiiri).
 - ❌ b) vastuksen R yli oleva jännite nousee kohti arvoa U
 - ✅ c) kondensaattorin C läpi kulkeva virta on aluksi suuri
 - ✅ d) kondensaattorin C yli vaikuttava jännite kasvaa eksponentiaalisesti arvoon U
+- ❌ e) vastukseen R integroituu jännite
 
-**Perustelu:** Kuvan 3-1b piirissä C on sarjassa ja R rinnalla. Tyhjä kondensaattori on hetkellisesti kuin oikosulku, joten koko jännite on aluksi R:n yli, ja virta on U / R eli suuri. Kondensaattorin varautuessa sen jännite kasvaa eksponentiaalisesti kohti U:ta, jolloin R:n jännite ja virta laskevat kohti nollaa.
+**Perustelu:** Kuvan 3-1b piirissä C on sarjassa ja R rinnalla. Tyhjä kondensaattori on hetkellisesti kuin oikosulku, joten koko jännite on aluksi R:n yli, ja virta on U / R eli suuri. Kondensaattorin varautuessa sen jännite kasvaa eksponentiaalisesti kohti U:ta, jolloin R:n jännite ja virta laskevat kohti nollaa. CR-piirissä R:n yli otettu jännite on derivoiva; integroituva jännite saadaan C:n yli (RC-integraattori).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 17.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 46.). Vaihtoehto e lisätty.
 
 ### 53015. Kuvan 3-9 suuritehoisessa vahvistimessa
 - ❌ a) piiri 1 sovittaa transistorin kantapiirin edeltävän kideoskillaattorin suureen lähtöimpedanssiin
@@ -1178,6 +1181,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
 
+### 55020. SSB-signaalin vahvistamiseen voidaan käyttää vahvistinastetta, joka toimii
+- ✅ a) lineaarisesti
+- ✅ b) A-luokassa
+- ✅ c) AB-luokassa
+- ❌ d) C-luokassa
+
+**Perustelu:** SSB:n amplitudi vaihtelee puheen mukana, joten vahvistimen on oltava lineaarinen. A-, AB- ja B-luokan vahvistimet käyvät (ks. 55012 ja 55053). C-luokka on epälineaarinen ja säröyttäisi signaalin. Se sopii vain vakioamplitudisille lähetteille, kuten CW:lle ja FM:lle (vrt. 55050).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 46.).
+
 ### 55021. Kuvassa 5-12 nähdään tavallinen suihkutetrodia käyttävä putkipääteaste. Kaunis, klikitön avainnus 100 watin putkilähettimeen saadaan helposti aikaan
 - ✅ a) sijoittamalla sähkötysavain ohjaushilan piiriin
 - ❌ b) katkomalla katodivirtaa
@@ -1625,6 +1638,16 @@ Tämä on syy siihen, että 80 m:llä käytetään LSB:tä ja 20 m:llä USB:tä.
 **Perustelu:** Balansoitu sekoitin kumoaa tulosignaalit ja osan sekoitustuloksista, jolloin lähtöön jää vähemmän ei-toivottuja taajuuksia (vrt. balanssimodulaattori 55025 ja 55063). Avaimen mukaan sivukaistasuodatin, piisuodattimen kaventaminen ja pääteasteen lineaarisuus eivät ole vastaus juuri sekoitustuloksiin.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 23.).
+
+### 55068. Rakennat lineaarisen päätevahvistimen, jonka hyötysuhde on 50%. Kollektorijännitelähde antaa kuormitettuna 50 V tasajännitteen. Kuinka suuri saa olla transistorin kollektorivirta, jotta määräysten mukaista 1500 W lähtötehoa sähkötyksellä ei ylitettäisi ?
+- ❌ a) 120 A
+- ❌ b) 30 A
+- ✅ c) 60 A
+- ❌ d) 10000 mA
+
+**Perustelu:** Ottoteho saa olla 1500 W / 0,5 = 3000 W, joten virta on I = 3000 W / 50 V = 60 A. Vrt. putkiversio 55016 (3000 V → 1 A).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 46.).
 
 ## 56000 Antennit ja syöttöjohdot
 
@@ -2457,10 +2480,13 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ✅ b) avaruusrakettien ionisaatiovanoista heijastumalla
 - ✅ c) ionosfäärin E-kerroksesta heijastumalla
 - ❌ d) pilviheijastusta apuna käyttäen
+- ✅ e) signaalien heijastuessa lentokoneesta
 
-**Perustelu:** Sporadinen E-kerros heijastaa 50 MHz:ä ja joskus 144 MHz:ä (ks. 57004). Myös ionisoituneet vanat, kuten meteorien ja rakettien vanat, voivat heijastaa VHF-signaaleja. Korkeat paikat pidentävät näköyhteyttä mutta eivät vie signaalia horisontin taakse. Pilvet eivät heijasta VHF:ää.
+**Perustelu:** Sporadinen E-kerros heijastaa 50 MHz:ä ja joskus 144 MHz:ä (ks. 57004). Myös ionisoituneet vanat, kuten meteorien ja rakettien vanat, voivat heijastaa VHF-signaaleja. Korkeat paikat pidentävät näköyhteyttä mutta eivät vie signaalia horisontin taakse. Pilvet eivät heijasta VHF:ää. Myös lentokoneet heijastavat VHF-signaaleja (aircraft scatter), mikä mahdollistaa lyhytkestoisia yhteyksiä horisontin taakse.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 40.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 46.). Vaihtoehto e lisätty.
 
 ### 57023. Työskenneltäessä revontuliheijastusta apuna käyttäen
 - ❌ a) tarvitaan aina suuri esimerkiksi 150 W säteilyteho ja nelikkoantenni
@@ -3118,7 +3144,11 @@ Huom.: Vrt. 59016, jossa häiriön aiheuttivat harmoniset ja television kaistane
 - ✅ b) tarkistamalla, että radioamatööriaseman lähettimen radiotaajuista lähetystehoa ei pääse sähköverkkoon
 - ✅ c) tarkistamalla radioamatööriaseman antennien viritys ja toimintakunto
 - ✅ d) käyttämällä epämääräisen antennilangan sijaan esimerkiksi vaakasuuntaan asennettua silmukka-antennia eli vaakaluuppia
+- ✅ e) tarkistamalla radioamatööriaseman sähköverkon maadoitukset
+- ✅ f) tarkistamalla radioamatööriaseman antennikaapeleiden toimintakunto
 
-**Perustelu:** Molempiin suuntiin kulkevat häiriöt kytkeytyvät usein yhteisen sähköverkon ja huonosti viritetyn antennin kautta. Hyvin viritetty, symmetrinen antenni ja RF:n pitäminen poissa verkosta auttavat (vrt. 59025 ja 59026). Eri aikaan työskentely ei ole häiriöiden ehkäisemistä (vrt. 59025 c).
+**Perustelu:** Molempiin suuntiin kulkevat häiriöt kytkeytyvät usein yhteisen sähköverkon ja huonosti viritetyn antennin kautta. Hyvin viritetty, symmetrinen antenni ja RF:n pitäminen poissa verkosta auttavat (vrt. 59025 ja 59026). Eri aikaan työskentely ei ole häiriöiden ehkäisemistä (vrt. 59025 c). Puutteellinen maadoitus ja vialliset antennikaapelit (vaipan virrat, huonot liitokset) levittävät RF:ää ja häiriöitä molempiin suuntiin (vrt. 59003 ja 59024).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 46.). Vaihtoehdot e ja f lisätty.
