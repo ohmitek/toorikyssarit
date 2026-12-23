@@ -1542,6 +1542,16 @@ Huom.: Käytännössä eristetty lanka resonoi hieman lyhyempänä, mutta avaime
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 30.).
 
+### 56002. Hyvä antenni kotimaassa pidettäviin yhteyksiin 3,5 MHz:n taajuusalueella on
+- ✅ a) matalalle noin 4 - 6 metrin korkeuteen asennettu puoliaaltoantenni
+- ❌ b) matalan lähtökulman antava puoliaaltodipoli
+- ❌ c) täysimittainen maatasoantenni (Ground Plane)
+- ✅ d) vaakasuuntaan asennettu silmukka-antenni eli vaakaluuppi
+
+**Perustelu:** Kotimaan yhteyksillä (noin 0–500 km) 80 m:n alueella signaalin pitää lähteä jyrkästi ylöspäin ja heijastua lähes suoraan alas (NVIS). Matalalla oleva dipoli tai vaakaluuppi säteilee pääosin ylöspäin. Matala lähtökulma ja maatasoantenni sopivat DX-yhteyksiin (vrt. 57012).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 41.).
+
 ### 56006. Rakennat 432 MHz:n alueelle lähetysantennia. Käyttötarkoitukseen sopivan antennin oikea mitta ja tyyppi voi olla
 - ✅ a) 43 cm korkea 5/8-aallon 'piiska'
 - ❌ b) 43 cm:n mittainen puoliaaltodipoli
@@ -1874,10 +1884,13 @@ SWR 1,8 on täysin käyttökelpoinen arvo (vrt. 56063 ja 56064).
 - ✅ b) kaksielementtisen yagi-antennin vahvistus on korkeintaan 5 dB suurempi kuin dipolin vahvistus eli 5 dBd
 - ❌ c) suuntaajien välisillä etäisyyksillä ei ole suurta merkitystä yagi-antennin vahvistukseen, kunhan niitä on mahdollisimman monta
 - ✅ d) mitoitusta ei aina kannata tehdä maksivahvistusta tavoittelevaksi
+- ✅ e) puoliaaltodipolin syöttöimpedanssi on vapaassa tilassa noin 75 ohmia
 
-**Perustelu:** Heijastin laskee syöttöimpedanssia (ks. 56007). Elementtien välit ratkaisevat vahvistuksen, ja puomin pituus on tärkeämpi kuin elementtien määrä (ks. 56033). Suurimman vahvistuksen mitoitus heikentää usein etu-takasuhdetta, kaistanleveyttä ja impedanssia, joten kompromissi on usein parempi.
+**Perustelu:** Heijastin laskee syöttöimpedanssia (ks. 56007). Elementtien välit ratkaisevat vahvistuksen, ja puomin pituus on tärkeämpi kuin elementtien määrä (ks. 56033). Suurimman vahvistuksen mitoitus heikentää usein etu-takasuhdetta, kaistanleveyttä ja impedanssia, joten kompromissi on usein parempi. Puoliaaltodipolin impedanssi vapaassa tilassa on noin 73 Ω (ks. 56011), ja suunta-antennin loiselementit laskevat sitä.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 13.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 41.). Vaihtoehto e lisätty.
 
 ### 56044. 432 MHz:n yagi-antennissa
 - ❌ a) syöttöimpedanssi on aina 25 ohmia
@@ -2785,6 +2798,16 @@ Huom.: Tässä tarpeettoman suuri teho on häiriön syy. Kysymyksessä 59025 teh
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.).
 
+### 59013. 50 MHz:n radioamatöörilähetin aiheuttaa häiriöitä naapurin radiovastaanottimessa ULA-alueella 87,5 - 108 MHz. Häiriöitä voidaan ehkäistä, kun asennat
+- ❌ a) lähettimen antennilinjaan alipäästösuodattimen, joka rajoittaa taajuuksia 30 MHz:n yläpuolella
+- ❌ b) naapurin vastaanottimen antenniliittymään ylipäästösuodattimen, joka rajoittaa taajuuksia 40 MHz:n alapuolella
+- ✅ c) lähettimen antennilinjaan 100 MHz:n kaistanestosuodattimen
+- ✅ d) naapurin vastaanottimen antenniliittymään 50 MHz:n kaistanestosuodattimen
+
+**Perustelu:** 50 MHz:n toinen harmoninen (100 MHz) osuu ULA-kaistalle, ja sen voi poistaa lähettimen päässä 100 MHz:n kaistanestosuodattimella. Jos vastaanotin yliohjautuu perustaajuudesta, auttaa 50 MHz:n kaistanestosuodatin vastaanottimessa. 30 MHz:n alipäästösuodatin estäisi myös oman 50 MHz:n lähetteen. 40 MHz:n ylipäästösuodatin päästää 50 MHz:n signaalin läpi (vrt. 59031).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 41.).
+
 ### 59014. 432 MHz:n alueella työskenneltäessä
 - ❌ a) aiheutuu helposti häiriöitä äänentoistolaitteisiin
 - ❌ b) kannattaa aina kokeilla kannettavan ULA-vastaanottimen sisään asennettavaa verkkosuodatinta häiriönpoistoon
@@ -2835,10 +2858,13 @@ Huom.: Kysymyksessä 59014 (432 MHz) television antennijohtoon kytketty kaistane
 - ✅ b) pyydät radioamatööriystäväsi apuun ja tutkitte yhdessä naapurin kanssa, aiheuttaako käytössäsi oleva HF-lähetin kyseiset häiriöt
 - ❌ c) lopetat työskentelyn kokonaan
 - ✅ d) epäilet häiriöiden aiheutuvan lähistöllä olevan tehtaan laitteissa olevista taajuusmuuttajista
+- ❌ e) kerrot radioamatööriaseman käytön häiritsemistarkoituksessa olevan kiellettyä ja radioamatööriasemasi ei aiheuta häiriöitä
 
-**Perustelu:** Häiriön syy selvitetään yhdessä naapurin kanssa (vrt. 59016). Häiriön lähde voi olla muukin kuin radioamatööri, esimerkiksi taajuusmuuttajat tai sähkölaitteet (vrt. 59024). Perusteeton väittäminen ja toiminnan lopettaminen ovat vääriä vastauksia (vrt. 59026).
+**Perustelu:** Häiriön syy selvitetään yhdessä naapurin kanssa (vrt. 59016). Häiriön lähde voi olla muukin kuin radioamatööri, esimerkiksi taajuusmuuttajat tai sähkölaitteet (vrt. 59024). Perusteeton väittäminen ja toiminnan lopettaminen ovat vääriä vastauksia (vrt. 59026). Pelkkä kiistäminen ei ratkaise asiaa, vaan häiriön syy pitää selvittää.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 17.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 41.). Vaihtoehto e lisätty.
 
 ### 59019. Asut television katselun kannalta haasteellisessa paikassa, jossa vastaanotettavalla digi-tv-signaalilla ei ole riittävästi häipymävaraa. Naapurisi väittää, että sinun radioamatööriasemasi vaikuttaa vastaanottoon siten, että osa digi-tv-lähetysten kanavapaketeista näkyvät puhtaasti ja joidenkin kanavapakettien kohdalla kuva pysähtelee ja ääni pätkii. Kerrot, että digi-tv:n vastaanotto-ongelmien syynä voi olla
 - ✅ a) naapurin digi-tv-antenni, joka ei anna riittävää signaalia koko digi-tv:n taajuusalueella
