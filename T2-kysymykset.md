@@ -188,10 +188,15 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 - ✅ b) vastuksilla on rajallinen tehonkesto, joka määrää suurimman keskimääräisen tehon tietyssä ympäristön lämpötilassa, jonka vastus kestää ilman ilmoitetun toleranssin ylittymistä
 - ❌ c) virtapiirissä kulkeva virta kasvaa vastuksia sarjaan kytkettäessä
 - ❌ d) negatiivisen lämpötilakertoimen omaava vastus (NTC) johtaa paremmin sähköä kylmässä kuin lämpimässä
+- ❌ e) vastusten jännitekestot ovat samat vastusten mallista ja valmistajasta riippumatta
+- ❌ f) vastuksen kyky rajoittaa virran kulkua riippuu olennaisesti sen jännitekestosta
+- ✅ g) vastuksen arvo ja toleranssi voidaan ilmaista vastukseen painetuin numeroin
 
-**Perustelu:** Sarjaan kytkettyjen vastusten resistanssit summautuvat, joten virta pienenee. NTC-vastuksen resistanssi pienenee lämmetessä, joten se johtaa paremmin lämpimänä. Johtokyky on resistanssin käänteisarvo, ja sen saa helposti yleismittarilla.
+**Perustelu:** Sarjaan kytkettyjen vastusten resistanssit summautuvat, joten virta pienenee. NTC-vastuksen resistanssi pienenee lämmetessä, joten se johtaa paremmin lämpimänä. Johtokyky on resistanssin käänteisarvo, ja sen saa helposti yleismittarilla. Vastuksen arvo ja toleranssi merkitään värirenkain tai painetuin numeroin, esimerkiksi SMD-koodilla. Jännitekesto riippuu vastuksen koosta ja mallista. Virtaa rajoittaa resistanssi eikä jännitekesto.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 14.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 23.). Vaihtoehdot e, f ja g lisätty.
 
 ### 52051. Mitkä seuraavista diodeja koskevista väittämistä ovat tosia?
 - ✅ a) zenerdiodin toimintaan liittyvät tärkeimmät ominaisuudet ovat zenerjännite ja diodin maksimi tehonkesto
@@ -724,6 +729,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 15.).
 
+### 55012. SSB-signaalin vahvistamiseen voidaan käyttää
+- ✅ a) lineaarisesti toimivaa vahvistinta
+- ❌ b) C-luokassa toimivaa vuorovaihevahvistinta
+- ✅ c) pienitehoista A-luokan vahvistinta
+- ✅ d) maattohilavahvistinta
+
+**Perustelu:** SSB-signaalin amplitudi vaihtelee, joten vahvistimen on oltava lineaarinen: A-, AB- tai B-luokka (ks. 55015). Pienitehoinen A-luokan vahvistin on hyvin lineaarinen, ja maattohilavahvistin on tavallinen lineaarinen pääteaste (ks. 55062). C-luokan vahvistin säröyttää signaalia, eikä vuorovaihekytkentä korjaa tätä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 23.).
+
 ### 55014. Putkipääteasteen neutraloinnilla tarkoitetaan
 - ✅ a) ohjaushilan ja anodin välisen kapasitanssin vaikutuksen kumoamista
 - ❌ b) anodivirran kulun estämistä vastaanoton aikana
@@ -1100,6 +1115,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla. S
 **Perustelu:** PLL-syntetisaattorissa on kideoskillaattori, josta saadaan vertailutaajuus, VCO, ohjelmoitava jakaja, vaihevertailija ja silmukkasuodatin. Balanssimodulaattoria käytetään SSB-lähetteen muodostamiseen, ei syntetisaattorissa. Ks. myös 55007.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 4.).
+
+### 55067. SSB-lähettimessä vähennetään ei-toivottuja sekoitustuloksia
+- ❌ a) käyttämällä kapeaa sivukaistasuodatinta
+- ❌ b) kaventamalla pääteasteen piisuodattimen virityskaistaa
+- ❌ c) varmistamalla pääteasteen lineaarinen toiminta
+- ✅ d) käyttämällä hyvin balansoitua sekoitusastetta
+
+**Perustelu:** Balansoitu sekoitin kumoaa tulosignaalit ja osan sekoitustuloksista, jolloin lähtöön jää vähemmän ei-toivottuja taajuuksia (vrt. balanssimodulaattori 55025 ja 55063). Avaimen mukaan sivukaistasuodatin, piisuodattimen kaventaminen ja pääteasteen lineaarisuus eivät ole vastaus juuri sekoitustuloksiin.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 23.).
 
 ## 56000 Antennit ja syöttöjohdot
 
@@ -1585,13 +1610,15 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ e) aliavaruuden avulla
 - ❌ f) coriollis-virtauksen avulla
 - ✅ g) troposfäärisironnan avulla
+- ❌ h) dopplersironnan avulla
 
-**Perustelu:** VHF:llä on monta etenemistapaa, joilla pääsee optista horisonttia kauemmas: meteorien ionisaatiovanat, sporadinen E (ks. 57004), revontulet (ks. 57023) ja tropokanavoituminen inversiokerroksessa (ks. 57007). Myös troposfäärisironta toimii (ks. 57033). "Aliavaruus" ja "coriolis-virtaus" ovat keksittyjä vaihtoehtoja.
+**Perustelu:** VHF:llä on monta etenemistapaa, joilla pääsee optista horisonttia kauemmas: meteorien ionisaatiovanat, sporadinen E (ks. 57004), revontulet (ks. 57023) ja tropokanavoituminen inversiokerroksessa (ks. 57007). Myös troposfäärisironta toimii (ks. 57033). "Aliavaruus" ja "coriolis-virtaus" ovat keksittyjä vaihtoehtoja. Myös "dopplersironta" on keksitty.
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 18.). Vaihtoehdot e ja f lisätty.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.). Vaihtoehto g lisätty.
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 23.). Vaihtoehto h lisätty.
 
 ### 57005. 432 MHz:n alueella yhteyksiä voidaan saada
 - ✅ a) revontuliheijastuman (Aurora) avulla Suomesta Ruotsiin
@@ -1648,6 +1675,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 7.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 12.). Uusi vaihtoehto lisätty.
+
+### 57011. Kun radioaalto etenee ionosfääristä heijastuen,
+- ✅ a) yksi hyppy voi olla 2000–4000 km
+- ❌ b) yksi hyppy voi ulottua maapallon toiselle puolelle
+- ❌ c) signaali on kuultavissa lähtöpaikan ja hypyn välisellä alueella, mutta ei kauempana
+- ✅ d) signaali voi tehdä useita hyppyjä ja kiertää koko maapallon
+
+**Perustelu:** F2-kerroksen kautta yksi hyppy on enintään noin 4000 km, joten pidemmät yhteydet syntyvät useista hypyistä. Signaali voi kiertää koko maapallon (long path, ks. 57025). Lähtöpaikan ja ensimmäisen heijastuksen väliin jää katvealue, jossa signaali ei kuulu (ks. 57006 ja 57029).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 23.).
 
 ### 57012. HF-antennin
 - ❌ a) lähtökulman on oltava mahdollisimman suuri, jotta saadaan suuri hyppyväli
