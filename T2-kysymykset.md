@@ -890,10 +890,13 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ✅ b) 800 W
 - ✅ c) 0,8 kW
 - ❌ d) 4 kW
+- ❌ e) 200 W
 
-**Perustelu:** S7:stä S9:ään on 2 S-yksikköä eli 12 dB, joka vastaa kerrointa 4 × 4 = 16. Tehoa tarvitaan siis 50 W × 16 = 800 W eli 0,8 kW. Ks. myös 55003 ja 55004.
+**Perustelu:** S7:stä S9:ään on 2 S-yksikköä eli 12 dB, joka vastaa kerrointa 4 × 4 = 16. Tehoa tarvitaan siis 50 W × 16 = 800 W eli 0,8 kW. Ks. myös 55003 ja 55004. 200 W riittäisi vain S8:aan (S7:stä 6 dB eli 4-kertainen teho).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 34.). Vaihtoehto e lisätty.
 
 ### 55007. Syntetisaattorin ulostulotaajuus muodostetaan
 - ❌ a) ECO:lla (Electron Coupled Oscillator)
@@ -2616,12 +2619,14 @@ Huom.: Kysymyksessä 59014 (432 MHz) television antennijohtoon kytketty kaistane
 - ✅ d) sisäantennin huono sijoittelu tai riittämättömyys, jolloin ongelma voidaan mahdollisesti poistaa hankkimalla tehokkaampi ulkoantenni
 - ✅ e) vastaanottosignaalin voimakkuus, joka on kesällä keskimääräistä huonompi, koska puissa on lehdet ja ilmankosteus lisääntyy
 - ✅ f) naapurin television katselun kannalta haasteellinen sijainti, jolloin vastaanotettavalla digi-tv-signaalilla ei ole riittävästi häipymävaraa
+- ❌ g) 300 metrin päässä sijaitsevan teollisuuslaitoksen viallinen sähkömoottori
 
-**Perustelu:** Jos vain osa kanavanipuista pätkii, signaali on heikko joillakin taajuuksilla. Syynä voi olla antenni, joka ei toimi koko kaistalla, huono sisäantenni tai sääolosuhteet, ja syy on häipymävaran puutteessa. Radioamatööriasema ei siis välttämättä ole syyllinen (vrt. 59018 ja 59024). Avaimen mukaan ajoneuvojen kipinähäiriöt eivät ole selitys. Puiden lehdet ja kosteus vaimentavat UHF-signaalia, ja heikolla paikalla tämä riittää katkomaan kuvan.
+**Perustelu:** Jos vain osa kanavanipuista pätkii, signaali on heikko joillakin taajuuksilla. Syynä voi olla antenni, joka ei toimi koko kaistalla, huono sisäantenni tai sääolosuhteet, ja syy on häipymävaran puutteessa. Radioamatööriasema ei siis välttämättä ole syyllinen (vrt. 59018 ja 59024). Avaimen mukaan ajoneuvojen kipinähäiriöt eivät ole selitys. Puiden lehdet ja kosteus vaimentavat UHF-signaalia, ja heikolla paikalla tämä riittää katkomaan kuvan. Avaimen mukaan myöskään kaukana olevan teollisuuslaitoksen sähkömoottori ei ole selitys.
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 29.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 33.). Vaihtoehdot e ja f lisätty.
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 34.). Vaihtoehto g lisätty.
 
 ### 59020. Harmonisia taajuuksia
 - ✅ a) voidaan pitää pahojen televisiohäiriöiden aiheuttajana
