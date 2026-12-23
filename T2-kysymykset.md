@@ -23,6 +23,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 12.).
 
+### 52002. Kaksi kelaa on sijoitettu lähekkäin niin, että niiden akselien välillä on 90 asteen kulma. Totta on, että
+- ✅ a) kelojen välillä on löyhä induktiivinen kytkentä
+- ✅ b) kelojen välinen keskinäisinduktanssi on hyvin pieni
+- ❌ c) kelojen välinen energianvaihto tapahtuu galvaanisesti
+- ❌ d) kelat muodostavat säästömuuntajakytkennän
+
+**Perustelu:** Kun kelojen akselit ovat kohtisuorassa, toisen kelan magneettikenttä kulkee toisen kelan kierrosten suuntaisesti eikä läpäise niitä. Keskinäisinduktanssi on siksi lähes nolla ja kytkentä hyvin löyhä. Tällä tavalla viereisten kelojen kytkeytyminen estetään. Kelojen välillä ei ole galvaanista yhteyttä, eivätkä ne muodosta säästömuuntajaa, jossa käämeillä on yhteinen osa.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 31.).
+
 ### 52003. Satelliitti ARS-01E on radallaan joutunut pyörivään liikkeeseen, joten
 - ✅ a) sen lähetettä voidaan vastaanottaa risti-yagilla
 - ❌ b) sitä voi kuulla pohjoisella pallonpuoliskolla vain vastakkaiseen suuntaan pyörivällä dipoliryhmällä (Collinear Array)
@@ -282,6 +292,23 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Kuvassa 3-8 tankkipiiri on kelan L ja kondensaattorien C1 ja C2 muodostama rinnakkaispiiri (vrt. 53033). Anodilta signaali tulee kytkentäkondensaattorin Cc kautta, eli kytkentä on kapasitiivinen. Antenni otetaan kelan ulosotosta, ja C3:lla säädetään kuormitusta, joten kytkentä ei ole symmetrinen linkki.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
+
+### 53009. Kuvan 3-8 rinnakkaispiiri esittää päätevahvistimen tankkipiiriä. Kytkennän osat ovat 15-168 pF:n säätökondensaattori C1, 10 pF:n kondensaattori C2 sekä ulosotoin varustettu kela L. Piiri on vireessä 3,5 MHz:n alueella, kun Ckok = 175 pF ja L = 12 µH. Muilla alueilla piiri on vireessä, kun vastaavat arvot ovat
+- ✅ a) 7 MHz:n alueella 105 pF ja 5 µH
+- ❌ b) 14 MHz:n alueella 50 pF ja 2,2 µH
+- ✅ c) 21 MHz:n alueella 35 pF ja 1,68 µH
+- ✅ d) 28 MHz:n alueella 27 pF ja 1,2 µH
+
+**Perustelu:** Lasketaan f = 1/(2π√(LC)):
+- 12 µH ja 175 pF → 3,47 MHz.
+- 5 µH ja 105 pF → 6,95 MHz, eli 7 MHz:n alueella.
+- 2,2 µH ja 50 pF → 15,2 MHz, eli 14 MHz:n alueen yläpuolella.
+- 1,68 µH ja 35 pF → 20,8 MHz, eli 21 MHz:n alueella.
+- 1,2 µH ja 27 pF → 28,0 MHz, eli 28 MHz:n alueella.
+
+Vrt. 53008 (sama kuva) ja 53033 (rinnakkaispiiri).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 31.).
 
 ### 53010. Kuvassa 3-6 on transistorilähettimen lähdössä oleva alipäästösuodatin (50 Ω - 50 Ω), jonka muodostavat komponentit C1, L1, C2, L2 ja C3. Kytkennän perusteella voidaan sanoa, että
 - ✅ a) suodin on symmetrinen eli C3 = C1
@@ -952,6 +979,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 29.).
 
+### 55022. Omatekoisten laitteiden on täytettävä sähköturvallisuusmääräykset, minkä vuoksi
+- ✅ a) laitteiden jännitteiset osat on varustettava maadoitetulla suojakotelolla
+- ❌ b) verkkovirtalähde ei saa olla avorakenteinen, vaan se on suositeltavaa rakentaa muovikoteloon
+- ✅ c) verkkokäyttöinen lähetin on varustettava suojamaadoituspistokkeella
+- ✅ d) laitteiden osat eivät saa kuumentua liikaa, jotta ei synny palon-, räjähdyksen- tai hengenvaaraa
+
+**Perustelu:** Jännitteiset osat suljetaan maadoitettuun metallikoteloon, ja verkkokäyttöinen laite kytketään suojamaadoitettuun pistorasiaan (ks. 55033). Liika kuumeneminen aiheuttaa palovaaran. Avaimen mukaan muovikotelo ei ole suositus: metallikotelo voidaan maadoittaa, ja se toimii samalla RF-suojana.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 31.).
+
 ### 55024. Rakennat transistoripäätevahvistimen, jonka hyötysuhde on 75 %. Kollektorijännite kuormitettuna on 30 V. Kuinka suuri saa olla kollektorivirta, jotta ohjearvojen mukaista 30 W kollektorihäviötehoa ei FM-lähetteellä ylitettäisi?
 - ✅ a) 4 A
 - ❌ b) 1 A
@@ -1507,6 +1544,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Vaimennus kasvaa taajuuden mukana, koska suurilla taajuuksilla virta kulkee johtimen pinnassa (virranahto) ja eristehäviöt kasvavat. Paksummat johtimet ja parempi eriste, esimerkiksi solueriste, pienentävät vaimennusta. Ominaisimpedanssi riippuu vain geometriasta ja eristeestä eikä taajuudesta (ks. 56008).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 16.).
+
+### 56022. Avosyöttöjohdolle on ominaista, että
+- ✅ a) sen impedanssi on vakio ja lähes riippumaton taajuudesta
+- ✅ b) sitä voidaan käyttää huonosti sovitetun antennin syöttöjohtona
+- ❌ c) langan ohentaminen pienentää sen vaimennusta
+- ❌ d) asennusympäristö ei vaikuta syöttöjohdon ominaisuuksiin
+
+**Perustelu:** Ominaisimpedanssi määräytyy johtimien paksuudesta ja välistä, ei taajuudesta (ks. 56032 ja 56035). Avojohdon häviöt ovat hyvin pienet, joten se kestää suurenkin SWR:n ilman merkittäviä häviöitä. Siksi sitä käytetään moniaaltoantenneissa virittimen kanssa (vrt. 56050). Ohuemmalla langalla on suurempi resistanssi ja siten suurempi vaimennus. Lähellä olevat metalliesineet ja märkyys vaikuttavat avojohtoon.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 31.).
 
 ### 56023. Tarvitset 144 MHz:n antennin sovittamiseen neljännesaallon pituisen johdon. Käytettävän koaksiaalikaapelin nopeuskerroin on 0,66. Tarvittavan johdon pituus on noin
 - ✅ a) 33 cm
@@ -2184,6 +2231,16 @@ Huom.: Kysymyksessä 58025 (iso maattohilavahvistin) hilavirtamittari on avaimen
 **Perustelu:** Mittarin herkkyys on 2 kΩ/V, joten 500 V:n alueella sen sisäinen resistanssi on 1 MΩ. Kun sarjaan lisätään 2 MΩ, kokonaisresistanssi on 3 MΩ ja mittausalue kolminkertaistuu 1500 volttiin. Sivuvastus jakaa virtaa mittarin ohi, joten se laajentaa virta-aluetta eikä herkistä mittaria. Vaihtovirran mittaamiseen tarvitaan tasasuuntaaja eikä zenerdiodi.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 11.).
+
+### 58008. Olet rakentanut 144 MHz:n alueelle yagi-antennin, jonka vahvistuksen haluat mitata. Tarvitset
+- ✅ a) korkealla olevan mittauspaikan ympäristövaikutusten minimoimiseksi
+- ✅ b) parin kilometrin päässä olevan vasta-aseman, jonka vastaanottimessa on tarkka signaalitehon mittari
+- ❌ c) SSB-lähettimen
+- ✅ d) akun mittalähettimen virtalähteeksi
+
+**Perustelu:** Vahvistus mitataan vertaamalla signaalin voimakkuutta kaukokentässä vertailuantenniin. Mittaus tehdään korkealla, jotta maa ja ympäristön heijastukset eivät vääristä tulosta. Kantoaallon on oltava tasainen, joten käytetään CW- tai FM-lähetettä. SSB:n teho vaihtelee puheen mukana, joten se ei sovi mittaukseen. Akku mahdollistaa mittalähettimen käytön kentällä ilman verkkojohtoa, joka voisi vaikuttaa mittaukseen.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 31.).
 
 ### 58009. Mittaat lähettimen tehoa oskilloskoopilla, jonka kaistanleveys on riittävä. Lähetin on kytketty 50 ohmin keinokuormaan. Saat jännitteen huipusta-huippuun arvoksi (Peak-to-peak; Vpp) 100 volttia. Lähettimen teho on
 - ❌ a) 10 W
