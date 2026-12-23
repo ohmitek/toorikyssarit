@@ -191,12 +191,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 - ❌ e) vastusten jännitekestot ovat samat vastusten mallista ja valmistajasta riippumatta
 - ❌ f) vastuksen kyky rajoittaa virran kulkua riippuu olennaisesti sen jännitekestosta
 - ✅ g) vastuksen arvo ja toleranssi voidaan ilmaista vastukseen painetuin numeroin
+- ✅ h) tavallisimpia kiinteitä vastuksia ovat massavastus, kalvovastus ja lankavastus
+- ✅ i) toisinaan puhekielessä suuretta resistanssi sanotaan vastukseksi
+- ✅ j) elektroniikan kytkennöissä vastuksia voidaan käyttää suodattimissa, kuten RC-piireissä
 
-**Perustelu:** Sarjaan kytkettyjen vastusten resistanssit summautuvat, joten virta pienenee. NTC-vastuksen resistanssi pienenee lämmetessä, joten se johtaa paremmin lämpimänä. Johtokyky on resistanssin käänteisarvo, ja sen saa helposti yleismittarilla. Vastuksen arvo ja toleranssi merkitään värirenkain tai painetuin numeroin, esimerkiksi SMD-koodilla. Jännitekesto riippuu vastuksen koosta ja mallista. Virtaa rajoittaa resistanssi eikä jännitekesto.
+**Perustelu:** Sarjaan kytkettyjen vastusten resistanssit summautuvat, joten virta pienenee. NTC-vastuksen resistanssi pienenee lämmetessä, joten se johtaa paremmin lämpimänä. Johtokyky on resistanssin käänteisarvo, ja sen saa helposti yleismittarilla. Vastuksen arvo ja toleranssi merkitään värirenkain tai painetuin numeroin, esimerkiksi SMD-koodilla. Jännitekesto riippuu vastuksen koosta ja mallista. Virtaa rajoittaa resistanssi eikä jännitekesto. Tavallisimmat kiinteät vastukset ovat massa-, kalvo- ja lankavastus. Puhekielessä myös suuretta (resistanssi) kutsutaan vastukseksi. RC-suodattimissa vastus ja kondensaattori muodostavat taajuudesta riippuvan jännitteenjaon (ks. kuva 3-1).
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 14.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 23.). Vaihtoehdot e, f ja g lisätty.
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.). Vaihtoehdot h, i ja j lisätty.
 
 ### 52051. Mitkä seuraavista diodeja koskevista väittämistä ovat tosia?
 - ✅ a) zenerdiodin toimintaan liittyvät tärkeimmät ominaisuudet ovat zenerjännite ja diodin maksimi tehonkesto
@@ -229,6 +233,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Induktiivisessa kytkennässä kelojen yhteinen magneettikenttä (keskinäisinduktanssi) siirtää energiaa, kuten muuntajassa. Mitä lähempänä kelat ovat, sitä kiinteämpi kytkentä. Sähkökentän välityksellä toimiva kytkentä on kapasitiivinen kytkentä, ja kytkentälanka tarkoittaa galvaanista kytkentää.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 12.).
+
+### 53008. Kuvan 3-8 kytkennässä
+- ✅ a) kondensaattorien C1 ja C2 sekä kelan L muodostama "tankkipiiri" on rinnakkaisresonanssipiiri
+- ❌ b) tankkipiiri on kytketty pääteputken anodille galvaanisesti
+- ❌ c) teho viedään tankkipiiristä symmetrisellä linkkikytkennällä
+- ✅ d) kondensaattorilla C3 säädetään kuormitusta
+
+**Perustelu:** Kuvassa 3-8 tankkipiiri on kelan L ja kondensaattorien C1 ja C2 muodostama rinnakkaispiiri (ks. 53009). Anodilta signaali tulee kytkentäkondensaattorin Cc kautta, eli kytkentä on kapasitiivinen. Antenni otetaan kelan ulosotosta, ja C3:lla säädetään kuormitusta, joten kytkentä ei ole symmetrinen linkki.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
 
 ### 53010. Kuvassa 3-6 on transistorilähettimen lähdössä oleva alipäästösuodatin (50 Ω - 50 Ω), jonka muodostavat komponentit C1, L1, C2, L2 ja C3. Kytkennän perusteella voidaan sanoa, että
 - ✅ a) suodin on symmetrinen eli C3 = C1
@@ -614,6 +628,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 14.).
 
+### 54036. Vastaanottimen paikallisoskillaattorin häiriösäteilyä voidaan vaimentaa
+- ✅ a) käyttämällä suurtaajuusastetta
+- ✅ b) suojaamalla vastaanotin maadoitetulla metallikotelolla
+- ❌ c) poistamalla ilmaisin
+- ❌ d) lisäämällä apuoskillaattorin taajuutta
+
+**Perustelu:** Ilman suurtaajuusastetta paikallisoskillaattorin signaali vuotaa sekoittimen kautta suoraan antenniin. Suurtaajuusaste erottaa sekoittimen antennista. Maadoitettu metallikotelo estää säteilyn suoraan laitteesta. Ilmaisin ja apuoskillaattori (BFO) eivät liity tähän.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
+
 ### 54038. Vastaanottimen suurtaajuusvaimennin
 - ❌ a) toimii heikkojen signaalien esivahvistimena
 - ✅ b) vaimentaa vastaanottimeen tulevia signaaleja
@@ -911,6 +935,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla. S
 **Perustelu:** Radioamatööri saa rakentaa laitteensa itse ilman tyyppihyväksyntää, mutta vastaa niiden turvallisuudesta (ks. 55001). Suurjännitelähteen on oltava kosketussuojattu ja varustettu kaikki vaiheet katkaisevalla kytkimellä ja oikein mitoitetuilla sulakkeilla. Lisäksi tarvitaan purkausvastus (ks. 55032).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
+
+### 55037. Pääteputken anodijännite on 750 V, anodivirta on 120 mA ja anodihäviöteho on 27 W. Putken hyötysuhde on
+- ❌ a) 30 %
+- ❌ b) 50 %
+- ✅ c) 70 %
+- ❌ d) 85 %
+
+**Perustelu:** Ottoteho on 750 V × 0,12 A = 90 W. Lähtöteho on 90 W − 27 W = 63 W, joten hyötysuhde on 63 / 90 = 70 %. Vrt. 55024 ja 55034.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
 
 ### 55039. Säteilyhäviöiden osuus kokonaistehohäviöistä pyritään saamaan mahdollisimman suureksi
 - ✅ a) antennissa
@@ -1426,6 +1460,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
 
+### 56048. 1296 MHz:n antennissa
+- ❌ a) on tärkeää käyttää UHF-liittimiä (PL-259/SO-239)
+- ✅ b) voidaan käyttää suuntaajina myös quadielementtejä
+- ✅ c) syöttöjohdon on oltava mahdollisimman vähähäviöistä
+- ❌ d) ei voi käyttää kerrostusta (stacking)
+
+**Perustelu:** Nimestään huolimatta UHF-liitin (PL-259) ei ole impedanssiltaan vakio, ja sen häviöt ovat suuret yli 300 MHz:n taajuuksilla. 1296 MHz:llä käytetään N- tai SMA-liittimiä. Kaapelin vaimennus kasvaa taajuuden mukana (ks. 56021), joten vähähäviöinen syöttöjohto on tärkeä. Kerrostus ja quad-suuntaajat (loop-yagi) ovat yleisiä 23 cm:n alueella (vrt. 56046).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
+
 ### 56049. Kuvassa 6-4 on pitkän yagi-antennin tyypillinen syöttöjärjestely, jossa
 - ✅ a) säteilijänä on taittodipoli
 - ❌ b) sovitus- ja symmetrointielin on 0,25 lambdan (λ) mittainen
@@ -1441,10 +1485,15 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ b) antennin käyttöä voi suositella transistoripääteasteisella lähettimellä ilman antenninvirityslaitetta
 - ❌ c) antenni on aukoton ja sen seisovan aallon suhde (SWR) koko lyhytaaltoalueella on alle 2 : 1
 - ✅ d) antenni on koaksiaalisyöttöinen, jolloin ei tarvita symmetristä virityslaitetta
+- ❌ e) antenni ei toimi räntäsateessa, koska avolinjan (nauhajohdon) impedanssi muuttuu liikaa
+- ✅ f) antennin käyttämiseksi tarvitaan sovituslaitetta
+- ✅ g) antenni on tyydyttävästi vireessä useilla radioamatöörialueilla
 
-**Perustelu:** G5RV on noin 31 m pitkä dipoli. Siinä on avojohdosta tehty sovitusosa, jonka jälkeen syöttö jatkuu koaksiaalikaapelilla, joten tavallinen epäsymmetrinen viritin riittää. SWR on useimmilla alueilla yli 2, joten transistoripääteaste tarvitsee virittimen.
+**Perustelu:** G5RV on noin 31 m pitkä dipoli. Siinä on avojohdosta tehty sovitusosa, jonka jälkeen syöttö jatkuu koaksiaalikaapelilla, joten tavallinen epäsymmetrinen viritin riittää. SWR on useimmilla alueilla yli 2, joten transistoripääteaste tarvitsee virittimen. G5RV on tyydyttävästi vireessä useilla alueilla, mutta sen käyttö vaatii sovituslaitteen. Märkä sää muuttaa avojohdon ominaisuuksia hieman, mutta antenni toimii silti.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 16.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.). Vaihtoehdot e, f ja g lisätty.
 
 ### 56052. 3,5 MHz:lla ajoneuvosta työskenneltäessä kannattaa operoida pysähtyneestä ajoneuvosta, jotta
 - ✅ a) päästään edulliseen kohtaan lähellä olevien sähkölinjojen aiheuttamien häiriöiden kannalta katsottuna
@@ -1978,6 +2027,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 Huom.: Kysymyksessä 58006 (1000 W:n lineaarinen putkipääte) hilavirtamittari on avaimen mukaan oikein, mutta tässä väärin.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 2.).
 
+### 58026. Oskilloskoopin kaistanleveys on 20 MHz. Et saa luotettavaa mittaustulosta, jos mittaat 28 MHz:n SSB-signaalin
+- ✅ a) jännitettä
+- ✅ b) tehoa
+- ❌ c) taajuutta
+- ❌ d) modulaatiosyvyyttä
+
+**Perustelu:** Oskilloskoopin kaistanleveyden yläpuolella näytetty amplitudi vaimenee (−3 dB rajataajuudella ja enemmän sen yli), joten jännite- ja tehomittaus näyttävät liian pientä arvoa (vrt. 58011 ja 58024). Avaimen mukaan taajuus ja modulaatiosyvyys, joka on suhteellinen arvo, saadaan silti luotettavasti.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
+
 ### 58028. Käytät itse rakennettua sähkötyslähetintä (CW) 3,5 MHz:n taajuusalueen alapäässä. Varmistuaksesi, ettet mene alueen ulkopuolelle
 - ✅ a) käytät digitaalisella taajuusnäytöllä varustettua vastaanotinta
 - ✅ b) varustat vastaanottimesi digitaalisella taajuusnäytöllä
@@ -2098,6 +2157,16 @@ Huom.: Tässä tarpeettoman suuri teho on häiriön syy. Kysymyksessä 59025 teh
 
 Huom.: Kysymyksessä 59016 (144 MHz, häiriö television kuvassa) television antennijohtoon kytketty kaistanesto oli avaimen mukaan väärä toimenpide.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
+
+### 59015. Tietokone
+- ✅ a) saattaa häiriintyä käsiradion muutaman watin lähetystehosta
+- ✅ b) voi häiritä muita sähköverkkoon kytkettyjä elektroniikkalaitteita, mikäli suojamaadoitukset eivät ole kunnossa
+- ❌ c) ei voi aiheuttaa radiohäiriöitä
+- ✅ d) on yleensä varustettu tehokkaalla verkkosuodattimella
+
+**Perustelu:** Lähellä käytetty käsiradio voi häiritä tietokonetta. Tietokone puolestaan synnyttää laajakaistaista häiriötä kellotaajuuksista ja hakkurivirtalähteestä, ja se voi levitä verkkojohdon kautta, jos maadoitus ja suodatus pettävät. Tietokoneen virtalähteessä on yleensä verkkosuodatin.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
 
 ### 59016. Radioamatööriaseman 144 MHz:n lähete aiheuttaa häiriöitä lähellä asuvan naapurin televisiovastaanottimen kuvaan. Oikea toimenpide on
 - ❌ a) kytkeä kaistanestosuodatin televisiovastaanottimen antennilinjaan
