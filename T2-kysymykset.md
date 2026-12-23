@@ -108,10 +108,14 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 - ✅ b) ensiökäämin virta voi olla puolet toisiokäämin A-C virrasta
 - ❌ c) jännite A-B on erisuuri kuin jännite C-B
 - ❌ d) jännitteet A-B ja C-B ovat samanvaiheiset
+- ✅ e) jännitteet A-B ja C-B ovat vastakkaisvaiheiset
+- ❌ f) ensiö- ja toisiokäämissä on aina yhtä monta kierrosta
 
-**Perustelu:** Kuvan 2-1 keskiulosotto B jakaa toisiokäämin kahteen yhtä suureen osaan, joten jännitteet A-B ja B-C ovat yhtä suuret. Keskipisteestä mitattuina jännitteet A-B ja C-B ovat vastakkaisvaiheiset, ja tätä käytetään kaksitietasasuuntauksessa. Muuntajan virrat ovat käänteisessä suhteessa jännitteisiin, joten jos ensiöjännite on kaksinkertainen toisioon nähden, ensiövirta on puolet toisiovirrasta.
+**Perustelu:** Kuvan 2-1 keskiulosotto B jakaa toisiokäämin kahteen yhtä suureen osaan, joten jännitteet A-B ja B-C ovat yhtä suuret. Keskipisteestä mitattuina jännitteet A-B ja C-B ovat vastakkaisvaiheiset, ja tätä käytetään kaksitietasasuuntauksessa. Muuntajan virrat ovat käänteisessä suhteessa jännitteisiin, joten jos ensiöjännite on kaksinkertainen toisioon nähden, ensiövirta on puolet toisiovirrasta. Keskiulosotosta (B) katsottuna toisiokäämin päät A ja C ovat vastakkaisvaiheisia, ja tähän kokoaaltotasasuuntaus perustuu. Kierrosluvut määräytyvät halutusta jännitteestä, joten ensiössä ja toisiossa ei tarvitse olla yhtä monta kierrosta.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.). Vaihtoehdot e ja f lisätty.
 
 ### 52028. Radioamatööriasemaan kuuluvan elektroniikkalaitteen 9,1 voltin käyttöjännite stabiloidaan eli vakavoidaan 400 mW zenerdiodilla kuvan 2-3 mukaisesti. Laite kuormittaa ja ottaa tehoa maksimissaan 0,36 W, joten
 - ✅ a) vastuksen R1 suuruus voi olla 68 ohmia
@@ -880,10 +884,13 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ b) 2,5 W
 - ✅ c) 0,25 W
 - ✅ d) 250 mW
+- ❌ e) 100 W
 
-**Perustelu:** S9 + 30 dB:stä S8:aan on 30 + 6 = 36 dB. Teho on siis 1000 W / 10^3,6 ≈ 1000 W / 4000 = 0,25 W eli 250 mW. Laskun voi tehdä myös osissa: 30 dB on 1000-kertainen ja 6 dB 4-kertainen teho, joten 1000 W / 1000 / 4 = 0,25 W. Ks. myös 55003, 55004 ja 55006.
+**Perustelu:** S9 + 30 dB:stä S8:aan on 30 + 6 = 36 dB. Teho on siis 1000 W / 10^3,6 ≈ 1000 W / 4000 = 0,25 W eli 250 mW. Laskun voi tehdä myös osissa: 30 dB on 1000-kertainen ja 6 dB 4-kertainen teho, joten 1000 W / 1000 / 4 = 0,25 W. Ks. myös 55003, 55004 ja 55006. 100 W olisi vain 10 dB vähemmän (S9 + 20 dB).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 27.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.). Vaihtoehto e lisätty.
 
 ### 55006. Yksi S-yksikkö vastaa tehosuhdetta 6 dB. Saat S7 raportin 50 watilla. Jotta saisit S9 raportin, tarvitset lähetystehoa
 - ❌ a) 100 W
@@ -1349,6 +1356,20 @@ Tämä on syy siihen, että 80 m:llä käytetään LSB:tä ja 20 m:llä USB:tä.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 17.).
 
+### 55060. Lähettimen päätevahvistimessa on kaksi putkea, joiden anodijännite on 2500 V. Yhden putken anodivirta on 600 mA. Tuolloin
+- ✅ a) kahdesta putkesta voi saada tehoa yhteensä 1,5 kW
+- ❌ b) sallittu 1,5 kW lähtöteho voi ylittyä, jos putkia ajetaan A-luokassa
+- ❌ c) B-luokassa hyötysuhde voi olla 75 %
+- ✅ d) C-luokassa hyötysuhde voi olla 75 %
+
+**Perustelu:**
+- Ottoteho on 2 × 2500 V × 0,6 A = 3 kW. Jo 50 %:n hyötysuhteella saadaan 1,5 kW.
+- A-luokan hyötysuhde on enintään noin 25–50 %, joten 1,5 kW ei ylity.
+- C-luokassa 75 % on tyypillinen hyötysuhde (vrt. 55034).
+- Avaimen mukaan 75 % ei ole B-luokan arvo: sen teoreettinen maksimi on 78,5 %, mutta käytännössä hyötysuhde on noin 60–65 %.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.).
+
 ### 55062. Maattohilavahvistimessa
 - ❌ a) ohjaushila on katodin potentiaalissa
 - ✅ b) ohjaushila on suurtaajuisesti maadoitettu
@@ -1614,6 +1635,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
 
+### 56026. Puoliaaltodipolin pituus 10 MHz:n radioamatöörialueella on noin
+- ❌ a) 10 m
+- ❌ b) 12 m
+- ✅ c) 14 m
+- ❌ d) 16 m
+
+**Perustelu:** λ = 300 / 10 MHz = 30 m, joten λ/2 = 15 m. Lyhennyskertoimella noin 0,95 pituudeksi tulee noin 14,3 m. Vrt. 56028.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.).
+
 ### 56027. Kuvan 6-1 virityslaitteessa
 - ✅ a) syöttöjohto on kytketty symmetrisesti
 - ✅ b) säätökondensaattorin C2 on oltava erotettu maasta
@@ -1816,6 +1847,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 16.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.). Vaihtoehdot e, f ja g lisätty.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 28.). Vaihtoehdot h ja i lisätty.
+
+### 56051. Kerrostetun ison pyörän (Stacked Big Wheel) ominaisuuksiin kuuluu
+- ✅ a) vaakapolarisaatio ja lähes ympärisäteilevä suuntakuvio
+- ✅ b) suuri vahvistus, mikä on kiitettävä ominaisuus kuunneltaessa
+- ✅ c) matala lähtökulma
+- ❌ d) matala noin 10 ohmin syöttöimpedanssi
+
+**Perustelu:** Big Wheel muodostuu kolmesta rinnakkain syötetystä silmukkaelementistä. Se on vaakapolarisoitu ja säteilee lähes tasaisesti joka suuntaan, mikä on suosittua VHF:n SSB- ja CW-työskentelyssä. Kerrostus antaa lisää vahvistusta ja madaltaa lähtökulmaa (vrt. 56012 ja 56055). Syöttöimpedanssi sovitetaan 50 ohmiin, eikä se ole 10 ohmia.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.).
 
 ### 56052. 3,5 MHz:lla ajoneuvosta työskenneltäessä kannattaa operoida pysähtyneestä ajoneuvosta, jotta
 - ✅ a) päästään edulliseen kohtaan lähellä olevien sähkölinjojen aiheuttamien häiriöiden kannalta katsottuna
@@ -2149,12 +2190,15 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ✅ d) voidaan antaa todellisia S9-signaalitason raportteja
 - ❌ e) antenni on aina sijoitettava mahdollisimman korkealle
 - ❌ f) 50 MHz on liian alhainen taajuus luotettavien yhteyksien saamiseen
+- ✅ g) kuuluvat ensiksi itäisimmät radioasemat
+- ✅ h) myös SSB-lähete voi mennä ymmärrettävästi läpi
 
-**Perustelu:** Antenni suunnataan revontulialuetta kohti, yleensä pohjoiseen, ja korkeuskulman säätö auttaa osumaan heijastavaan alueeseen. Liikkuva revontuli aiheuttaa dopplersiirtymän ja tyypillisen "suhisevan" äänen. Kunnon revontulilla signaalit voivat olla todella voimakkaita (S9). Yhteyksiä saadaan myös pienellä teholla ja yksinkertaisilla antenneilla, eikä antennin korkeudella ole ratkaisevaa merkitystä, koska heijastus tulee ylhäältä revontulista. Revontuliheijastus toimii hyvin 50 MHz:llä (vrt. 57006, jossa se toimii jopa 28 MHz:llä).
+**Perustelu:** Antenni suunnataan revontulialuetta kohti, yleensä pohjoiseen, ja korkeuskulman säätö auttaa osumaan heijastavaan alueeseen. Liikkuva revontuli aiheuttaa dopplersiirtymän ja tyypillisen "suhisevan" äänen. Kunnon revontulilla signaalit voivat olla todella voimakkaita (S9). Yhteyksiä saadaan myös pienellä teholla ja yksinkertaisilla antenneilla, eikä antennin korkeudella ole ratkaisevaa merkitystä, koska heijastus tulee ylhäältä revontulista. Revontuliheijastus toimii hyvin 50 MHz:llä (vrt. 57006, jossa se toimii jopa 28 MHz:llä). Revontulivyöhyke alkaa yleensä heijastaa ensin idästä tulevia signaaleja. Heijastunut signaali on tyypillisesti suhisevaa, joten CW on varmin lähetelaji, mutta myös SSB voi joskus olla ymmärrettävää.
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 4.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 15.). Vaihtoehdot e ja f lisätty.
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.). Vaihtoehdot g ja h lisätty.
 
 ### 57024. Ionosfäärihyppyä käytettäessä
 - ✅ a) auttaa hämärän rajan (Grey Line) esiintymisajankohdan seuraaminen alemmilla lyhytaaltotaajuuksilla kaukoyhteyksien saamista
@@ -2354,6 +2398,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Mittausketju on vahvistin → 10 dB:n vaimennin (kestää 150 W) → tehomittari → keinokuorma. Vaimennin pudottaa tehon kymmenesosaan eli 15 wattiin, joten 20 W:n tehomittari ja 20 W:n keinokuorma riittävät. Tasavirtamittarilla ei voi mitata RF-tehoa.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
+
+### 58016. Kun teho kasvaa nelinkertaiseksi, nousu desibeleinä on
+- ❌ a) 3 dB
+- ❌ b) 4 dB
+- ✅ c) 6 dB
+- ❌ d) 8 dB
+
+**Perustelu:** 10 · log₁₀(4) ≈ 6 dB, eli kaksi kertaa 3 dB. Ks. 58019.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.).
 
 ### 58017. 20 Hz:n poikkeama nimellisestä taajuudesta 50 MHz:n alueella vastaa suhdelukua
 - ❌ a) 2 x 10⁻⁸ = 0,02 ppm
@@ -2556,6 +2610,16 @@ Huom.: Tässä tarpeettoman suuri teho on häiriön syy. Kysymyksessä 59025 teh
 **Perustelu:** Väärin viritetty tai yliohjattu lineaarivahvistin levittää signaalin viereisille taajuuksille (splatter) ja tuottaa harmonisia. Avainiskut häiritsevät lähitaajuuksia (ks. 55047). Dipoli ilman baluunia ei häiritse muita radioamatöörejä, eikä pieni teho aiheuta häiriöitä.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 7.).
+
+### 59011. Kuulet lähellä asuvan radioamatöörin pitävän yhteyttä sähkötyksellä 14 MHz:n alueella, mutta et kuule hänen vasta-asemaansa. Syynä voi olla
+- ✅ a) naapurin lähettimen aiheuttama harhalähete
+- ✅ b) oma vastaanotin, jossa 3,5 MHz on 14 MHz:n peilitaajuus
+- ❌ c) oma vastaanotin, jonka etupään virityspiirit eivät ole vireessä
+- ❌ d) oma vastaanotin, joka on kuullut ennenkin olemattomia
+
+**Perustelu:** Jos naapuria kuuluu taajuudella, jolla vasta-asemaa ei kuulu, naapurin signaali tulee todennäköisesti muualta kuin oikealta taajuudelta. Se voi olla naapurin oma harhalähete, tai naapuri lähettää toisella taajuudella, joka osuu oman vastaanottimen peilitaajuudelle. Esimerkiksi 5,25 MHz:n välitaajuudella ja 8,75 MHz:n oskillaattorilla 14 MHz:n peili on 3,5 MHz. Vrt. 59007 ja 54017.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.).
 
 ### 59014. 432 MHz:n alueella työskenneltäessä
 - ❌ a) aiheutuu helposti häiriöitä äänentoistolaitteisiin
