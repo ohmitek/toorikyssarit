@@ -337,6 +337,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ## 53000 Piirit ja kytkennät
 
+### 53002. Kun varauskyvyltään kaksi erilaista kondensaattoria kytketään sarjaan,
+- ✅ a) molempien läpi kulkee sama virta
+- ❌ b) jännite jakautuu kondensaattoreihin kapasitanssien suhteessa
+- ❌ c) kapasitanssiltaan suurempi kondensaattoreista on kytkettävä alempaan potentiaaliin, kuten runkoon tai maahan
+- ✅ d) toinen kondensaattoreista voi olla säätökondensaattori
+
+**Perustelu:** Sarjakytkennässä molempien komponenttien läpi kulkee sama virta ja niissä on sama varaus. Jännite jakautuu kääntäen kapasitanssien suhteessa (U = Q/C), joten pienempi kondensaattori saa suuremman jännitteen. Kytkentäjärjestyksellä ei ole merkitystä. Toinen kondensaattori voi olla säädettävä, kuten kuvan 3-8 tankkipiirissä (C1 ja C2, ks. 53009).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 45.).
+
 ### 53004. Kaksi piiriä voidaan kytkeä toisiinsa
 - ✅ a) induktiivisesti
 - ✅ b) kapasitiivisesti
@@ -967,6 +977,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
 
+### 54041. Kaksoissupervastaanottimessa SSB-lähetettä vastaanotettavan signaalin päästökaistan määrää
+- ❌ a) suurtaajuusvahvistin
+- ✅ b) 9 MHz:n kidesuodin
+- ❌ c) 455 kHz:n välitaajuusvahvistin
+- ✅ d) äänitaajuussuodatin
+
+**Perustelu:** Kapea päästökaista (noin 2,4–2,7 kHz) saadaan ensimmäisen välitaajuuden kidesuodattimella (ks. 53025), ja sitä voidaan vielä rajata äänitaajuussuodattimella (vrt. 53028). Suurtaajuusvahvistin on laajakaistainen. Avaimen mukaan 455 kHz:n välitaajuusvahvistin ei määrää kaistaa tässä vastaanottimessa.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 45.).
+
 ## 55000 Lähettimet
 
 ### 55001. Lineaarisen vahvistimen käyttäjän on muistettava, että
@@ -1438,6 +1458,16 @@ Tämä on syy siihen, että 80 m:llä käytetään LSB:tä ja 20 m:llä USB:tä.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 4.).
 
+### 55050. FM-vastaanottoon soveltuvaa lähetettä
+- ✅ a) saadaan aikaan muuttamalla oskillaattorin taajuutta puheen amplitudin tahdissa reaktanssimodulaattorilla
+- ❌ b) ei saada kideoskillaattoria moduloimalla, koska taajuudenmuutos on aina niin vähäinen, ettei riittävää deviaatiota saavuteta
+- ✅ c) voidaan vahvistaa myös C-luokan päätevahvistimella
+- ✅ d) voidaan muodostaa myös vaihemodulaattorilla
+
+**Perustelu:** Reaktanssimodulaattori, esimerkiksi kapasitanssidiodi, muuttaa oskillaattorin taajuutta äänen tahdissa. Myös vaihemodulaatiolla saadaan FM-yhteensopiva lähete. Kideoskillaattoria voi moduloida, jos taajuus kerrotaan, koska kertominen kertoo myös deviaation. FM:n amplitudi on vakio (ks. 55042), joten epälineaarinen C-luokan vahvistin käy.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 45.).
+
 ### 55051. Lähettimen pääteasteen säätökondensaattorissa on viisitoista (15) staattorilevyä ja neljätoista (14) roottorilevyä. Kunkin puolipyöreän levyn säde on 3,0 cm. Levyjen ilmaväli on 1,4 mm sekä ilman eristevakio on 8,85 pF/m. Tuolloin
 - ✅ a) kondensaattorin kapasitanssi on noin 250 pF
 - ❌ b) kondensaattorin kapasitanssi on noin 500 pF
@@ -1618,6 +1648,16 @@ Huom.: Käytännössä eristetty lanka resonoi hieman lyhyempänä, mutta avaime
 **Perustelu:** Kotimaan yhteyksillä (noin 0–500 km) 80 m:n alueella signaalin pitää lähteä jyrkästi ylöspäin ja heijastua lähes suoraan alas (NVIS). Matalalla oleva dipoli tai vaakaluuppi säteilee pääosin ylöspäin. Matala lähtökulma ja maatasoantenni sopivat DX-yhteyksiin (vrt. 57012).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 41.).
+
+### 56004. Nauhajohdolle (Twin Lead) on ominaista, että
+- ✅ a) se ei siirtolinjassa säteile juuri lainkaan HF-alueilla
+- ✅ b) sen ominaisimpedanssiin vaikuttaa johtimien välinen etäisyys
+- ❌ c) sen voi asentaa peltikatolle, jos johtimet on eristetty
+- ❌ d) johtimien välinen etäisyys ei vaikuta sen ominaisimpedanssiin
+
+**Perustelu:** Nauhajohto on symmetrinen johto, kuten avojohto (ks. 56035): vastakkaiset virrat kumoavat kentät, ja ominaisimpedanssi riippuu johtimien välistä ja paksuudesta (ks. 56032). Kenttä ulottuu johdon ympärille, joten metallipinta, kuten peltikatto, häiritsee johtoa, vaikka johtimet olisi eristetty.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 45.).
 
 ### 56006. Rakennat 432 MHz:n alueelle lähetysantennia. Käyttötarkoitukseen sopivan antennin oikea mitta ja tyyppi voi olla
 - ✅ a) 43 cm korkea 5/8-aallon 'piiska'
