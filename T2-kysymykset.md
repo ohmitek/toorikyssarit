@@ -103,6 +103,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 8.).
 
+### 52029. 9,1 voltin jännite stabiloidaan (vakavoidaan) zenerdiodilla kuvan 2-3 mukaisesti. Maksimi kuormitusvirta on 160 mA, joten
+- ✅ a) zenerdiodin maksimi tehonkestoksi riittää 1,6 W
+- ✅ b) vastus R1 voidaan mitoittaa siten, että pienin zenerdiodin läpi kulkeva virta on noin 15 mA
+- ❌ c) vastus R1 voi olla 68 ohmia
+- ❌ d) vastus R1 voi olla 165 ohmia (kaksi rinnankytkettyä 330 ohmin vastusta)
+
+**Perustelu:** Kuvassa 2-3 syöttöjännite on 12 V, joten R1:n yli jää 2,9 V. Täydellä kuormalla zenerille on jätettävä noin 15 mA, joten R1:n virta on 175 mA ja R1 = 2,9 V / 0,175 A ≈ 17 Ω. Ilman kuormaa koko 175 mA kulkee zenerin kautta: 9,1 V × 0,175 A ≈ 1,6 W. 68 Ω päästää läpi vain 43 mA ja 165 Ω vain 18 mA, mikä ei riitä 160 mA:n kuormalle (vrt. 52028).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 29.).
+
 ### 52030. Kuvassa 2-2 on oikein rakennettu 10 dB:n vaimennin, joka on kytketty 50 ohmin linjaan. Totta on, että
 - ✅ a) kytkennän impedanssit Z1 ja Z2 ovat 50 ohmia
 - ✅ b) vastusten R1 ja R3 tehonkestovaatimukset ovat erisuuret
@@ -287,6 +297,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Resonanssitaajuus on f ∝ 1/√C, joten taajuuden puolittaminen vaatii nelinkertaisen kapasitanssin (4 × C2). Piirissä on jo C2, joten lisättävä kapasitanssi on 4 × C2 − C2 = 3 × C2.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.).
+
+### 53012. Kun kuvassa 3-1a olevaan RC-piiriin kytketään tasajännite,
+- ✅ a) vastuksen R yli vaikuttaa aluksi koko jännite U
+- ❌ b) kondensaattorin C virta on aluksi nolla
+- ✅ c) kondensaattorin C jännite kasvaa eksponentiaalisesti arvoon U
+- ✅ d) vastuksen R virta on aluksi U / R
+
+**Perustelu:** Kuvan 3-1a piirissä R on sarjassa ja C rinnalla. Tyhjän kondensaattorin jännite on aluksi nolla, joten koko jännite on R:n yli ja virta on U / R, mikä on suurin arvo eikä nolla. C varautuu eksponentiaalisesti kohti U:ta aikavakiolla τ = RC. Vrt. CR-piiri 53013 (kuva 3-1b).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 29.).
 
 ### 53013. Kun kuvassa 3-1b olevaan CR-piiriin kytketään tasajännite,
 - ✅ a) vastuksen R virta on aluksi U / R
@@ -907,6 +927,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
 
+### 55021. Kuvassa 5-12 nähdään tavallinen suihkutetrodia käyttävä putkipääteaste. Kaunis, klikitön avainnus 100 watin putkilähettimeen saadaan helposti aikaan
+- ✅ a) sijoittamalla sähkötysavain ohjaushilan piiriin
+- ❌ b) katkomalla katodivirtaa
+- ✅ c) ohjaamalla suojahilajännitettä
+- ❌ d) katkomalla anodivirtaa
+
+**Perustelu:** Ohjaushilan esijännitteellä (hila-avainnus) tai suojahilajännitteellä avaimen virrat ja jännitteet pysyvät pieninä, ja avainnuksen reunat saa helposti pehmennettyä RC-suodattimella (ks. 55047). Katodi- tai anodivirran katkominen tarkoittaa suurten virtojen ja jännitteiden kytkemistä, mikä aiheuttaa klikkejä ja on vaarallista.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 29.).
+
 ### 55024. Rakennat transistoripäätevahvistimen, jonka hyötysuhde on 75 %. Kollektorijännite kuormitettuna on 30 V. Kuinka suuri saa olla kollektorivirta, jotta ohjearvojen mukaista 30 W kollektorihäviötehoa ei FM-lähetteellä ylitettäisi?
 - ✅ a) 4 A
 - ❌ b) 1 A
@@ -1326,10 +1356,14 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ b) kokoaaltodipolilla noin 36 ohmia
 - ✅ c) pitkälanka-antennilla parituhatta ohmia
 - ✅ d) neljännesaallon ympärisäteilevällä antennilla (GP) noin 36 ohmia
+- ✅ e) taittodipolilla (Folded Dipole) noin 300 ohmia
+- ❌ f) pitkällä yagi-antennilla noin 600 ohmia
 
-**Perustelu:** λ/2-dipolin syöttöpisteessä on virtamaksimi, ja impedanssi on noin 73 Ω. λ/4-GP on puolikas dipoli, joten sen impedanssi on noin 36 Ω. Kokoaaltodipolin keskellä on jännitemaksimi, joten impedanssi on tuhansia ohmeja (ks. 56013). Päästä syötetyn pitkälangan impedanssi on niin ikään suuri.
+**Perustelu:** λ/2-dipolin syöttöpisteessä on virtamaksimi, ja impedanssi on noin 73 Ω. λ/4-GP on puolikas dipoli, joten sen impedanssi on noin 36 Ω. Kokoaaltodipolin keskellä on jännitemaksimi, joten impedanssi on tuhansia ohmeja (ks. 56013). Päästä syötetyn pitkälangan impedanssi on niin ikään suuri. Taittodipolin impedanssi on noin 4 × 73 ≈ 300 Ω (ks. 56049). Yagin loiselementit laskevat impedanssia, joten pitkän yagin impedanssi on pieni eikä 600 Ω (ks. 56042).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 9.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 29.). Vaihtoehdot e ja f lisätty.
 
 ### 56012. Yagiantennien kerrostaminen (stacking)
 - ✅ a) suurentaa antenniryhmän kokonaisvahvistusta
@@ -2032,6 +2066,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 8.).
 
+### 57031. Haluat pitää kaukoyhteyksiä (Distant X; DX) 10 GHz:n alueella. Totta on, että
+- ❌ a) voit käyttää hyväksi sporadista E:tä
+- ✅ b) yhteyksiä voi pitää kuun kautta (EME)
+- ❌ c) yhteyden saamiseksi saatat tarvita F-kerroksen heijastumia
+- ✅ d) yhteys voi onnistua myös auringonpilkkuminimin aikana
+
+**Perustelu:** 10 GHz kulkee ionosfäärin läpi, joten Es- tai F-kerroksen heijastukset eivät auta. Kaukoyhteydet syntyvät EME:llä (ks. 57028), troposfäärin kautta (ks. 57019) ja sadesironnalla. Koska ionosfääri ei vaikuta, auringonpilkkujaksolla ei ole merkitystä. Vrt. 10 MHz 57020.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 29.).
+
 ### 57032. Kotimaan työskentelyä varten 3,5 MHz:n dipoliantenni on sijoitettava
 - ✅ a) melko lähelle maanpintaa
 - ❌ b) vähintään puolen aallonpituuden korkeudelle maanpinnasta
@@ -2387,6 +2431,16 @@ Huom.: Kysymyksessä 59014 (432 MHz) television antennijohtoon kytketty kaistane
 **Perustelu:** Häiriön syy selvitetään yhdessä naapurin kanssa (vrt. 59016). Häiriön lähde voi olla muukin kuin radioamatööri, esimerkiksi taajuusmuuttajat tai sähkölaitteet (vrt. 59024). Perusteeton väittäminen ja toiminnan lopettaminen ovat vääriä vastauksia (vrt. 59026).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 17.).
+
+### 59019. Asut television katselun kannalta haasteellisessa paikassa, jossa vastaanotettavalla digi-tv-signaalilla ei ole riittävästi häipymävaraa. Naapurisi väittää, että sinun radioamatööriasemasi vaikuttaa vastaanottoon siten, että osa digi-tv-lähetysten kanavapaketeista näkyvät puhtaasti ja joidenkin kanavapakettien kohdalla kuva pysähtelee ja ääni pätkii. Kerrot, että digi-tv:n vastaanotto-ongelmien syynä voi olla
+- ✅ a) naapurin digi-tv-antenni, joka ei anna riittävää signaalia koko digi-tv:n taajuusalueella
+- ❌ b) läheisellä tiellä kulkevien moottoriajoneuvojen aiheuttamat kipinähäiriöt
+- ✅ c) sään vaikutukset television katseluun, kuten kesäaikana sateet tai talvella vastaanottoantennin jäätyminen ja lumisuus
+- ✅ d) sisäantennin huono sijoittelu tai riittämättömyys, jolloin ongelma voidaan mahdollisesti poistaa hankkimalla tehokkaampi ulkoantenni
+
+**Perustelu:** Jos vain osa kanavanipuista pätkii, signaali on heikko joillakin taajuuksilla. Syynä voi olla antenni, joka ei toimi koko kaistalla, huono sisäantenni tai sääolosuhteet, ja syy on häipymävaran puutteessa. Radioamatööriasema ei siis välttämättä ole syyllinen (vrt. 59018 ja 59024). Avaimen mukaan ajoneuvojen kipinähäiriöt eivät ole selitys.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 29.).
 
 ### 59020. Harmonisia taajuuksia
 - ✅ a) voidaan pitää pahojen televisiohäiriöiden aiheuttajana
