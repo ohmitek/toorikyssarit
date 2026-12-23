@@ -143,6 +143,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.). Vaihtoehdot e ja f lisätty.
 
+### 52027. Ohjaavan signaalin taajuudenkertojana käytetään
+- ✅ a) push-push -astetta, kun halutaan saada ulos alkuperäisen taajuuden toinen harmoninen yliaalto
+- ❌ b) push-pull -astetta, kun halutaan saada ulos alkuperäisen taajuuden parillinen harmoninen
+- ✅ c) push-pull -astetta, kun halutaan saada ulos alkuperäisen taajuuden pariton harmoninen
+- ✅ d) kapasitanssidiodia, kun halutaan yksinkertaistaa 432 MHz:n sähkötyslähettimen rakennetta
+
+**Perustelu:** Vastavaiheisessa push-pull-asteessa parilliset harmoniset kumoutuvat, joten ulos saadaan parittomia (esim. 3 × f). Push-push-asteessa tulot ovat vastakkaisvaiheiset ja lähdöt rinnan, jolloin parilliset harmoniset vahvistuvat (2 × f). Kapasitanssidiodin (varaktorin) epälineaarisuutta voi käyttää yksinkertaisena kertojana (ks. 52012 ja vrt. 55044).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 43.).
+
 ### 52028. Radioamatööriasemaan kuuluvan elektroniikkalaitteen 9,1 voltin käyttöjännite stabiloidaan eli vakavoidaan 400 mW zenerdiodilla kuvan 2-3 mukaisesti. Laite kuormittaa ja ottaa tehoa maksimissaan 0,36 W, joten
 - ✅ a) vastuksen R1 suuruus voi olla 68 ohmia
 - ❌ b) vastuksen R1 suuruus voi olla 330 ohmia
@@ -484,6 +494,16 @@ Vrt. 53008 (sama kuva) ja 53033 (rinnakkaispiiri).
 ⚠️ Kysymyksessä "impedanssi" tarkoittaa induktanssia (yksikkö H). Lukuarvo 29,5 nH on oikein.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 2.).
+
+### 53024. Kuvan 3-7b mukaista suodatinta käytetään
+- ❌ a) lähettimen perustaajuuden harmonisten yliaaltojen vaimentamiseen antennin syöttöjohdossa
+- ❌ b) antenninvirittimenä
+- ❌ c) ylipäästösuodattimena televisiovastaanottimen antennilinjassa
+- ✅ d) pientaajuussuodattimena kuulokkeilla kuunneltaessa
+
+**Perustelu:** Avaimen mukaan kuvan 3-7b suodatin on äänitaajuussuodatin, jota käytetään kuulokkeiden kanssa, esimerkiksi CW-kuunteluun (vrt. 53028). Sitä ei käytetä radiotaajuisena harmonisten suodattimena, virittimenä eikä TV:n ylipäästösuodattimena.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 43.).
 
 ### 53025. Välitaajuussuodatin
 - ❌ a) voi olla kaksois-RC-tyyppiä
@@ -1590,11 +1610,13 @@ Huom.: Käytännössä eristetty lanka resonoi hieman lyhyempänä, mutta avaime
 - ✅ b) eristysaineen suhteellinen eristevakio
 - ✅ c) johtimien läpimittojen suhde
 - ❌ d) ulkojohdinta suojaava eristemateriaali
+- ❌ e) johdinlangan resistiivisyys
 
-**Perustelu:** Ominaisimpedanssi on Z₀ = (138/√εr) · log(D/d). Siihen vaikuttavat siis vain halkaisijoiden suhde D/d ja eristeen εr. Ulkovaippa on kentän ulkopuolella, joten se ei vaikuta impedanssiin.
+**Perustelu:** Ominaisimpedanssi on Z₀ = (138/√εr) · log(D/d). Siihen vaikuttavat siis vain halkaisijoiden suhde D/d ja eristeen εr. Ulkovaippa on kentän ulkopuolella, joten se ei vaikuta impedanssiin. Johtimien resistiivisyys vaikuttaa vaimennukseen (ks. 56021), mutta ei ominaisimpedanssiin.
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 13.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 43.). Vaihtoehto e lisätty.
 
 ### 56009. Kaksielementtisen kvadi-antennin vahvistus
 - ❌ a) riippuu pääasiassa elementtien keskinäisestä etäisyydestä
