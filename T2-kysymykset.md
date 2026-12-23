@@ -63,6 +63,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
 
+### 52006. Radioaallot ovat
+- ✅ a) sähkömagneettista värähtelyä
+- ❌ b) kosmista säteilyä
+- ❌ c) eletrodien liikettä atomista toiseen
+- ❌ d) ionosfäärin värähtelyä
+
+**Perustelu:** Radioaallot ovat sähkömagneettisia aaltoja, kuten valokin, mutta niiden taajuus on paljon pienempi (ks. 57001 ja 52007).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 44.).
+
 ### 52007. Sähkömagneettisen aallon sähkökenttä ja magneettikenttä
 - ❌ a) ovat molemmat kohtisuorassa maanpintaa vastaan
 - ✅ b) ovat molemmat kohtisuorassa aallon etenemissuuntaa vastaan
@@ -495,6 +505,16 @@ Vrt. 53008 (sama kuva) ja 53033 (rinnakkaispiiri).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 2.).
 
+### 53023. Kuvassa 3-7a on tasasuuntaajan suodatin, joka
+- ❌ a) on tarkoitettu 550 V tasajännitteelle
+- ❌ b) voi SSB-käytössä antaa 400 mA tasavirran
+- ✅ c) on tyypillinen kaksiputkisen sähkötyslähettimen (15 W) anodivirtalähde
+- ✅ d) sisältää rautasydämisen kuristimen
+
+**Perustelu:** Kuvan 3-7a suodatin on kuristimella ja kondensaattoreilla tehty tasasuuntaajan suodatin. Rautasydäminen kuristin tasoittaa sykkivää tasajännitettä. Avaimen mukaan se on pienen, noin 15 W:n kaksiputkisen CW-lähettimen anodivirtalähde. Komponenttien arvot eivät sovi 550 V:lle eivätkä 400 mA:lle. Vrt. kuva 3-7b (53024).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 44.).
+
 ### 53024. Kuvan 3-7b mukaista suodatinta käytetään
 - ❌ a) lähettimen perustaajuuden harmonisten yliaaltojen vaimentamiseen antennin syöttöjohdossa
 - ❌ b) antenninvirittimenä
@@ -615,10 +635,14 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ✅ b) häiriönrajoitin (ANL)
 - ❌ c) automaattinen tehotason säädin (ALC)
 - ❌ d) mikrofonivahvistuksen säätö (MIC GAIN)
+- ✅ e) automaattinen vahvistuksen säätö (AGC)
+- ✅ f) jatkuvasäätöinen oskillaattori (VFO)
 
-**Perustelu:** Suurtaajuusvaimennin (ks. 54038) ja häiriönrajoitin (ANL, Automatic Noise Limiter, vrt. 54015) ovat vastaanottimen toimintoja. ALC säätää lähettimen tehotasoa, ja mikrofonivahvistus kuuluu lähetinpuolelle.
+**Perustelu:** Suurtaajuusvaimennin (ks. 54038) ja häiriönrajoitin (ANL, Automatic Noise Limiter, vrt. 54015) ovat vastaanottimen toimintoja. ALC säätää lähettimen tehotasoa, ja mikrofonivahvistus kuuluu lähetinpuolelle. AGC (ks. 54022) ja VFO kuuluvat vastaanottimeen. Huomaa ero: AGC on vastaanottimessa, ALC lähettimessä.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 42.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 44.). Vaihtoehdot e ja f lisätty.
 
 ### 54003. 432 MHz:n vastaanotin varustetaan antenniin sijoitetulla etuvahvistimella (mastovahvistimella), jolloin aikaisemmin kohinaan peittynyt signaali nousee 6 dB kohinan yläpuolelle, sillä
 - ❌ a) vastaanotin on nyt paremmin sovitettu antenniin
@@ -852,6 +876,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Korkea ensimmäinen välitaajuus antaa hyvän peilitaajuusvaimennuksen, ja matala toinen välitaajuus hyvän selektiivisyyden (ks. 54035). Useampi oskillaattori tarkoittaa enemmän sekoitustuloksia, jotka voivat kuulua vihellyksinä (ks. 54034). Suurtaajuusvahvistinta tarvitaan silti herkkyyden vuoksi (ks. 54004).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 25.).
+
+### 54030. Vastaanottimen välitaajuus on 605 kHz. Kun vastaanotin on viritetty taajuudelle 8,1 MHz, samanaikaisesti kuuluu kaksi asemaa. Paikallisoskillaattorin taajuus on alempi kuin asteikolle merkitty kuunneltava taajuus. Mitkä ovat edellä mainittujen kahden aseman taajuudet ?
+- ✅ a) 6890 kHz
+- ❌ b) 7495 kHz
+- ✅ c) 8100 kHz
+- ❌ d) 9310 kHz
+
+**Perustelu:** Oskillaattorin taajuus on 8100 − 605 = 7495 kHz, mikä on harhautus. Välitaajuudelle osuvat 7495 + 605 = 8100 kHz (haluttu asema) ja 7495 − 605 = 6890 kHz (peilitaajuus). Peilitaajuus on 2 × välitaajuus = 1210 kHz halutusta taajuudesta, oskillaattorin puolella. Vrt. 54017.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 44.).
 
 ### 54033. Supervastaanottimen peilitaajuusvaimennus määräytyy lähinnä
 - ✅ a) suurtaajuusvahvistimen kaistanleveyden perusteella
@@ -2327,6 +2361,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Talviyönä ionisaatio on vähäistä, joten korkeat HF-alueet sulkeutuvat. D-kerros on kadonnut, joten alemmat alueet (80 m ja 40 m) toimivat hyvin noin 1500 km:n etäisyydelle (vrt. 57013). 144 MHz ei heijastu ionosfääristä.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 12.).
+
+### 57016. Malmössä, Ruotsin eteläkärjessä asuva SM7YGR haluaa päiväsaikaan pitää yhteyttä Keski-Suomeen hyvän ystävänsä OH6XVT:n kanssa. Pohdittuaan asiaa he toteavat yhteyden useimmiten onnistuvan
+- ❌ a) 1,8 MHz:n alueella
+- ❌ b) taajuudella 3 699 kHz
+- ✅ c) 7 MHz:n alueella
+- ❌ d) 21 MHz:n alueella
+
+**Perustelu:** Etäisyys on noin 1000–1200 km. Päivällä D-kerros vaimentaa 1,8 MHz:ä ja 3,5 MHz:ä (ks. 57013). 21 MHz:llä tämä etäisyys jää usein katvealueelle (vrt. 57006). 7 MHz:n alue on päivällä luotettava tällaisille matkoille (vrt. 57014).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 44.).
 
 ### 57017. Auringonpilkkujen
 - ❌ a) minimin ja maksimin ero on noin 11 vuotta
