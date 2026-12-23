@@ -187,6 +187,20 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 4.).
 
+### 52041. Radioamatööri työskentelee siirrettävällä asemalla. Virtalähteenä käytettävän akun kapasiteetti on 50 Ah (ampeerituntia). Radio kuluttaa virtaa kuuntelulla 2,5 A ja lähetyksellä 12,5 A. Sähköä riittää
+- ✅ a) 4 tunniksi, vaikka lähetin olisi päällä koko ajan
+- ❌ b) 10 tunniksi, jos lähetin on päällä kolmasosan ajasta
+- ✅ c) 10 tunniksi, jos lähetin on päällä neljäsosan ajasta
+- ❌ d) 12 tunniksi, jos lähetin on päällä viidesosan ajasta
+
+**Perustelu:** Käyttöaika on akun kapasiteetti jaettuna keskivirralla:
+- Jatkuva lähetys: 50 Ah / 12,5 A = 4 h.
+- Lähetys 1/4 ajasta: keskivirta on 0,75 × 2,5 + 0,25 × 12,5 = 5 A, joten aika on 10 h.
+- Lähetys 1/3 ajasta: keskivirta on noin 5,83 A, joten aika on noin 8,6 h.
+- Lähetys 1/5 ajasta: keskivirta on 4,5 A, joten aika on noin 11,1 h eikä 12 h.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 32.).
+
 ### 52043. Sähkötyslähetteen (CW) kaistanleveys riippuu
 - ✅ a) sähkötysnopeudesta
 - ✅ b) avainsuodattimen aikavakiosta
@@ -441,6 +455,16 @@ Vrt. 53008 (sama kuva) ja 53033 (rinnakkaispiiri).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
 
+### 53029. Kuvan 3-3a suodatin on toiminnaltaan
+- ❌ a) ylipäästösuodatin
+- ❌ b) alipäästösuodatin
+- ❌ c) kaistanpäästösuodatin
+- ✅ d) kaistanestosuodatin
+
+**Perustelu:** Kuvan 3-3a suodatin on kaistanestosuodatin. Vrt. kuva 3-3b, joka on kaistanpäästösuodatin (ks. 53021).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 32.).
+
 ### 53031. Sarjapiirin kelan induktanssi on 7,3 mH ja kondensaattorin kapasitanssi on 0,3 µF. Piirin impedanssi on minimissä taajuudella
 - ❌ a) 34 Hz
 - ❌ b) 3000 Hz
@@ -528,11 +552,13 @@ Vrt. 53008 (sama kuva) ja 53033 (rinnakkaispiiri).
 - ❌ b) kytkemällä useita välitaajuusvahvistusasteita peräkkäin
 - ❌ c) suurentamalla suurtaajuusvahvistusta
 - ✅ d) suurentamalla välitaajuutta
+- ❌ e) parantamalla välitaajuusselektiivisyyttä
 
-**Perustelu:** Peilitaajuus on 2 × välitaajuus päässä halutusta taajuudesta, ja se on suodatettava pois ennen sekoitinta. Välitaajuusasteet eivät siksi auta. Suurempi välitaajuus siirtää peilitaajuuden kauemmas. Monisekoitteisessa vastaanottimessa ensimmäinen välitaajuus voi olla korkea. Pelkkä vahvistuksen lisäys ei paranna selektiivisyyttä. Ks. myös 54021.
+**Perustelu:** Peilitaajuus on 2 × välitaajuus päässä halutusta taajuudesta, ja se on suodatettava pois ennen sekoitinta. Välitaajuusasteet eivät siksi auta. Suurempi välitaajuus siirtää peilitaajuuden kauemmas. Monisekoitteisessa vastaanottimessa ensimmäinen välitaajuus voi olla korkea. Pelkkä vahvistuksen lisäys ei paranna selektiivisyyttä. Ks. myös 54021. Peilitaajuus on muutettu jo samalle välitaajuudelle kuin haluttu signaali, joten välitaajuussuodatin ei erota niitä toisistaan. Peilitaajuus on vaimennettava ennen sekoitinta.
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 32.). Vaihtoehto e lisätty.
 
 ### 54007. Ensimmäisen sekoitusasteen ylikuormittumista vähennetään
 - ❌ a) suurentamalla suurtaajuusvahvistusta
@@ -1635,6 +1661,21 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 25.).
 
+### 56036. 3,5 MHz:n puoliaaltodipolin impedanssi on 50 + j25 ohmia. Antennia syötetään 75 ohmin nauhajohdolla. Totta on, että
+- ✅ a) seisovan aallon suhde (SWR) antennissa on noin 1,8
+- ✅ b) antennista heijastuva teho on 8 % etenevästä tehosta
+- ❌ c) antenni ei voi toimia, koska seisovan aallon suhde (SWR) on liian suuri
+- ❌ d) epäsovituksen vuoksi syöttöjohto vaimentaa lähetystehoa ainakin 6 dB
+
+**Perustelu:**
+- Heijastuskerroin on Γ = (Z − Z0)/(Z + Z0) = (−25 + j25)/(125 + j25), ja sen itseisarvo on |Γ| = 35,4 / 127,5 ≈ 0,28.
+- SWR = (1 + 0,28)/(1 − 0,28) ≈ 1,8.
+- Heijastuva teho on |Γ|² ≈ 0,077 eli noin 8 %. Se vastaa vain noin 0,35 dB:n epäsovitushäviötä.
+
+SWR 1,8 on täysin käyttökelpoinen arvo (vrt. 56063 ja 56064).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 32.).
+
 ### 56037. Totta on, että
 - ✅ a) antennia ei tarvitse mitoittaa tarkasti tietylle taajuudelle, ellei aio työskennellä yksinomaan tällä taajuudella
 - ❌ b) antennin syöttöjohto mitoitetaan aina puolen aallonpituuden monikerran mittaiseksi
@@ -1788,10 +1829,13 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ✅ b) antennin lähtökulma saadaan matalaksi
 - ✅ c) voidaan valita keliin nähden sopivin lähtökulma eri korkeudella olevista antenneista
 - ✅ d) jotta antennit voidaan kerrostaa (stacking)
+- ❌ e) antennin kääntäminen helpottuu
 
-**Perustelu:** Päällekkäin kerrostetut antennit kaventavat pystysuuntaista keilaa ja laskevat lähtökulmaa, mikä hyödyttää DX-yhteyksiä (ks. 57012). Eri korkeuksilla olevilla antenneilla on eri lähtökulmat, ja niistä voi valita kelin mukaan. Vaakasuuntainen keila ei kapene, joten sivulta tulevat häiritsevät asemat eivät vaimene (vrt. 56015).
+**Perustelu:** Päällekkäin kerrostetut antennit kaventavat pystysuuntaista keilaa ja laskevat lähtökulmaa, mikä hyödyttää DX-yhteyksiä (ks. 57012). Eri korkeuksilla olevilla antenneilla on eri lähtökulmat, ja niistä voi valita kelin mukaan. Vaakasuuntainen keila ei kapene, joten sivulta tulevat häiritsevät asemat eivät vaimene (vrt. 56015). Päällekkäin asennettujen antennien kääntäminen on raskaampaa, ei helpompaa.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 32.). Vaihtoehto e lisätty.
 
 ### 56056. Maatasoantenni eli GP (Ground Plane) on kerrostaloasujalle hyvä kompromissiantenni, koska
 - ❌ a) sitä on käänneltävä eri suuntiin
@@ -2297,6 +2341,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Mittausketju on vahvistin → 10 dB:n vaimennin (kestää 150 W) → tehomittari → keinokuorma. Vaimennin pudottaa tehon kymmenesosaan eli 15 wattiin, joten 20 W:n tehomittari ja 20 W:n keinokuorma riittävät. Tasavirtamittarilla ei voi mitata RF-tehoa.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
+
+### 58017. 20 Hz:n poikkeama nimellisestä taajuudesta 50 MHz:n alueella vastaa suhdelukua
+- ❌ a) 2 x 10⁻⁸ = 0,02 ppm
+- ✅ b) 4 x 10⁻⁷ = 0,4 ppm
+- ❌ c) 2 x 10⁻⁶ = 2 ppm
+- ❌ d) 2 x 10⁻³ = 2500 ppm
+
+**Perustelu:** 20 Hz / 50 000 000 Hz = 4 × 10⁻⁷ = 0,4 ppm (ppm = miljoonasosa).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 32.).
 
 ### 58018. Lähettimen kantoaaltoteho on 100 W. Lähetteen toista harmonista eli kerrannaista on vaimennettu 53 dB kantoaaltoon verrattuna. Toisen harmonisen teho on
 - ❌ a) 100 µW
