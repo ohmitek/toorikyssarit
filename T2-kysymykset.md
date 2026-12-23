@@ -511,7 +511,7 @@ Vrt. 53008 (sama kuva) ja 53033 (rinnakkaispiiri).
 - ✅ c) on tyypillinen kaksiputkisen sähkötyslähettimen (15 W) anodivirtalähde
 - ✅ d) sisältää rautasydämisen kuristimen
 
-**Perustelu:** Kuvan 3-7a suodatin on kuristimella ja kondensaattoreilla tehty tasasuuntaajan suodatin. Rautasydäminen kuristin tasoittaa sykkivää tasajännitettä. Avaimen mukaan se on pienen, noin 15 W:n kaksiputkisen CW-lähettimen anodivirtalähde. Komponenttien arvot eivät sovi 550 V:lle eivätkä 400 mA:lle. Vrt. kuva 3-7b (53024).
+**Perustelu:** Kuvan 3-7a suodatin on kuristimella ja kondensaattoreilla tehty tasasuuntaajan suodatin. Rautasydäminen kuristin tasoittaa sykkivää tasajännitettä. Avaimen mukaan se on pienen, noin 15 W:n kaksiputkisen CW-lähettimen anodivirtalähde. Avaimen mukaan se ei ole 550 V:n eikä 400 mA:n lähde. Vrt. kuva 3-7b (53024).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 44.).
 
