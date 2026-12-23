@@ -33,6 +33,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 13.).
 
+### 52004. Kondensaattorille on sähkön varastona ominaista, että
+- ✅ a) se voi varastoida sitä enemmän sähköenergiaa, mitä suuremman sähkökentänvoimakkuuden sen eristysaine kestää
+- ❌ b) sen sähkönvarauskyky on erittäin suuri tilavuuteen verrattuna
+- ❌ c) tantaalikondensaattoreihin voi varata myös vaihtojännitettä
+- ✅ d) tasasuuntaajan suodatinkondensaattorista voi saada sähköiskun, vaikka laite ei ole ollut kytkettynä sähköverkkoon viiteen viikkoon
+
+**Perustelu:** Kondensaattorin energia on W = ½ C U², joten mitä suuremman jännitteen eriste kestää, sitä enemmän energiaa mahtuu. Ilman purkausvastusta suurjännitekondensaattori voi pitää varauksensa viikkoja (ks. 52040 ja 55032). Tantaalikondensaattori on polarisoitu, joten se kestää vain tasajännitettä. Akkuun verrattuna kondensaattorin energiatiheys on pieni.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.).
+
 ### 52005. Käämin magneettikentän voimakkuus riippuu
 - ✅ a) käämissä kulkevan sähkövirran voimakkuudesta
 - ❌ b) käämissä kulkevan virran suunnasta
@@ -214,6 +224,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 **Perustelu:** Kuvan 3-6 suodatin on kaksi peräkkäistä π-osaa. Keskimmäinen C2 on kummankin osan yhteinen kondensaattori, joten se on kahden puolikkaan summa eli noin 2 × C1. Koska tulo ja lähtö ovat molemmat 50 Ω, suodatin on symmetrinen (C1 = C3) eikä sovita impedansseja.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 13.).
+
+### 53011. Kuvassa 3-5 esitetyn 36 MHz:n rinnakkaispiirin induktanssi on L2 ja kapasitanssi on C2. Kuinka suuri kapasitanssi piiriin on lisättävä, jotta se olisi resonanssissa 18 MHz:n alueella?
+- ❌ a) (1/2) * C2
+- ❌ b) C2
+- ❌ c) 2 * C2
+- ✅ d) 3 * C2
+
+**Perustelu:** Resonanssitaajuus on f ∝ 1/√C, joten taajuuden puolittaminen vaatii nelinkertaisen kapasitanssin (4 × C2). Piirissä on jo C2, joten lisättävä kapasitanssi on 4 × C2 − C2 = 3 × C2.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.).
 
 ### 53013. Kun kuvassa 3-1b olevaan CR-piiriin kytketään tasajännite,
 - ✅ a) vastuksen R virta on aluksi U / R
@@ -807,6 +827,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla. S
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 12.).
 
+### 55035. Putkipääteasteen neutralointi
+- ❌ a) on tarpeen vain maattohilavahvistimessa
+- ❌ b) on tehtävä erikseen kaikilla taajuusalueilla
+- ✅ c) tehdään itsevärähtelyn estämiseksi
+- ❌ d) estää suojahilasta aiheutuvan avaruusvarauksen
+
+**Perustelu:** Neutrointi kumoaa hilan ja anodin välisen kapasitanssin takaisinkytkennän, joka voisi saada asteen värähtelemään itsestään (ks. 55014 ja 55055). Maattohilavahvistimessa hila on maadoitettu ja toimii suojana, joten neutrointia ei yleensä tarvita. Kerran oikein tehty neutrointi toimii kaikilla alueilla.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.).
+
 ### 55039. Säteilyhäviöiden osuus kokonaistehohäviöistä pyritään saamaan mahdollisimman suureksi
 - ✅ a) antennissa
 - ❌ b) keinokuormassa
@@ -1084,6 +1114,20 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 6.).
 
+### 56014. Puoliaaltodipoli on mitoitettu taajuudelle 3,67 MHz. Kun antennia syötetään 75 ohmin nauhajohdolla, seisovan aallon suhde (SWR) taajuudella 3,53 MHz on 2,5. Totta on, että
+- ❌ a) antenni ei toimi taajuudella 3,53 MHz, koska SWR on yli 1,5
+- ❌ b) antennin kokonaispituutta on lisättävä viidellä metrillä, mikäli antenni aiotaan saada vireeseen taajuudella 3 510 kHz
+- ✅ c) antenni toimii myös taajuusalueen alapäässä, mutta lähettimen suojaamiseksi on hyvä käyttää viritintä
+- ✅ d) resonanssitaajuudella 75 ohmin syöttöjohto voidaan kytkeä 1 : 1 balunilla suoraan lähettimeen, jonka impedanssi on 50 ohmia
+
+**Perustelu:**
+- a) Antenni säteilee, vaikka SWR on 2,5. Raja 1,5 ei ole toimivuuden raja (vrt. 56037).
+- b) λ/2 ≈ 142,5 / f eli 38,8 m (3,67 MHz) ja 40,6 m (3,51 MHz). Lisäystä tarvitaan noin 1,8 m, ei 5 m.
+- c) Viritin sovittaa impedanssin lähettimelle sopivaksi.
+- d) Resonanssissa SWR on 75/50 = 1,5, joka on hyväksyttävä (vrt. 56013).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.).
+
 ### 56015. Kun neljä vahvistukseltaan 14 dBd yagi-antennia asennetaan rinnakkain, antenniryhmän
 - ❌ a) teoreettinen vahvistus on 17 dBd
 - ✅ b) teoreettinen vahvistus on 20 dBd
@@ -1176,6 +1220,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Silmukalla ei ole vapaita päitä, joten päävaikutusta ei ole. Quadin säteilijä on noin 1,02 λ eli hieman yli aallonpituuden, kun dipoli on lyhennetty noin 95 %:iin λ/2:sta. Heijastaja on muutaman prosentin pitempi. Kun syöttöpiste on ala- tai yläreunassa, polarisaatio on vaakasuora, ja kun se on sivulla, polarisaatio on pystysuora (ks. 56039).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 7.).
+
+### 56032. Nauhajohdon ominaisimpedanssiin Zo vaikuttaa olennaisesti
+- ✅ a) johtimen paksuus
+- ✅ b) johtimien välinen etäisyys
+- ❌ c) johdinlangan resistiivisyys
+- ✅ d) eristysaineen suhteellinen eristevakio
+
+**Perustelu:** Nauhajohdon ominaisimpedanssi on Z₀ ≈ (276/√εr) · log(2D/d), jossa D on johtimien väli ja d johtimen paksuus. Resistiivisyys vaikuttaa vain häviöihin. Koaksiaalikaapelin vastaava kaava on kysymyksessä 56008.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.).
 
 ### 56033. Nelielementtisen yagi-antennin
 - ✅ a) vahvistus on riippuvainen puomin pituudesta
@@ -1420,12 +1474,14 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ✅ d) troposfäärin inversiokerroksen avulla
 - ❌ e) aliavaruuden avulla
 - ❌ f) coriollis-virtauksen avulla
+- ✅ g) troposfäärisironnan avulla
 
-**Perustelu:** VHF:llä on monta etenemistapaa, joilla pääsee optista horisonttia kauemmas: meteorien ionisaatiovanat, sporadinen E (ks. 57004), revontulet (ks. 57023) ja tropokanavoituminen inversiokerroksessa (ks. 57007). "Aliavaruus" ja "coriolis-virtaus" ovat keksittyjä vaihtoehtoja.
+**Perustelu:** VHF:llä on monta etenemistapaa, joilla pääsee optista horisonttia kauemmas: meteorien ionisaatiovanat, sporadinen E (ks. 57004), revontulet (ks. 57023) ja tropokanavoituminen inversiokerroksessa (ks. 57007). Myös troposfäärisironta toimii (ks. 57033). "Aliavaruus" ja "coriolis-virtaus" ovat keksittyjä vaihtoehtoja.
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 18.). Vaihtoehdot e ja f lisätty.
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.). Vaihtoehto g lisätty.
 
 ### 57005. 432 MHz:n alueella yhteyksiä voidaan saada
 - ✅ a) revontuliheijastuman (Aurora) avulla Suomesta Ruotsiin
@@ -1670,10 +1726,13 @@ Huom.: Kysymyksessä 58025 (iso maattohilavahvistin) hilavirtamittari on avaimen
 - ❌ b) tehoa ei voi mitata, koska oskilloskoopin taajuusalue ei ole riittävä
 - ✅ c) teho on 20 000 mW
 - ✅ d) teho on 0,02 kW
+- ❌ e) teho on 1,6 W
 
 **Perustelu:** 10 dB:n vaimennus tarkoittaa jännitteessä kerrointa √10 ≈ 3,16, joten todellinen jännite on 28,3 × 3,16 ≈ 89,5 Vpp. Huippujännite on 44,7 V ja tehollisarvo 44,7 / √2 ≈ 31,6 V. Teho on P = U²/R = 31,6² / 50 ≈ 20 W, mikä on sama kuin 20 000 mW ja 0,02 kW. Oskilloskoopin 50 MHz:n kaista riittää 28 MHz:n signaalille.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 4.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.). Vaihtoehto e lisätty.
 
 ### 58012. Yleismittarin tasajännitteen suurin mittausalue on 500 VDC. Haluat mitata 3 kV:n tasajännitettä, jolloin rakennat kuvassa 8-1 nähtävän erillisvastuksista R1 ja R2 muodostetun jännitejakajan. Oikea erillisvastuksista koottu yhdistelmä on
 - ❌ a) 5 kpl 330 kilo-ohmin 0,5 W vastuksia rinnankytkettyinä (R1) sekä 2 kpl 47 kilo-ohmin 0,5 W vastuksia rinnankytkettyinä (R2)
@@ -1940,10 +1999,13 @@ Huom.: Kysymyksessä 59014 (432 MHz) television antennijohtoon kytketty kaistane
 - ❌ b) naapurin metsästyskoiran GPS-seurantalaite
 - ✅ c) omat tai lähinaapurien sähkölaitteet
 - ✅ d) jonkin sähkö- tai radiolaitteen aiheuttama radiohäiriö
+- ✅ e) huonosti viritetyn lineaarisen tehovahvistimen käyttö
 
-**Perustelu:** Hapettunut liitos toimii diodin tavoin ja synnyttää harmonisia ja sekoitustuloksia (vrt. 59009). Television häiriö voi tulla myös sähkölaitteista tai muista radiolaitteista, joten aina se ei johdu radioamatööristä. Koiran GPS-seurantalaite (155 MHz) lähettää vain vähän ja harvoin.
+**Perustelu:** Hapettunut liitos toimii diodin tavoin ja synnyttää harmonisia ja sekoitustuloksia (vrt. 59009). Television häiriö voi tulla myös sähkölaitteista tai muista radiolaitteista, joten aina se ei johdu radioamatööristä. Koiran GPS-seurantalaite (155 MHz) lähettää vain vähän ja harvoin. Myös huonosti viritetty lineaarivahvistin tuottaa harmonisia ja harhalähetteitä (vrt. 59010).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 16.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.). Vaihtoehto e lisätty.
 
 ### 59025. Radioamatööriasemasi häiritsee naapurin kiinteää laajakaistayhteyttä. Häiriöitä voi ehkäistä, kun
 - ✅ a) pyydät naapuriasi asentamaan laajakaistan päätelaitteen yhteyteen radiotaajuussuodattimen
