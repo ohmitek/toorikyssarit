@@ -103,6 +103,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 16.).
 
+### 52015. Kvartsikide on erinomainen komponentti kaistanpäästösuodattimeen, koska
+- ✅ a) kvartsikide muodostaa erittäin vähähäviöisen virityspiirin
+- ❌ b) kvartsikiteen Q-arvo on pieni
+- ❌ c) kvartsikiteen induktanssi on pieni
+- ❌ d) kvartsikiteen kynnysjännite on vain 0,7 volttia
+
+**Perustelu:** Kide on erittäin vähähäviöinen resonaattori, jonka Q-arvo on hyvin suuri (ks. 52014). Siksi siitä saa jyrkkäreunaisia ja kapeita suodattimia (vrt. 53025). Kiteen sijaiskytkennän induktanssi on suuri. Kynnysjännite on diodin ominaisuus, eikä kiteellä ole sellaista.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 36.).
+
 ### 52017. Kuvan 2-1 muuntajan toisiokäämissä on keskiulosotto, joten
 - ✅ a) jännite A-B on yhtäsuuri kuin jännite B-C
 - ✅ b) ensiökäämin virta voi olla puolet toisiokäämin A-C virrasta
@@ -1995,6 +2005,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
 
+### 56069. Erään 30 m korkean antennin hyötysuhde 135 kHz:n radioamatöörialueella on 1 %. Antennia syötetään 100 W lähettimellä. Totta on, että
+- ❌ a) tehosta 99 W säteilee ja 1 W kuluu häviöihin
+- ✅ b) tehosta 1 W säteilee ja 99 W kuluu häviöihin
+- ❌ c) antennin säteilyteho (ERP) on lähes 100 W
+- ✅ d) antennin säteilyteho (ERP) on noin 1 W
+
+**Perustelu:** Hyötysuhteella 1 % 100 W:sta säteilee vain 1 W. Loput 99 W kuluu maadoitus-, kela- ja johdinhäviöihin. Pitkäaaltoalueella (λ ≈ 2,2 km) 30 m:n antenni on sähköisesti hyvin lyhyt, joten sen säteilyresistanssi on pieni ja häviöt hallitsevat.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 36.).
+
 ### 56071. Toistinasemalla on käytössä ympärisäteilevät antennit (pystydipolit) 145 ja 434 MHz:n alueilla. Molempiin antenneihin on kytketty samantehoiset lähettimet. Omalta asemaltasi on suora näköyhteys toistinasemalle ja sinulla on molemmille taajuusalueelle omat pystydipolit. Totta on, että
 - ❌ a) kummastakin antennista saat yhtä voimakkaan signaalin
 - ❌ b) 145 MHz:n antennista saa kolminkertaisen tehon 434 MHz:n antenniin verrattuna
@@ -2086,12 +2106,14 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ e) esiintyy myös 144 MHz:n alueella
 - ✅ f) voidaan vähentää vastaanottamalla lähetettä kahden antennin avulla
 - ❌ g) voidaan kokonaan poistaa vastaanottimen vahvistusta säätämällä (AGC)
+- ❌ h) ei esiinny D-kerroksen estämänä 1,8 MHz:n alueella
 
-**Perustelu:** Häipymä syntyy, kun sama signaali saapuu useaa reittiä (eri hypyt tai kerrokset) ja eri vaiheissa, jolloin osat vahvistavat tai kumoavat toisiaan. Signaali voi hetkellisesti kadota kokonaan. Avaimen mukaan syy on monitie-eteneminen eikä F-kerroksen ionisaation vaihtelu. Häipymää voi vähentää tilajakovastaanotolla (diversity) eli kahdella erillään olevalla antennilla, koska ne harvoin häipyvät yhtä aikaa. AGC tasoittaa vaihtelua, mutta ei voi palauttaa kokonaan kadonnutta signaalia. Avaimen mukaan ionosfäärihäipymää ei esiinny 144 MHz:llä, koska ionosfääri ei yleensä heijasta sitä.
+**Perustelu:** Häipymä syntyy, kun sama signaali saapuu useaa reittiä (eri hypyt tai kerrokset) ja eri vaiheissa, jolloin osat vahvistavat tai kumoavat toisiaan. Signaali voi hetkellisesti kadota kokonaan. Avaimen mukaan syy on monitie-eteneminen eikä F-kerroksen ionisaation vaihtelu. Häipymää voi vähentää tilajakovastaanotolla (diversity) eli kahdella erillään olevalla antennilla, koska ne harvoin häipyvät yhtä aikaa. AGC tasoittaa vaihtelua, mutta ei voi palauttaa kokonaan kadonnutta signaalia. Avaimen mukaan ionosfäärihäipymää ei esiinny 144 MHz:llä, koska ionosfääri ei yleensä heijasta sitä. 1,8 MHz:llä D-kerros vaimentaa päivällä (ks. 57013), mutta öisin signaali kulkee ionosfäärin kautta, ja häipymää esiintyy.
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 16.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 28.). Vaihtoehdot e, f ja g lisätty.
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 36.). Vaihtoehto h lisätty.
 
 ### 57010. Ionosfäärin kerroksista
 - ✅ a) alin on D-kerros
@@ -2311,6 +2333,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Spektrianalysaattori näyttää jokaisen taajuuskomponentin tason erikseen. Sen tulo kestää vain milliwatteja, joten väliin tarvitaan vaimennin, joka kestää lähettimen koko tehon (vrt. 58014). Volttimittari näyttää vain kokonaistason, eikä ampeerimittari kerro mitään harmonisista.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
+
+### 58002. Spektrianalysaattorilla voidaan mitata
+- ❌ a) signaalin aaltomuotoa
+- ✅ b) signaalin harmonisten komponenttien taajuudet
+- ❌ c) signaalin vaihekulmaa
+- ✅ d) lähettimen ei-harmoonisten harhalähetteiden tehot
+
+**Perustelu:** Spektrianalysaattori näyttää signaalin taajuustasossa: amplitudin tai tehon taajuuden funktiona. Sillä näkee harmoniset ja muut harhalähetteet tasoineen. Aaltomuoto ja vaihe mitataan aikatasossa oskilloskoopilla (vrt. 58027).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 36.).
 
 ### 58006. 1000 watin lineaarisen putkipäätevahvistimen virittämisessä välttämättömiä mittalaitteita ovat
 - ❌ a) anodijännitemittari vahvistimen ottaman tasasähkötehon määrittämiseen
