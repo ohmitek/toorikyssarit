@@ -133,6 +133,20 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 15.).
 
+### 52035. Syötät autossa olevaa lähetinvastaanotinta 3 metrin pituisella parikaapelilla, jonka halkaisija d = 0,75 mm. Käyttöohjeiden mukaisesti lähettimen virrankulutus on noin 20 ampeeria 12 voltin jännitteellä. Totta on, että
+- ✅ a) lähetyksessä jännite putoaa niin paljon, että laite lakkaa toimimasta
+- ❌ b) lähetin toimii muuten normaalisti, mutta lähetysteho putoaa noin 20 %
+- ❌ c) jännitehäviö on vain noin 0,5 V, joten lähetin toimii normaalisti
+- ❌ d) laitteessa oleva ylivirran rajoitin pitää syöttöjännitteen vakaana virtajohdon häviöistä huolimatta
+
+**Perustelu:**
+- Johtimen poikkipinta-ala on π · (0,375 mm)² ≈ 0,44 mm².
+- Virta kulkee meno- ja paluujohtimessa, joten johdinta on 6 m. Kuparin resistanssi on R = 0,0175 Ω·mm²/m × 6 m / 0,44 mm² ≈ 0,24 Ω.
+- 20 A:n virralla jännitehäviö on 0,24 Ω × 20 A ≈ 4,8 V, joten laitteelle jää noin 7 V, eikä se toimi.
+- Ylivirtasuoja ei nosta jännitettä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 26.).
+
 ### 52036. 400 mW zenerdiodilla vakavoidaan oskillaattorin 9,1 V käyttöjännite. Oskillaattorin ottama virta on 20 mA. Kun zenerdiodin etuvastus pudottaa jännitettä 4,7 V, etuvastuksessa kuluu tehoa
 - ❌ a) 94 mW
 - ❌ b) 400 mW
@@ -407,6 +421,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ## 54000 Vastaanottimet
 
+### 54003. 432 MHz:n vastaanotin varustetaan antenniin sijoitetulla etuvahvistimella (mastovahvistimella), jolloin aikaisemmin kohinaan peittynyt signaali nousee 6 dB kohinan yläpuolelle, sillä
+- ❌ a) vastaanotin on nyt paremmin sovitettu antenniin
+- ❌ b) vastaanottimeen tuleva kohina vähenee 6 dB
+- ✅ c) etuvahvistin kumoaa antennikaapelissa aiheutuvan signaalin vaimentumisen
+- ✅ d) vastaanottimeen tuleva signaali ei huku vastaanottimen omaan kohinaan
+
+**Perustelu:** Kaapelin vaimennus ennen ensimmäistä vahvistinta heikentää kohinalukua suoraan. Antennin luona oleva LNA vahvistaa signaalin ennen kaapelia, jolloin kaapelin häviöt ja vastaanottimen oma kohina eivät enää määrää herkkyyttä (ks. 54024 ja 54005). Antennista tuleva kohina ei vähene, mutta signaali-kohinasuhde paranee.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 26.).
+
 ### 54004. Suurtaajuusvahvistimen tehtävä vastaanottimessa on
 - ❌ a) antennikaapelin häviöiden kumoaminen
 - ❌ b) peilitaajuuksien poistaminen
@@ -457,6 +481,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Viereisten asemien erottelu tapahtuu välitaajuudella, jossa on viritetyt piirit ja kapea suodatin, esimerkiksi kidesuodatin (ks. 53025). Suurtaajuusasteet vaikuttavat herkkyyteen ja peilitaajuusvaimennukseen (ks. 54004), mutta eivät viereisten asemien erotteluun.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 18.).
+
+### 54009. Panoraamavastaanotin
+- ❌ a) on SSTV-vastaanottimen toinen nimi
+- ❌ b) tarkoittaa samaa kuin skanneri
+- ✅ c) näyttää vastaanotettavat signaalit
+- ❌ d) toimii vain digitaalisilla lähetteillä
+
+**Perustelu:** Panoraamavastaanotin näyttää taajuuskaistan signaalit graafisesti spektrinä, kuten nykyisten radioiden spektrinäyttö tai vesiputous. Skanneri käy taajuuksia läpi yksi kerrallaan, joten se on eri laite. Panoraamavastaanotin toimii kaikilla lähetelajeilla.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 26.).
 
 ### 54010. Vastaanottimen S-mittari näyttää vastaanotettavaa signaalinvoimakkuutta
 - ❌ a) pientaajuusvahvistimen jälkeen
@@ -2081,6 +2115,16 @@ Huom.: Kysymyksessä 58006 (1000 W:n lineaarinen putkipääte) hilavirtamittari 
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
 
+### 58027. Oskilloskoopin mittapäässä on 10-kertainen vaimennin (10x). Aika-akselin jako-osaa vastaa 10 mikrosekuntia (µs). Siniaallon jakson eli yhden täydellisen syklin pituus kuvaputkella on 5 jako-osaa. Siniaallon taajuus on
+- ❌ a) 2 kHz
+- ✅ b) 20 kHz
+- ❌ c) 50 kHz
+- ❌ d) 200 kHz
+
+**Perustelu:** Jaksonaika on 5 × 10 µs = 50 µs, joten taajuus on 1 / 50 µs = 20 kHz. Mittapään vaimennus vaikuttaa vain jännitteeseen eikä aikaan, joten se on tässä harhautus.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 26.).
+
 ### 58028. Käytät itse rakennettua sähkötyslähetintä (CW) 3,5 MHz:n taajuusalueen alapäässä. Varmistuaksesi, ettet mene alueen ulkopuolelle
 - ✅ a) käytät digitaalisella taajuusnäytöllä varustettua vastaanotinta
 - ✅ b) varustat vastaanottimesi digitaalisella taajuusnäytöllä
@@ -2135,6 +2179,16 @@ Huom.: Kysymyksessä 58006 (1000 W:n lineaarinen putkipääte) hilavirtamittari 
 **Perustelu:** Ilman maadoitusta laitteen runkoon ja johtoihin jää radiotaajuista jännitettä, joka säteilee ja häiritsee (vrt. 59023). Vikatilanteessa runko voi myös tulla jännitteiseksi. Radiotaajuinen signaali kuuluu antennikaapeliin joka tapauksessa, joten b ei ole maadoituksen puuttumisen seuraus.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 18.).
+
+### 59004. Lähettimen radiotaajuisen tehon pääsy sähköverkkoon
+- ✅ a) on osoitus maadoituksen ja verkkosuodattimien puuttumisesta
+- ✅ b) vähenee, kun verkkojohto kierretään ferriittisauvan tai toroidin ympärille
+- ✅ c) voidaan estää verkkosuodattimella
+- ❌ d) ei yleensä aiheuta häiriöitä muille elektroniikkalaitteille, koska nämä on aina varustettava häiriönsuodattimin
+
+**Perustelu:** RF pääsee verkkoon, jos maadoitus tai suodatus puuttuu. Ferriitin ympärille kierretty verkkojohto toimii kuristimena, ja verkkosuodatin estää RF:n pääsyn verkkoon (vrt. 59029 ja 59032). Verkon kautta RF leviää muihin laitteisiin ja häiritsee niitä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 26.).
 
 ### 59005. Jos 21 MHz:n lähetin aiheuttaa häiriöitä televisiovastaanottimeen, syynä voi olla
 - ❌ a) alipäästösuodattimen asentaminen lähettimen liitosjohtoihin
