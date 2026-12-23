@@ -479,6 +479,16 @@ Vrt. 53008 (sama kuva) ja 53033 (rinnakkaispiiri).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
 
+### 53027. Sarjaresonanssipiiriä voidaan käyttää
+- ✅ a) vastaanottimen edessä aaltoloukkuna, jotta lähellä oleva suuritehoinen lähetin eli paikallisasema ei muuttaisi sekoitusasteen toimintapistettä
+- ❌ b) välitaajuussuodattimena
+- ❌ c) rajataajuussuodattimena
+- ✅ d) signaalitiellä sarjaelimenä, jolloin se toimii kaistanpäästösuodattimena
+
+**Perustelu:** Sarjaresonanssipiirin impedanssi on resonanssissa pienin (ks. 53032). Kun se kytketään signaalitieltä maahan, se oikosulkee resonanssitaajuuden, joten se toimii aaltoloukkuna (vrt. 54037). Signaalitiellä sarjassa se päästää läpi vain resonanssitaajuuden, joten se toimii kaistanpäästösuodattimena. Välitaajuussuodattimet tehdään yleensä kiteillä tai peräkkäisillä viritetyillä piireillä (ks. 53025). Rajataajuussuodatin, eli ali- tai ylipäästösuodatin, ei ole yksittäinen resonanssipiiri.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 37.).
+
 ### 53029. Kuvan 3-3a suodatin on toiminnaltaan
 - ❌ a) ylipäästösuodatin
 - ❌ b) alipäästösuodatin
@@ -955,6 +965,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 15.).
 
+### 55011. Kostea kellaritila
+- ❌ a) on suositeltava paikka radioamatöörin laboratorioksi
+- ✅ b) ei sovellu sähköverkkoon kytketyn radiolaitteen sijoituspaikaksi
+- ✅ c) ei ole suositeltava paikka radioamatöörin laboratorioksi
+- ✅ d) soveltuu väliaikaisesti käsiradiopuhelimen käyttöpaikaksi
+
+**Perustelu:** Kosteus lisää sähköiskun vaaraa verkkojännitteisissä laitteissa ja syövyttää laitteita. Paristo- tai akkukäyttöisen käsiradion pienjännite ei ole vaarallinen, joten sitä voi käyttää väliaikaisesti kosteassakin tilassa (vrt. 55022 ja 55033).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 37.).
+
 ### 55012. SSB-signaalin vahvistamiseen voidaan käyttää
 - ✅ a) lineaarisesti toimivaa vahvistinta
 - ❌ b) C-luokassa toimivaa vuorovaihevahvistinta
@@ -1167,6 +1187,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla. S
 **Perustelu:** Ottoteho on 750 V × 0,12 A = 90 W. Lähtöteho on 90 W − 27 W = 63 W, joten hyötysuhde on 63 / 90 = 70 %. Vrt. 55024 ja 55034.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
+
+### 55038. Kuvassa 5-12 on anodi-suojahilamoduloitu päätevahvistin, jonka anodijännite on 600 V, suojahilajännite on 240 V ja suojahilavirta on 9 mA. Suojahilavastuksen resistanssi on
+- ❌ a) 27 kilo-ohmia ja tehonkesto on 2,5 wattia
+- ❌ b) 27 kilo-ohmia ja tehonkesto on 5 wattia
+- ✅ c) 39 kilo-ohmia ja tehonkesto on 5 wattia
+- ❌ d) 68 kilo-ohmia ja tehonkesto on 7,5 wattia
+
+**Perustelu:** Suojahilavastus pudottaa anodijännitteen suojahilajännitteeksi. Sen yli jää 600 − 240 = 360 V, joten R = 360 V / 9 mA = 40 kΩ, ja lähin vakioarvo on 39 kΩ. Teho on 360 V × 9 mA ≈ 3,2 W, joten 5 W:n vastus riittää.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 37.).
 
 ### 55039. Säteilyhäviöiden osuus kokonaistehohäviöistä pyritään saamaan mahdollisimman suureksi
 - ✅ a) antennissa
@@ -2005,6 +2035,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
 
+### 56068. Puoliaaltodipolin impedanssi on noin 73 Ω ja sen syöttöjohdoksi on kytketty 50 Ω koaksiaalikaapeli. Seisovan aallon suhde (SWR) antennin ja syöttöjohdon sovituskohdassa voi olla
+- ❌ a) 1:1
+- ✅ b) 1:1,2
+- ✅ c) 1:1,5
+- ❌ d) 1:2,5
+
+**Perustelu:** Laskennallisesti SWR on 73 / 50 ≈ 1,46, eli noin 1,5. Todellinen impedanssi vaihtelee asennuskorkeuden ja ympäristön mukaan, ja se on usein lähempänä 50:tä ohmia. Siksi avain hyväksyy myös arvon 1,2. Arvoja 1:1 (täydellinen sovitus) ja 2,5 ei saada tällä yhdistelmällä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 37.).
+
 ### 56069. Erään 30 m korkean antennin hyötysuhde 135 kHz:n radioamatöörialueella on 1 %. Antennia syötetään 100 W lähettimellä. Totta on, että
 - ❌ a) tehosta 99 W säteilee ja 1 W kuluu häviöihin
 - ✅ b) tehosta 1 W säteilee ja 99 W kuluu häviöihin
@@ -2177,13 +2217,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ f) maksimin aikana ei voi saada päivisin yhteyksiä 1,8 MHz:n radioamatöörialueella
 - ✅ g) määrää kuvataan auringonpilkkuluvulla, jonka englanninkielinen nimi on Sun Spot Number
 - ❌ h) esiintymistiheyden mitta on pilkkumaksimi
+- ✅ i) vaikutus voidaan havaita myös 50 MHz:n radioamatöörialueella
+- ✅ j) maksimin aikana 14 MHz:n taajuusalue on avoinna jatkuvasti lähes maailman ääriin asti
 
-**Perustelu:** Auringonpilkkujakso on noin 11 vuotta, joten minimistä maksimiin kuluu noin 5–6 vuotta. Maksimin aikana voimakas ionisaatio avaa 21–28 MHz:n alueet, mutta minimin aikana ne ovat usein kiinni (vrt. 57020). Solar Flux (10,7 cm:n radiovuo) on auringon aktiivisuuden mittari eikä jakson nimi. Pilkkujen määrää kuvataan auringonpilkkuluvulla (Sun Spot Number, SSN), joten esiintymistiheyden mitta ei ole "pilkkumaksimi". Maksimien väli on noin 11 vuotta, mutta minimistä maksimiin on vain puolet siitä (a väärin, e oikein). D-kerros vaimentaa 1,8 MHz:ä päivällä aina (ks. 57013), mutta avaimen mukaan väite "ei voi saada yhteyksiä" on liian ehdoton.
+**Perustelu:** Auringonpilkkujakso on noin 11 vuotta, joten minimistä maksimiin kuluu noin 5–6 vuotta. Maksimin aikana voimakas ionisaatio avaa 21–28 MHz:n alueet, mutta minimin aikana ne ovat usein kiinni (vrt. 57020). Solar Flux (10,7 cm:n radiovuo) on auringon aktiivisuuden mittari eikä jakson nimi. Pilkkujen määrää kuvataan auringonpilkkuluvulla (Sun Spot Number, SSN), joten esiintymistiheyden mitta ei ole "pilkkumaksimi". Maksimien väli on noin 11 vuotta, mutta minimistä maksimiin on vain puolet siitä (a väärin, e oikein). D-kerros vaimentaa 1,8 MHz:ä päivällä aina (ks. 57013), mutta avaimen mukaan väite "ei voi saada yhteyksiä" on liian ehdoton. Pilkkumaksimin aikana F2-kerros voi heijastaa jopa 50 MHz:ä, ja 20 m:n alue on auki lähes vuorokauden ympäri.
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 13.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.). Vaihtoehdot e, f ja g lisätty.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 21.). Vaihtoehto h lisätty.
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 37.). Vaihtoehdot i ja j lisätty.
 
 ### 57019. SHF-alueen työskentelyssä
 - ✅ a) voidaan käyttää paraboloidisella heijastimella varustettua antennia
@@ -2480,6 +2523,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Vaimennus on 10 · log(400 W / 0,01 W) = 10 · log 40 000 ≈ 46 dB. Saman voi laskea desibelimilliwateilla: 400 W on 56 dBm ja 10 mW on 10 dBm, joten erotus on 46 dB.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 8.).
+
+### 58023. HF-lähettimen lähtöteho sähkötyslähetteellä (CW) on 800 W. Kuinka paljon kolmannen harmonisen eli kerrannaisen tehoa on vaimennettava kantoaaltotaajuiseen tehoon verrattuna, jotta määräysten mukainen teho (10 mW) ei ylittyisi ?
+- ❌ a) 46 dB
+- ✅ b) 49 dB
+- ❌ c) 60 dB
+- ❌ d) 61 dB
+
+**Perustelu:** 800 W / 0,01 W = 80 000, ja 10 · log₁₀(80 000) ≈ 49 dB. Vrt. 58020 (400 W → 46 dB).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 37.).
 
 ### 58024. Kokoat mittausjärjestelmää 28 MHz:n lineaarisen tehovahvistimen mittaamista varten. Tehovahvistimen suurin lähtöteho on 0,8 kW. Mittauksessa tarvittavia lisälaitteita ovat
 - ✅ a) 50 ohmin keinokuorma, jonka tehonkesto on 100 W
