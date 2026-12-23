@@ -662,10 +662,13 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ b) vastaanottimeen tuleva kohina vähenee 6 dB
 - ✅ c) etuvahvistin kumoaa antennikaapelissa aiheutuvan signaalin vaimentumisen
 - ✅ d) vastaanottimeen tuleva signaali ei huku vastaanottimen omaan kohinaan
+- ❌ e) vastaanottimen oma kohina vähenee 6 dB
 
-**Perustelu:** Kaapelin vaimennus ennen ensimmäistä vahvistinta heikentää kohinalukua suoraan. Antennin luona oleva LNA vahvistaa signaalin ennen kaapelia, jolloin kaapelin häviöt ja vastaanottimen oma kohina eivät enää määrää herkkyyttä (ks. 54024 ja 54005). Antennista tuleva kohina ei vähene, mutta signaali-kohinasuhde paranee.
+**Perustelu:** Kaapelin vaimennus ennen ensimmäistä vahvistinta heikentää kohinalukua suoraan. Antennin luona oleva LNA vahvistaa signaalin ennen kaapelia, jolloin kaapelin häviöt ja vastaanottimen oma kohina eivät enää määrää herkkyyttä (ks. 54024 ja 54005). Antennista tuleva kohina ei vähene, mutta signaali-kohinasuhde paranee. Vastaanottimen oma kohina ei muutu; etuvahvistin vain nostaa signaalia sen yläpuolelle.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 26.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 48.). Vaihtoehto e lisätty.
 
 ### 54004. Suurtaajuusvahvistimen tehtävä vastaanottimessa on
 - ❌ a) antennikaapelin häviöiden kumoaminen
@@ -809,6 +812,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Tuloilmaisin sekoittaa signaalin paikallisen kantoaallon (BFO) kanssa, joten sillä ilmaistaan kaikki signaalit, joista kantoaalto puuttuu: SSB, DSB-SC ja CW, josta saadaan kuuluva sävel. FM vaatii taajuusilmaisimen (diskriminaattori, PLL).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
+
+### 54019. Supervastaanottimen peilitaajuusvaimennukseen vaikuttaa
+- ✅ a) suurtaajuusvahvistimen kaistanleveys
+- ❌ b) välitaajuusvahvistimen kaistanleveys
+- ❌ c) vastaanottimen kohinaluku
+- ✅ d) sekoitusasteiden lukumäärä
+
+**Perustelu:** Peilitaajuus on vaimennettava ennen sekoitinta, joten ratkaisevaa on suurtaajuusasteen selektiivisyys (ks. 54033). Useampi sekoitus mahdollistaa korkean ensimmäisen välitaajuuden, jolloin peili on kaukana ja helppo suodattaa (ks. 54006 ja 54035). Välitaajuuskaista vaikuttaa vain selektiivisyyteen, ja kohinaluku herkkyyteen.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 48.).
 
 ### 54020. Vastaanottimen automaattisen taajuudensäädön (AFC) oleellisena osana käytettävä puolijohdekomponentti on
 - ❌ a) tyristori
@@ -1900,6 +1913,17 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
 
+### 56028. UHF-käsiradion lähetysteho on 2,5 W. Radio on kytketty antenniin, jonka vahvistus on 12 dBi. Koaksiaalikaapelin vaimennus on 6 dB. Antennin säteilyteho (Erp) on noin
+- ❌ a) 25 W
+- ✅ b) 10 W
+- ❌ c) 2,5 W
+- ❌ d) 10 mW
+
+**Perustelu:** Kokonaisvahvistus on 12 dB − 6 dB = +6 dB, eli nelinkertainen teho: 2,5 W × 4 = 10 W.
+Huom.: Tarkasti ottaen dBi-vahvistuksella laskettu tulos on EIRP. ERP lasketaan dBd:nä (12 dBi ≈ 9,85 dBd), jolloin tulos olisi noin 6 W. Avain ei tee tätä eroa (vrt. 56058).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 48.).
+
 ### 56029. Kuvassa 6-2 on neljä (4) erilaista quad-antenneissa käytettyä säteilijäelementin rakennetta. Totta on, että
 - ✅ a) a-kohdassa syntyy vaakapolarisaatio
 - ❌ b) b-kohdassa syntyy ympyräpolarisaatio
@@ -2949,6 +2973,16 @@ Huom.: Tässä tarpeettoman suuri teho on häiriön syy. Kysymyksessä 59025 teh
 **Perustelu:** Jos naapuria kuuluu taajuudella, jolla vasta-asemaa ei kuulu, naapurin signaali tulee todennäköisesti muualta kuin oikealta taajuudelta. Se voi olla naapurin oma harhalähete, tai naapuri lähettää toisella taajuudella, joka osuu oman vastaanottimen peilitaajuudelle. Esimerkiksi 5,25 MHz:n välitaajuudella ja 8,75 MHz:n oskillaattorilla 14 MHz:n peili on 3,5 MHz. Vrt. 59007 ja 54017.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.).
+
+### 59012. Naapurin televisiokuvassa ilmenee häiriöitä, kun sähkötät 28 MHz:n alueella. Häiriö saattaa poistua, kun kytket
+- ✅ a) lähettimen antennilinjaan alipäästösuodattimen, joka rajoittaa taajuuksia 30 MHz:n yläpuolella
+- ✅ b) naapurin televisiovastaanottimen antenniliittymään ylipäästösuodattimen, joka rajoittaa taajuuksia 40 MHz:n alapuolella
+- ❌ c) lähettimen antennilinjaan 28 MHz:n kaistanestosuodattimen
+- ✅ d) verkkokuristimen lähettimen virtalähteeseen
+
+**Perustelu:** Alipäästösuodatin lähettimessä poistaa TV-kaistalle osuvat harmoniset (ks. 59028). Ylipäästösuodatin TV:ssä estää 28 MHz:n perustaajuuden pääsyn TV:n etupäähän. Verkkokuristin estää RF:n leviämisen sähköverkon kautta (ks. 59004). 28 MHz:n kaistanestosuodatin lähettimessä estäisi oman lähetteen. Vrt. 50 MHz:n tapaus 59013.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 48.).
 
 ### 59013. 50 MHz:n radioamatöörilähetin aiheuttaa häiriöitä naapurin radiovastaanottimessa ULA-alueella 87,5 - 108 MHz. Häiriöitä voidaan ehkäistä, kun asennat
 - ❌ a) lähettimen antennilinjaan alipäästösuodattimen, joka rajoittaa taajuuksia 30 MHz:n yläpuolella
