@@ -747,6 +747,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 14.).
 
+### 55005. Yksi S-yksikkö vastaa tehosuhdetta 6 dB. Saat S9 + 30 dB raportin 1000 watilla. Jotta saisit S8 raportin, tarvitset lähetystehoa
+- ❌ a) 25 W
+- ❌ b) 2,5 W
+- ✅ c) 0,25 W
+- ✅ d) 250 mW
+
+**Perustelu:** S9 + 30 dB:stä S8:aan on 30 + 6 = 36 dB. Teho on siis 1000 W / 10^3,6 ≈ 1000 W / 4000 = 0,25 W eli 250 mW. Laskun voi tehdä myös osissa: 30 dB on 1000-kertainen ja 6 dB 4-kertainen teho, joten 1000 W / 1000 / 4 = 0,25 W. Ks. myös 55003, 55004 ja 55006.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 27.).
+
 ### 55006. Yksi S-yksikkö vastaa tehosuhdetta 6 dB. Saat S7 raportin 50 watilla. Jotta saisit S9 raportin, tarvitset lähetystehoa
 - ❌ a) 100 W
 - ✅ b) 800 W
@@ -1107,6 +1117,16 @@ Tämä on syy siihen, että 80 m:llä käytetään LSB:tä ja 20 m:llä USB:tä.
 **Perustelu:** Puskuriaste erottaa oskillaattorin kuormasta, ja vakaa käyttöjännite estää taajuuden ryöminnän. Vähähäviöiset komponentit antavat suuren Q:n, joka pitää taajuuden tarkkana. Ilmavirta vaihtelee lämpötilaa, joten oskillaattori suljetaan koteloon eikä tuuleteta (vrt. 55028).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 13.).
+
+### 55053. SSB-lähettimessä tarvitaan
+- ✅ a) kantoaallon tukahdutin
+- ✅ b) ei-toivotun sivukaistan läpipääsyn estin
+- ❌ c) C-luokan pääteaste
+- ✅ d) lineaarinen päätevahvistin
+
+**Perustelu:** SSB:n muodostamiseen tarvitaan balanssimodulaattori, joka tukahduttaa kantoaallon (ks. 55025), ja sivukaistasuodatin, joka poistaa ei-toivotun sivukaistan (ks. 55017). Lisäksi signaali on vahvistettava lineaarisesti (ks. 55012). C-luokan pääteaste säröyttäisi signaalin.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 27.).
 
 ### 55054. Lineaarisen 1000 watin tehovahvistimen
 - ✅ a) anodivirta on sähkötyslähetteellä hyvin tarkasti sininmuotoinen
@@ -1708,6 +1728,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 4.).
 
 ## 57000 Radioaaltojen eteneminen
+
+### 57001. Radioaallot
+- ❌ a) etenevät vain ilmakehässä
+- ✅ b) ovat sähkömagneettisten aaltojen matalataajuinen osa
+- ✅ c) taittuvat ilmakehässä
+- ✅ d) voivat olla aallonpituudeltaan jopa kilometrien pituisia
+
+**Perustelu:** Radioaallot ovat sähkömagneettisen spektrin matalataajuisin osa, eli niiden taajuus on pienempi kuin infrapunan ja valon. Ne etenevät myös tyhjiössä (vrt. EME, satelliitit). Ilmakehä ja ionosfääri taittavat niitä (vrt. tropo 57007). Pitkä- ja VLF-aallot ovat kilometrien mittaisia: esimerkiksi 100 kHz:n aallonpituus on λ = 3 km.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 27.).
 
 ### 57002. Ionosfäärin kerrokset
 - ✅ a) vaikuttavat kaikilla HF-alueilla pidettäviin radioyhteyksiin
