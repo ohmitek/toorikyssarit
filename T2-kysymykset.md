@@ -63,6 +63,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
 
+### 52007. Sähkömagneettisen aallon sähkökenttä ja magneettikenttä
+- ❌ a) ovat molemmat kohtisuorassa maanpintaa vastaan
+- ✅ b) ovat molemmat kohtisuorassa aallon etenemissuuntaa vastaan
+- ❌ c) voivat olla samansuuntaiset, mutta vain aaltoputkessa
+- ✅ d) ovat maksimissaan sovitetun siirtojohdon alkupäässä
+
+**Perustelu:** Vapaasti etenevässä sähkömagneettisessa aallossa sähkökenttä ja magneettikenttä ovat kohtisuorassa sekä toisiaan että etenemissuuntaa vastaan. Polarisaatio kertoo sähkökentän suunnan, joka voi olla esimerkiksi vaaka- tai pystysuora. Sovitetussa johdossa ei ole seisovia aaltoja, joten kentät heikkenevät tasaisesti häviöiden mukana ja ovat suurimmillaan syöttöpäässä. Kentät eivät ole samansuuntaisia aaltoputkessakaan.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 33.).
+
 ### 52008. Antennin polarisaatio-ominaisuuden määrää
 - ✅ a) antennin synnyttämän sähkökentän suunta
 - ❌ b) antennin synnyttämän magneettikentän suunta
@@ -2604,10 +2614,14 @@ Huom.: Kysymyksessä 59014 (432 MHz) television antennijohtoon kytketty kaistane
 - ❌ b) läheisellä tiellä kulkevien moottoriajoneuvojen aiheuttamat kipinähäiriöt
 - ✅ c) sään vaikutukset television katseluun, kuten kesäaikana sateet tai talvella vastaanottoantennin jäätyminen ja lumisuus
 - ✅ d) sisäantennin huono sijoittelu tai riittämättömyys, jolloin ongelma voidaan mahdollisesti poistaa hankkimalla tehokkaampi ulkoantenni
+- ✅ e) vastaanottosignaalin voimakkuus, joka on kesällä keskimääräistä huonompi, koska puissa on lehdet ja ilmankosteus lisääntyy
+- ✅ f) naapurin television katselun kannalta haasteellinen sijainti, jolloin vastaanotettavalla digi-tv-signaalilla ei ole riittävästi häipymävaraa
 
-**Perustelu:** Jos vain osa kanavanipuista pätkii, signaali on heikko joillakin taajuuksilla. Syynä voi olla antenni, joka ei toimi koko kaistalla, huono sisäantenni tai sääolosuhteet, ja syy on häipymävaran puutteessa. Radioamatööriasema ei siis välttämättä ole syyllinen (vrt. 59018 ja 59024). Avaimen mukaan ajoneuvojen kipinähäiriöt eivät ole selitys.
+**Perustelu:** Jos vain osa kanavanipuista pätkii, signaali on heikko joillakin taajuuksilla. Syynä voi olla antenni, joka ei toimi koko kaistalla, huono sisäantenni tai sääolosuhteet, ja syy on häipymävaran puutteessa. Radioamatööriasema ei siis välttämättä ole syyllinen (vrt. 59018 ja 59024). Avaimen mukaan ajoneuvojen kipinähäiriöt eivät ole selitys. Puiden lehdet ja kosteus vaimentavat UHF-signaalia, ja heikolla paikalla tämä riittää katkomaan kuvan.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 29.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 33.). Vaihtoehdot e ja f lisätty.
 
 ### 59020. Harmonisia taajuuksia
 - ✅ a) voidaan pitää pahojen televisiohäiriöiden aiheuttajana
