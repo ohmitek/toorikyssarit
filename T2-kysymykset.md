@@ -590,6 +590,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ## 54000 Vastaanottimet
 
+### 54001. Radioamatöörivastaanottimessa voi olla
+- ✅ a) suuritaajuisen signaalin vaimennin
+- ✅ b) häiriönrajoitin (ANL)
+- ❌ c) automaattinen tehotason säädin (ALC)
+- ❌ d) mikrofonivahvistuksen säätö (MIC GAIN)
+
+**Perustelu:** Suurtaajuusvaimennin (ks. 54038) ja häiriönrajoitin (ANL, Automatic Noise Limiter, vrt. 54015) ovat vastaanottimen toimintoja. ALC säätää lähettimen tehotasoa, ja mikrofonivahvistus kuuluu lähetinpuolelle.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 42.).
+
 ### 54003. 432 MHz:n vastaanotin varustetaan antenniin sijoitetulla etuvahvistimella (mastovahvistimella), jolloin aikaisemmin kohinaan peittynyt signaali nousee 6 dB kohinan yläpuolelle, sillä
 - ❌ a) vastaanotin on nyt paremmin sovitettu antenniin
 - ❌ b) vastaanottimeen tuleva kohina vähenee 6 dB
@@ -1149,10 +1159,13 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ✅ b) vähäinen kuormittaminen
 - ❌ c) vähäinen virrankulutus
 - ❌ d) avonainen rakenne
+- ✅ e) vakavoitu jännitteensyöttö
 
-**Perustelu:** Mekaaninen tärinä muuttaa komponenttien arvoja, joten rakenteen on oltava tukeva. Kuorman muutokset vetävät taajuutta, joten oskillaattoria kuormitetaan vähän ja sen perään laitetaan puskuriaste. Rakenteen pitää olla suojattu ja suljettu, koska lämpötilan vaihtelut ja ilmavirta heikentävät vakavuutta. Virrankulutus ei sinänsä vaikuta vakavuuteen.
+**Perustelu:** Mekaaninen tärinä muuttaa komponenttien arvoja, joten rakenteen on oltava tukeva. Kuorman muutokset vetävät taajuutta, joten oskillaattoria kuormitetaan vähän ja sen perään laitetaan puskuriaste. Rakenteen pitää olla suojattu ja suljettu, koska lämpötilan vaihtelut ja ilmavirta heikentävät vakavuutta. Virrankulutus ei sinänsä vaikuta vakavuuteen. Käyttöjännitteen vaihtelu muuttaa oskillaattorin taajuutta, joten jännite vakavoidaan (ks. 55043).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 8.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 42.). Vaihtoehto e lisätty.
 
 ### 55029. 9 MHz:n SSB-signaalin sivukaista muuttuu USB:stä LSB:ksi
 - ✅ a) vaihtamalla kantoaaltotaajuus
@@ -2192,10 +2205,13 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ b) ionosfääriheijastuman avulla Afrikkaan asti
 - ✅ c) kuuheijastuksen (EME) avulla Afrikkaan asti
 - ❌ d) vain näköetäisyydelle
+- ✅ e) troposfäärikanavoitumisen avulla 1000 km etäisyydelle
 
-**Perustelu:** Revontulet heijastavat myös UHF-taajuuksia, joskin vaimeammin kuin VHF-taajuuksia. EME toimii kaikkialle, mistä kuu näkyy samanaikaisesti. 432 MHz menee ionosfäärin läpi eikä heijastu siitä. Lisäksi on troposfääri- ja meteorietenemistä, joten "vain näköetäisyydelle" ei pidä paikkaansa.
+**Perustelu:** Revontulet heijastavat myös UHF-taajuuksia, joskin vaimeammin kuin VHF-taajuuksia. EME toimii kaikkialle, mistä kuu näkyy samanaikaisesti. 432 MHz menee ionosfäärin läpi eikä heijastu siitä. Lisäksi on troposfääri- ja meteorietenemistä, joten "vain näköetäisyydelle" ei pidä paikkaansa. Tropokanava voi kuljettaa UHF-signaalin satojen tai jopa yli tuhannen kilometrin päähän (ks. 57007).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 42.). Vaihtoehto e lisätty.
 
 ### 57006. 28 MHz:n alueella kuollut alue (Skip Zone) on tavallisesti yli 1000 kilometriä, jolloin lähiyhteydet (300 ... 1000 km) onnistuvat helposti
 - ❌ a) pitkää tietä (Long Path) eli käytännössä maapallon ympäri
