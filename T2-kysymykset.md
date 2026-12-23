@@ -83,6 +83,22 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 7.).
 
+### 52009. Ilmaeristeisessä säätökondensaattorissa on kuusitoista (16) staattorilevyä ja viisitoista (15) roottorilevyä. Kunkin puolipyöreän levyn säde on 3,0 cm ja levyjen väli on 0,7 mm. Ilman dielektrisyysvakio on 8,85 pF/m. Kondensaattorin
+- ❌ a) maksimikapasitanssi on noin 250 pF
+- ✅ b) maksimikapasitanssi on noin 500 pF
+- ❌ c) minimikapasitanssi on noin 2,5 pF
+- ✅ d) tasajännitekestoisuus on noin 1,75 kV
+
+**Perustelu:**
+- Levyjä on 31, joten levyvälejä on 30.
+- Puolipyöreän levyn pinta-ala on A = πr²/2 = π · 0,03² / 2 ≈ 1,41 · 10⁻³ m².
+- Kapasitanssi on C = ε₀ · A · 30 / d = 8,85 pF/m × 1,41 · 10⁻³ m² × 30 / 0,0007 m ≈ 536 pF, eli noin 500 pF.
+- Ilman läpilyöntilujuudella noin 2,5 kV/mm saadaan 0,7 mm × 2,5 kV/mm ≈ 1,75 kV.
+
+Vrt. 55051, jossa levyväli on kaksinkertainen ja kapasitanssi noin 250 pF.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 38.).
+
 ### 52012. Taajuuden kolmentajana käytetään
 - ❌ a) resistanssidiodia
 - ✅ b) kapasitanssidiodia
@@ -534,10 +550,13 @@ Vrt. 53008 (sama kuva) ja 53033 (rinnakkaispiiri).
 - ❌ b) kaistanleveys on 400 Hz, jos sen kiteiden taajuusero Y2 - Y1 on 600 Hz
 - ✅ c) kaista on sitä jyrkempi, mitä useampia kiteitä siinä on
 - ❌ d) estovaimennus on vähäinen ja yleensä vain pari desibeliä (dB)
+- ✅ e) rakenteen ollessa symmetrinen siinä on parillinen määrä kvartsikiteitä
 
-**Perustelu:** Kiteiden Q on hyvin suuri, joten kapea ja jyrkkä suodatin onnistuu MHz-taajuuksilla. Mitä enemmän kiteitä, sitä jyrkemmät reunat ja sitä parempi estovaimennus, joka on tyypillisesti 60–100 dB. Hilasuodattimessa (half-lattice) kaistanleveys on noin 1,5 kertaa kiteiden taajuusero eli tässä noin 900 Hz. Se on suurempi kuin taajuusero, ei pienempi.
+**Perustelu:** Kiteiden Q on hyvin suuri, joten kapea ja jyrkkä suodatin onnistuu MHz-taajuuksilla. Mitä enemmän kiteitä, sitä jyrkemmät reunat ja sitä parempi estovaimennus, joka on tyypillisesti 60–100 dB. Hilasuodattimessa (half-lattice) kaistanleveys on noin 1,5 kertaa kiteiden taajuusero eli tässä noin 900 Hz. Se on suurempi kuin taajuusero, ei pienempi. Symmetrisessä (hila- tai siltatyyppisessä) kidesuodattimessa kiteet ovat pareittain, joten niitä on parillinen määrä.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 38.). Vaihtoehto e lisätty.
 
 ### 53036. Akkuja sarjaan kytkettäessä
 - ✅ a) akuilla on oltava sama kapasiteetti (Ah)
@@ -984,6 +1003,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** SSB-signaalin amplitudi vaihtelee, joten vahvistimen on oltava lineaarinen: A-, AB- tai B-luokka (ks. 55015). Pienitehoinen A-luokan vahvistin on hyvin lineaarinen, ja maattohilavahvistin on tavallinen lineaarinen pääteaste (ks. 55062). C-luokan vahvistin säröyttää signaalia, eikä vuorovaihekytkentä korjaa tätä.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 23.).
+
+### 55013. SSB-lähettimen yhteydessä käytetty puheprosessori
+- ✅ a) supistaa signaalin dynamiikkaa
+- ❌ b) laajentaa signaalin dynamiikkaa
+- ✅ c) nostaa keskimääräistä tehoa
+- ❌ d) nostaa huipputehoa
+
+**Perustelu:** Puheprosessori, eli kompressori tai leikkuri, nostaa hiljaiset äänet lähemmäs huipputasoa. Huipputeho pysyy samana, mutta keskiteho ja siten puheen voimakkuus vasta-asemalla kasvaa. Liiallinen prosessointi säröyttää signaalia ja levittää sitä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 38.).
 
 ### 55014. Putkipääteasteen neutraloinnilla tarkoitetaan
 - ✅ a) ohjaushilan ja anodin välisen kapasitanssin vaikutuksen kumoamista
