@@ -153,6 +153,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 35.). Vaihtoehdot e ja f lisätty.
 
+### 52022. Kvartsikiteen vastinkytkennässä esiintyy
+- ❌ a) induktanssi ja resistanssi rinnan
+- ❌ b) kapasitanssi ja resistanssi sarjassa
+- ✅ c) kapasitanssi ja induktanssi sarjassa
+- ❌ d) kapasitanssi ja induktanssi rinnan
+
+**Perustelu:** Kiteen sijaiskytkennässä on sarjaresonanssipiiri (L, C ja pieni R sarjassa), jonka rinnalla on elektrodien kapasitanssi C0. Sarjahaara määrää sarjaresonanssin. Vaihtoehdoista vain "C ja L sarjassa" kuvaa tätä haaraa. Vrt. 52014 ja 52015.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 49.).
+
 ### 52027. Ohjaavan signaalin taajuudenkertojana käytetään
 - ✅ a) push-push -astetta, kun halutaan saada ulos alkuperäisen taajuuden toinen harmoninen yliaalto
 - ❌ b) push-pull -astetta, kun halutaan saada ulos alkuperäisen taajuuden parillinen harmoninen
@@ -2488,10 +2498,13 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ b) säätilalla ei ole merkitystä
 - ✅ c) on etua korkealla olevasta antennista
 - ✅ d) voidaan troposfäärisironnan avulla saada yhteyksiä horisontin taakse säätilasta riippumatta, mikäli lähetystehoa on riittävästi
+- ❌ e) lähetysteholla ei ole merkitystä, koska yhteys onnistuu vain hyvin lyhyellä etäisyydellä
 
-**Perustelu:** SHF-alueella (3–30 GHz) aallonpituus on lyhyt, joten paraboloidi on käytännöllinen. Signaali kulkee näköyhteydellä, joten korkealla oleva antenni hyödyttää. Sade ja kosteus vaimentavat signaalia, ja inversiot vaikuttavat etenemiseen, joten sää vaikuttaa. Troposfäärisironta toimii jatkuvasti (ks. 57033).
+**Perustelu:** SHF-alueella (3–30 GHz) aallonpituus on lyhyt, joten paraboloidi on käytännöllinen. Signaali kulkee näköyhteydellä, joten korkealla oleva antenni hyödyttää. Sade ja kosteus vaimentavat signaalia, ja inversiot vaikuttavat etenemiseen, joten sää vaikuttaa. Troposfäärisironta toimii jatkuvasti (ks. 57033). SHF:llä voi tropon, sadesironnan ja EME:n avulla pitää pitkiäkin yhteyksiä, joissa teho on tärkeä (vrt. 57031).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 18.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 49.). Vaihtoehto e lisätty.
 
 ### 57020. Halutessasi pitää kaukoyhteyksiä 10 MHz:n alueella, voit
 - ❌ a) käyttää hyväksi sporadista E:tä
@@ -2650,10 +2663,13 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ✅ b) signaalin harmonisten komponenttien taajuudet
 - ❌ c) signaalin vaihekulmaa
 - ✅ d) lähettimen ei-harmoonisten harhalähetteiden tehot
+- ✅ e) signaalin harmonisten tehotasoja perusaaltoiseen tehoon verrattuna
 
-**Perustelu:** Spektrianalysaattori näyttää signaalin taajuustasossa: amplitudin tai tehon taajuuden funktiona. Sillä näkee harmoniset ja muut harhalähetteet tasoineen. Aaltomuoto ja vaihe mitataan aikatasossa oskilloskoopilla (vrt. 58027).
+**Perustelu:** Spektrianalysaattori näyttää signaalin taajuustasossa: amplitudin tai tehon taajuuden funktiona. Sillä näkee harmoniset ja muut harhalähetteet tasoineen. Aaltomuoto ja vaihe mitataan aikatasossa oskilloskoopilla (vrt. 58027). Harmonisten taso luetaan suoraan desibeleinä perusaaltoon verrattuna (dBc).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 36.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 49.). Vaihtoehto e lisätty.
 
 ### 58006. 1000 watin lineaarisen putkipäätevahvistimen virittämisessä välttämättömiä mittalaitteita ovat
 - ❌ a) anodijännitemittari vahvistimen ottaman tasasähkötehon määrittämiseen
@@ -2938,6 +2954,16 @@ Huom.: Kysymyksessä 58006 (1000 W:n lineaarinen putkipääte) hilavirtamittari 
 **Perustelu:** Jos vastaanottimen välitaajuus on 3,5 MHz, voimakas signaali pääsee suoraan välitaajuusasteeseen ja kuuluu taajuudesta riippumatta. Naapurin harmoniset (7, 10,5, 14 MHz …) ja yliohjauksen harhalähetteet ilmestyvät muille alueille. Paikallisoskillaattori ei muodosta lähetteen kerrannaisia, joten selitys a on väärä.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 6.).
+
+### 59008. Lähettimen ja antennin välissä on käytettävä
+- ✅ a) harhalähetteitä vaimentavaa alipäästösuodatinta
+- ❌ b) harhalähetteitä vaimentavaa pientaajuussuodatinta
+- ❌ c) harmoonisia taajuuksia mittaavaa absorptio-aaltomittaria
+- ✅ d) siirtolinjaa, mikäli lähetin ja antenni sijaitsevat eri paikoissa
+
+**Perustelu:** Alipäästösuodatin poistaa harmoniset ennen antennia (ks. 59028). Syöttöjohto eli siirtolinja tarvitaan aina, kun antenni ei ole kiinni lähettimessä. Pientaajuussuodatin toimii äänitaajuuksilla, ja absorptioaaltomittari on mittalaite eikä pysyvä osa lähetinketjua.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 49.).
 
 ### 59009. Lähetteesi aiheuttaa häiriöitä naapurin televisiovastaanottimeen. Syynä voi olla
 - ✅ a) tarpeettoman suuren lähetystehon käyttö
