@@ -1540,10 +1540,14 @@ Tämä on syy siihen, että 80 m:llä käytetään LSB:tä ja 20 m:llä USB:tä.
 - ✅ b) käsiradion akkulaturin kosketeltavissa osissa
 - ✅ c) irrotettavissa pistokeliittimissä
 - ✅ d) antennilangoissa tai syöttöjohdoissa
+- ✅ e) radiolaitteen mikrofoni- tai kaiutinliittimissä
+- ❌ f) radiolaitteen sisällä
 
-**Perustelu:** Vaarallisia pientaajuisia jännitteitä ovat esimerkiksi verkkojännite ja putkilaitteen anodijännite. Niitä ei saa olla missään, mihin voi koskea: kotelossa, laturissa, irrotetun pistokkeen nastoissa eikä antennissa tai syöttöjohdossa.
+**Perustelu:** Vaarallisia pientaajuisia jännitteitä ovat esimerkiksi verkkojännite ja putkilaitteen anodijännite. Niitä ei saa olla missään, mihin voi koskea: kotelossa, laturissa, irrotetun pistokkeen nastoissa eikä antennissa tai syöttöjohdossa. Laitteen sisällä vaarallisia jännitteitä saa olla (esim. verkko- ja anodijännite), kunhan ne ovat kotelon sisällä kosketukselta suojattuina.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 2.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 47.). Vaihtoehdot e ja f lisätty.
 
 ### 55057. Sähkötyslähettimessä lähetystaajuus voidaan muodostaa
 - ✅ a) sekoittamalla kideoskillaattorin ja VFO:n taajuus
