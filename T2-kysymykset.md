@@ -217,6 +217,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
 
+### 52039. Stabiloidun jännitelähteen tasasuuntaajasta saatava jännite on 24 V. Käyttöjännitteen suodatukseen käytetyn kapasitanssin muodostavat seitsemän rinnankytkettyä 10 mF:n kondensaattoria. Kapasitanssiin varastoitunut energia on
+- ❌ a) 40 J
+- ❌ b) 34 J
+- ❌ c) 29 J
+- ✅ d) 20 J
+
+**Perustelu:** Rinnankytkentä summaa kapasitanssit: 7 × 10 mF = 70 mF. Energia on W = ½ · C · U² = ½ × 0,07 F × 24² V² ≈ 20,2 J. Vrt. 52004.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 39.).
+
 ### 52040. Radioamatööriaseman verkkolaite antaa 13,8 V tasajännitteen. Verkkolaitteeseen on kytketty 144 MHz:n FM-radio, jonka virrankulutus kuuntelulla on 1 A. Lisäksi verkkolaitteeseen on kytketty HF-radio, jonka virrankulutus kuuntelulla on 2 A. HF-radion päätevahvistimen lähtöteho on 100 W ja hyötysuhde 50 %. Verkkolaitteessa on oltava purkausvastus, koska
 - ❌ a) sen suodatuskondensaattoriin on varastoitunut yli 20 J energia
 - ❌ b) verkkomuuntajan toisiojännitteen huippuarvo ylittää 42 V suojajännitteen
@@ -504,6 +514,16 @@ Vrt. 53008 (sama kuva) ja 53033 (rinnakkaispiiri).
 **Perustelu:** Sarjaresonanssipiirin impedanssi on resonanssissa pienin (ks. 53032). Kun se kytketään signaalitieltä maahan, se oikosulkee resonanssitaajuuden, joten se toimii aaltoloukkuna (vrt. 54037). Signaalitiellä sarjassa se päästää läpi vain resonanssitaajuuden, joten se toimii kaistanpäästösuodattimena. Välitaajuussuodattimet tehdään yleensä kiteillä tai peräkkäisillä viritetyillä piireillä (ks. 53025). Rajataajuussuodatin, eli ali- tai ylipäästösuodatin, ei ole yksittäinen resonanssipiiri.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 37.).
+
+### 53028. Sähkötyksen vastaanotossa vaadittava kapea kaista voidaan toteuttaa
+- ✅ a) käyttämällä kapeaa kidesuodatinta välitaajuudella
+- ✅ b) aktiivisella äänitaajuussuodattimella esimerkiksi 600 Hz:llä
+- ❌ c) RC-kytketyllä kuulokevahvistimella
+- ❌ d) kaventamalla kaksoisviritetyn välitaajuusmuuntajan kaistaa rinnakkaisvastuksilla
+
+**Perustelu:** Kapea CW-kaista saadaan välitaajuudella kidesuodattimella (esim. 500 Hz, ks. 53025 ja 53035) tai jälkikäteen äänitaajuudella kaistanpäästösuodattimella, joka on viritetty sävelkorkeudelle (esim. 600–800 Hz). Rinnakkaisvastus pienentää piirin Q-arvoa, joten se levittää kaistaa eikä kavenna sitä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 39.).
 
 ### 53029. Kuvan 3-3a suodatin on toiminnaltaan
 - ❌ a) ylipäästösuodatin
@@ -1848,6 +1868,16 @@ SWR 1,8 on täysin käyttökelpoinen arvo (vrt. 56063 ja 56064).
 **Perustelu:** Heijastin laskee syöttöimpedanssia (ks. 56007). Elementtien välit ratkaisevat vahvistuksen, ja puomin pituus on tärkeämpi kuin elementtien määrä (ks. 56033). Suurimman vahvistuksen mitoitus heikentää usein etu-takasuhdetta, kaistanleveyttä ja impedanssia, joten kompromissi on usein parempi.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 13.).
+
+### 56044. 432 MHz:n yagi-antennissa
+- ❌ a) syöttöimpedanssi on aina 25 ohmia
+- ✅ b) syöttöimpedanssia voidaan nostaa käyttämällä taittodipolia säteilijänä
+- ✅ c) vahvistuksen mittana voi olla puomin pituus aallonpituuksina
+- ❌ d) alijäähtyneen vesisateen elementtien pinnalle synnyttämällä jääkerroksella ei ole vaikutusta antennin toimintaan
+
+**Perustelu:** Loiselementit laskevat säteilijän impedanssia. Taittodipoli nostaa sitä noin nelinkertaiseksi (ks. 56049 ja 56011). Yagin vahvistus riippuu ennen kaikkea puomin pituudesta aallonpituuksina (ks. 56033). Impedanssi vaihtelee rakenteen mukaan, joten se ei ole aina 25 ohmia. Jää laskee resonanssitaajuutta (ks. 56045).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 39.).
 
 ### 56045. 432 MHz:n yagi-antennissa
 - ❌ a) suuntaajan ja säteilijän välinen etäisyys vaikuttaa vain korkeussuuntaiseen säteilykuvioon
