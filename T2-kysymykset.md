@@ -53,6 +53,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 7.).
 
+### 52012. Taajuuden kolmentajana käytetään
+- ❌ a) resistanssidiodia
+- ✅ b) kapasitanssidiodia
+- ❌ c) tyristoria
+- ❌ d) termistoria
+
+**Perustelu:** Kapasitanssidiodin (varaktorin) kapasitanssi riippuu jännitteestä epälineaarisesti. Siksi se synnyttää harmonisia, ja viritetty lähtöpiiri poimii niistä halutun, esimerkiksi kolmannen. Varaktorikertojia käytetään erityisesti VHF- ja UHF-taajuuksilla. Ks. myös 54020.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.).
+
 ### 52014. Totta on, että
 - ✅ a) keraamisen eristeen häviöt ovat suurilla taajuuksilla pienemmät kuin eristepaperilla
 - ❌ b) kuparilangasta tehdyllä kelalla on hopealangasta tehtyä kelaa parempi Q-arvo
@@ -214,6 +224,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 **Perustelu:** Kuvan 3-1b piirissä C on sarjassa ja R rinnalla. Tyhjä kondensaattori on hetkellisesti kuin oikosulku, joten koko jännite on aluksi R:n yli, ja virta on U / R eli suuri. Kondensaattorin varautuessa sen jännite kasvaa eksponentiaalisesti kohti U:ta, jolloin R:n jännite ja virta laskevat kohti nollaa.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 17.).
+
+### 53015. Kuvan 3-9 suuritehoisessa vahvistimessa
+- ❌ a) piiri 1 sovittaa transistorin kantapiirin edeltävän kideoskillaattorin suureen lähtöimpedanssiin
+- ✅ b) piiri 2 on virityspiiri ja impedanssin sovitin
+- ❌ c) kondensaattori C4 on antennin lyhennyskondensaattori
+- ✅ d) kondensaattori C5 tasaa kuormituksen vaihtelua
+
+**Perustelu:** Kuvassa 3-9 piiri 2 on kollektorin virityspiiri, joka sovittaa transistorin matalan impedanssin kuormaan. C4 on lähdön kytkentäkondensaattori eikä antennin lyhennyskondensaattori. Avaimen mukaan C5 tasaa kuormituksen vaihtelua. Piiri 1 on kannan tulomuuntaja, ja avaimen mukaan väite sovituksesta kideoskillaattorin suureen lähtöimpedanssiin on väärä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.).
 
 ### 53017. Kuvan 3-2a suodatin on toiminnaltaan
 - ❌ a) ylipäästösuodatin
@@ -409,6 +429,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 6.).
 
+### 54017. Taajuudelle 24,9 MHz viritetyn supervastaanottimen oskillaattoritaajuus on 33,9 MHz ja välitaajuus on 9,0 MHz. Peilitaajuus on
+- ❌ a) 15,9 MHz
+- ❌ b) 18,0 MHz
+- ✅ c) 42,9 MHz
+- ❌ d) 51,9 MHz
+
+**Perustelu:** Oskillaattori on vastaanottotaajuuden yläpuolella: 33,9 − 24,9 = 9,0 MHz. Peilitaajuus on yhtä kaukana oskillaattorin toisella puolella: 33,9 + 9,0 = 42,9 MHz. Se on siis 2 × välitaajuus = 18 MHz vastaanottotaajuuden yläpuolella.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.).
+
 ### 54018. Tuloilmaisimella (Product Detector) voidaan ilmaista
 - ✅ a) SSB-signaaleja
 - ❌ b) FM-signaaleja
@@ -478,6 +508,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Hyvän vastaanottimen herkkyys on luokkaa 0,1–0,2 µV eikä 0,1 mV, joka on tuhatkertainen. Ristimodulaationkeston pitää olla mahdollisimman suuri, ei pieni.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 4.).
+
+### 54033. Supervastaanottimen peilitaajuusvaimennus määräytyy lähinnä
+- ✅ a) suurtaajuusvahvistimen kaistanleveyden perusteella
+- ❌ b) välitaajuusvahvistusasteiden lukumäärän perusteella
+- ❌ c) vastaanottimen kohinaominaisuuksien perusteella
+- ✅ d) ensimmäisen välitaajuuden suuruuden perusteella
+
+**Perustelu:** Peilitaajuus on poistettava ennen sekoitinta, joten ratkaisevia ovat suurtaajuusasteen selektiivisyys ja se, kuinka kaukana peilitaajuus on, eli 2 × ensimmäinen välitaajuus (ks. 54006, 54021 ja 54035). Välitaajuusasteet ovat vasta sekoittimen jälkeen, joten ne eivät vaikuta peilitaajuusvaimennukseen.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.).
 
 ### 54034. Kaksoissupervastaanottimessa kuuluu taajuudella 28310 kHz vakiotaajuinen vihellys. Se voi aiheutua
 - ❌ a) 1. välitaajuudella (1600 kHz) olevasta AM-asemasta
@@ -563,6 +603,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** S8:sta S9:ään tarvitaan 6 dB, ja siihen tulee lisäksi 20 dB, yhteensä 26 dB. Se vastaa kerrointa 10^2,6 ≈ 400, joten tehoa tarvitaan 10 W × 400 = 4000 W. Laskun voi tehdä myös osissa: 20 dB on 100-kertainen ja 6 dB 4-kertainen teho. Ks. myös 55003.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 14.).
+
+### 55006. Yksi S-yksikkö vastaa tehosuhdetta 6 dB. Saat S7 raportin 50 watilla. Jotta saisit S9 raportin, tarvitset lähetystehoa
+- ❌ a) 100 W
+- ✅ b) 800 W
+- ✅ c) 0,8 kW
+- ❌ d) 4 kW
+
+**Perustelu:** S7:stä S9:ään on 2 S-yksikköä eli 12 dB, joka vastaa kerrointa 4 × 4 = 16. Tehoa tarvitaan siis 50 W × 16 = 800 W eli 0,8 kW. Ks. myös 55003 ja 55004.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.).
 
 ### 55007. Syntetisaattorin ulostulotaajuus muodostetaan
 - ❌ a) ECO:lla (Electron Coupled Oscillator)
@@ -931,6 +981,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla. S
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
 
+### 55065. Kun SSB-lähetettä muodostetaan suodatinmenetelmällä, kantoaalto-oskillaattori määrää
+- ✅ a) kantoaallon taajuuden
+- ✅ b) muodostettavan sivukaistan
+- ❌ c) käytettävän taajuusalueen
+- ❌ d) lähetystaajuuden
+
+**Perustelu:** Kantoaalto-oskillaattorin taajuus asetetaan kidesuodattimen päästökaistan reunaan, ja reunan valinta ratkaisee, kumpi sivukaista pääsee läpi (ks. 55029). Lähetystaajuus ja taajuusalue määräytyvät myöhemmistä sekoituksista, eli VFO:sta ja alueoskillaattorista (ks. 55030).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.).
+
 ### 55066. Syntetisaattorissa käytettäviä osia ovat
 - ✅ a) kideoskillaattori
 - ✅ b) jännitesäätöinen oskillaattori
@@ -1156,6 +1216,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Kuvan 6-3 vinoneliö syötetään alakulmasta, jolloin polarisaatio on vaakasuora eikä vino. Kaksielementtisen quadin syöttöimpedanssi on noin 100–125 Ω. Heijastimen stubi on oikosuljettu avojohdon pätkä, jolla heijastimen sähköinen pituus viritetään. Arvo 5,7 dBd välillä 0,12 λ on tyypillinen käsikirja-arvo.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
+
+### 56040. Kuvan 6-5 kolmielementtisessä deltaluupissa
+- ❌ a) heijastajan ja säteilijän välinen etäisyys on 0,4 lambdaa (λ)
+- ✅ b) säteilijän ja suuntaajan välinen etäisyys on 0,1 lambdaa (λ)
+- ❌ c) antennilla on pyörivä polarisaatio
+- ✅ d) vahvistus on 8 dBd ja etutakasuhde yli 20 dB
+
+**Perustelu:** Avaimen mukaan kuvan 6-5 kolmielementtisen deltaluupin säteilijän ja suuntaajan väli on noin 0,1 λ, vahvistus noin 8 dBd ja etu-takasuhde yli 20 dB. 0,4 λ on liian suuri elementtiväli. Kuvassa syöttö on kärjen alaosassa, joten polarisaatio on lineaarinen (ks. 56029) eikä pyörivä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.).
 
 ### 56042. Suunta-antennia syötettäessä on hyvä tietää, että
 - ❌ a) gammasyöttö (Gamma Match) on erinomainen ratkaisu avojohtoa käytettäessä
@@ -1448,10 +1518,15 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ b) vaikutuksesta yhteydet yli 28 MHz:n taajuusalueilla ovat mahdollisia minimin aikana
 - ✅ c) vaikutuksesta tapahtuva ionisoituminen tekee ylemmät lyhytaaltoalueet käyttökelpoisiksi
 - ❌ d) jaksoista puhuttaessa käytetään englanninkielistä termiä Solar Flux
+- ✅ e) maksimien väli on noin 11 vuotta
+- ❌ f) maksimin aikana ei voi saada päivisin yhteyksiä 1,8 MHz:n radioamatöörialueella
+- ✅ g) määrää kuvataan auringonpilkkuluvulla, jonka englanninkielinen nimi on Sun Spot Number
 
-**Perustelu:** Auringonpilkkujakso on noin 11 vuotta, joten minimistä maksimiin kuluu noin 5–6 vuotta. Maksimin aikana voimakas ionisaatio avaa 21–28 MHz:n alueet, mutta minimin aikana ne ovat usein kiinni (vrt. 57020). Solar Flux (10,7 cm:n radiovuo) on auringon aktiivisuuden mittari eikä jakson nimi.
+**Perustelu:** Auringonpilkkujakso on noin 11 vuotta, joten minimistä maksimiin kuluu noin 5–6 vuotta. Maksimin aikana voimakas ionisaatio avaa 21–28 MHz:n alueet, mutta minimin aikana ne ovat usein kiinni (vrt. 57020). Solar Flux (10,7 cm:n radiovuo) on auringon aktiivisuuden mittari eikä jakson nimi. Pilkkujen määrää kuvataan auringonpilkkuluvulla (Sun Spot Number, SSN). Maksimien väli on noin 11 vuotta, mutta minimistä maksimiin on vain puolet siitä (a väärin, e oikein). D-kerros vaimentaa 1,8 MHz:ä päivällä aina (ks. 57013), mutta avaimen mukaan väite "ei voi saada yhteyksiä" on liian ehdoton.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 13.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.). Vaihtoehdot e, f ja g lisätty.
 
 ### 57019. SHF-alueen työskentelyssä
 - ✅ a) voidaan käyttää paraboloidisella heijastimella varustettua antennia
@@ -1945,3 +2020,13 @@ Huom.: Vrt. 59016, jossa häiriön aiheuttivat harmoniset ja television kaistane
 **Perustelu:** Lähettimen syöttöjohtoon kytketty kaistanestosuodatin vaimentaa harmoniset, jotka osuvat TV-kaistoille (288 MHz, 432 MHz, …). Ylipäästösuodatin päästäisi juuri harmoniset läpi. ULA-alue on 144 MHz:n alapuolella, joten alipäästösuodatin ei vaimenna sitä. ULA-häiriöt johtuvat yleensä vastaanottimen ylikuormittumisesta, ja ne korjataan vastaanottopäässä. Alipäästösuodattimia tarvitaan myös 144 MHz:llä (vrt. 59016).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 16.).
+
+### 59032. Vastaanotettavassa televisiolähetyksessä esiintyy häiriöitä samanaikaisesti, kun pidät radioamatööriyhteyksiä sähkötyksellä. Lisäksi televisiovastaanotin aiheuttaa häiriöitä radioamatöörivastaanottimeen. Häiriöitä voidaan ennaltaehkäistä ja korjata
+- ❌ a) työskentelemällä television katseluun nähden eri aikaan
+- ✅ b) tarkistamalla, että radioamatööriaseman lähettimen radiotaajuista lähetystehoa ei pääse sähköverkkoon
+- ✅ c) tarkistamalla radioamatööriaseman antennien viritys ja toimintakunto
+- ✅ d) käyttämällä epämääräisen antennilangan sijaan esimerkiksi vaakasuuntaan asennettua silmukka-antennia eli vaakaluuppia
+
+**Perustelu:** Molempiin suuntiin kulkevat häiriöt kytkeytyvät usein yhteisen sähköverkon ja huonosti viritetyn antennin kautta. Hyvin viritetty, symmetrinen antenni ja RF:n pitäminen poissa verkosta auttavat (vrt. 59025 ja 59026). Eri aikaan työskentely ei ole häiriöiden ehkäisemistä (vrt. 59025 c).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.).
