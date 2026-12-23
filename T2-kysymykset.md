@@ -1699,6 +1699,16 @@ Huom.: Käytännössä eristetty lanka resonoi hieman lyhyempänä, mutta avaime
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 41.).
 
+### 56003. VHF -toistinasemien antenneissa käytetään yleisesti pystypolarisaatiota, koska
+- ✅ a) pystydipoleita on helpompi käyttää kuin vaakadipoleita
+- ✅ b) ajoneuvo- ja kannettavat asemat käyttävät pystyantenneja
+- ❌ c) puiden oksat vaimentavat vaakapolaroitua lähetettä liikaa
+- ❌ d) kiinteät asemat käyttävät tyypillisesti pystypolaroituja yagi-antenneja
+
+**Perustelu:** Toistinasemien käyttäjät ovat enimmäkseen auto- ja käsiradioita, joiden piiska- ja pystyantennit ovat pystypolarisoituja. Pystydipoli on ympärisäteilevä ja helppo asentaa mastoon. Polarisaatioiden on oltava samat, koska ristipolarisaatio vaimentaa signaalia paljon. Puut eivät erityisesti vaimenna vaakapolarisaatiota. Kiinteät SSB- ja CW-asemat käyttävät yleensä vaakapolarisaatiota (vrt. 56051).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 50.).
+
 ### 56004. Nauhajohdolle (Twin Lead) on ominaista, että
 - ✅ a) se ei siirtolinjassa säteile juuri lainkaan HF-alueilla
 - ✅ b) sen ominaisimpedanssiin vaikuttaa johtimien välinen etäisyys
@@ -2807,6 +2817,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Vaimennus on 10 · log(400 W / 0,01 W) = 10 · log 40 000 ≈ 46 dB. Saman voi laskea desibelimilliwateilla: 400 W on 56 dBm ja 10 mW on 10 dBm, joten erotus on 46 dB.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 8.).
+
+### 58021. VHF-lähettimen sisään rakennetun taajuuslaskimen tarkkuus on 1x10-6. Ylittämättä sallitun taajuusalueen rajaa voit työskennellä sähkötyksellä (CW) laskurin näyttäessä taajuutta
+- ❌ a) 144000,1 kHz
+- ✅ b) 144000,5 kHz
+- ✅ c) 144001,0 kHz
+- ✅ d) 144001,4 kHz
+
+**Perustelu:** Laskurin virhe voi olla 1 · 10⁻⁶ × 144 MHz = 144 Hz ≈ 0,14 kHz. Kun laskuri näyttää 144000,1 kHz, todellinen taajuus voi olla 143999,96 kHz eli alueen alapuolella. Näyttämällä 144000,5 kHz ja sitä suuremmilla todellinen taajuus pysyy alueella virheen ja CW-signaalin kaistan jälkeenkin (vrt. 58017).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 50.).
 
 ### 58023. HF-lähettimen lähtöteho sähkötyslähetteellä (CW) on 800 W. Kuinka paljon kolmannen harmonisen eli kerrannaisen tehoa on vaimennettava kantoaaltotaajuiseen tehoon verrattuna, jotta määräysten mukainen teho (10 mW) ei ylittyisi ?
 - ❌ a) 46 dB
