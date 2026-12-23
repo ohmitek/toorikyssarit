@@ -231,10 +231,15 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ b) diodi on kytketty päästösuuntaisesti, kun positiivisempi jännite on kytketty diodin katodiin ja virta kulkee
 - ✅ c) tasasuuntaussilta on neljästä diodista muodostuva komponentti, joka muuttaa vaihtosähkön tasasähköksi
 - ❌ d) diodi toimii samalla tavoin niin tasa- kuin vaihtojännitteellä, eikä sen kytkentäsuunnalla ole väliä
+- ❌ e) diodien kytkeminen sarjaan samansuuntaisesti ei kasvata kytkennän kynnysjännitettä
+- ✅ f) diodi on kytketty estosuuntaisesti, kun positiivisempi jännite on kytketty diodin katodiin ja virta ei kulje
+- ❌ g) diodien kytkeminen sarjaan samansuuntaisesti kasvattaa kytkennän virrankestoa
 
-**Perustelu:** Diodi johtaa päästösuuntaan, kun anodi on positiivisempi kuin katodi. Jos katodi on positiivisempi, diodi on estosuunnassa. Diodi johtaa vain yhteen suuntaan, joten kytkentäsuunnalla on väliä, ja juuri siksi se tasasuuntaa. Zenerdiodin valinnassa ratkaisevat zenerjännite ja tehonkesto (ks. 52036).
+**Perustelu:** Diodi johtaa päästösuuntaan, kun anodi on positiivisempi kuin katodi. Jos katodi on positiivisempi, diodi on estosuunnassa. Diodi johtaa vain yhteen suuntaan, joten kytkentäsuunnalla on väliä, ja juuri siksi se tasasuuntaa. Zenerdiodin valinnassa ratkaisevat zenerjännite ja tehonkesto (ks. 52036). Sarjaan kytkettyjen diodien kynnysjännitteet summautuvat (piidiodilla noin 0,6–0,7 V kukin), mutta virrankesto ei kasva, koska sama virta kulkee jokaisen läpi. Virrankesto kasvaa rinnankytkennässä.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 6.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 30.). Vaihtoehdot e, f ja g lisätty.
 
 ## 53000 Piirit ja kytkennät
 
@@ -274,7 +279,7 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ c) teho viedään tankkipiiristä symmetrisellä linkkikytkennällä
 - ✅ d) kondensaattorilla C3 säädetään kuormitusta
 
-**Perustelu:** Kuvassa 3-8 tankkipiiri on kelan L ja kondensaattorien C1 ja C2 muodostama rinnakkaispiiri (ks. 53009). Anodilta signaali tulee kytkentäkondensaattorin Cc kautta, eli kytkentä on kapasitiivinen. Antenni otetaan kelan ulosotosta, ja C3:lla säädetään kuormitusta, joten kytkentä ei ole symmetrinen linkki.
+**Perustelu:** Kuvassa 3-8 tankkipiiri on kelan L ja kondensaattorien C1 ja C2 muodostama rinnakkaispiiri (vrt. 53033). Anodilta signaali tulee kytkentäkondensaattorin Cc kautta, eli kytkentä on kapasitiivinen. Antenni otetaan kelan ulosotosta, ja C3:lla säädetään kuormitusta, joten kytkentä ei ole symmetrinen linkki.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
 
@@ -428,6 +433,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Kelan reaktanssi on X_L = +jωL ja kondensaattorin X_C = −j/(ωC). Resonanssissa ne kumoavat toisensa, jolloin impedanssi on pienimmillään ja virta suurimmillaan (vrt. 53031). Resonanssiin päästään muuttamalla taajuutta, L:ää tai C:tä. Jännitteen muuttaminen ei vaikuta resonanssiin.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 15.).
+
+### 53033. Kondensaattori ja kela muodostavat rinnakkaispiirin. Kun piiriin kytketään vaihtojännite,
+- ❌ a) piirin impedanssi on nolla
+- ❌ b) kondensaattorin resistanssi on puolet kelan resistanssista
+- ✅ c) piiri voidaan virittää resonanssiin kelan induktanssia muuttamatta
+- ✅ d) piirin kautta kulkee resonanssissa pieni virta
+
+**Perustelu:** Rinnakkaisresonanssissa piirin impedanssi on suurin, joten sen kautta kulkee vähän virtaa. Sarjapiirissä tilanne on päinvastainen (ks. 53032). Resonanssiin päästään muuttamalla kapasitanssia, esimerkiksi säätökondensaattorilla, joten kelaa ei tarvitse muuttaa (vrt. 53011).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 30.).
 
 ### 53035. Kidesuodattimen
 - ✅ a) etuna on se, että se voidaan rakentaa usean megahertsin taajuudelle
@@ -1100,6 +1115,26 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla. S
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
 
+### 55043. Oskillaattorin taajuuden vaihtelua voidaan vähentää
+- ✅ a) vakavoimalla tasajännitteet
+- ✅ b) käyttämällä puskuriastetta (Buffer Stage)
+- ❌ c) avaintamalla oskillaattoria
+- ❌ d) varustamalla oskillaattorin värähtelypiiri hyvällä tuuletuksella
+
+**Perustelu:** Vakaa käyttöjännite ja kuormaa erottava puskuriaste pitävät taajuuden vakaana (ks. 55028, 55052 ja 55008). Oskillaattorin avainnus aiheuttaa taajuuden heilahtelua (chirp). Tuuletus vaihtelee lämpötilaa, mikä heikentää vakavuutta.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 30.).
+
+### 55044. Lineaarinen vahvistin
+- ❌ a) toimii vain suurella teholla (100 ... 1000 wattia)
+- ❌ b) tarvitaan aina FM-lähettimen päätevahvistimena
+- ❌ c) vahvistaa kaikkia taajuuksia tasaisesti
+- ✅ d) ei toimi taajuudenkahdentajana
+
+**Perustelu:** Taajuuden kertominen vaatii epälineaarisuutta, joka synnyttää harmonisia (esim. C-luokka tai varaktori, ks. 52012). Lineaarinen vahvistin toistaa signaalin mahdollisimman muuttumattomana, joten se ei kahdenna taajuutta. Lineaarinen vahvistin voi olla pienitehoinen (ks. 55012). FM:n amplitudi on vakio, joten FM-lähetin ei tarvitse lineaarista vahvistinta. Vahvistimen kaista on aina rajallinen.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 30.).
+
 ### 55045. Putkipääteasteen olennaisia osia ovat
 - ✅ a) anodipiirin kuristin
 - ❌ b) anodijännitteen mittari
@@ -1299,6 +1334,17 @@ Tämä on syy siihen, että 80 m:llä käytetään LSB:tä ja 20 m:llä USB:tä.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 23.).
 
 ## 56000 Antennit ja syöttöjohdot
+
+### 56001. Lanka-antennin resonanssipituuteen vaikuttavia tekijöitä ovat
+- ✅ a) johtimen suhteellinen paksuus
+- ✅ b) maanpinnan läheisyys
+- ❌ c) johdinlangan resistiivisyys
+- ❌ d) johtimen päällysteen suhteellinen eristevakio
+
+**Perustelu:** Paksumpi johdin (suhteessa aallonpituuteen) resonoi lyhyempänä (vrt. 56046). Maa ja lähellä olevat kohteet muuttavat antennin sähköistä pituutta. Resistiivisyys vaikuttaa vain häviöihin.
+Huom.: Käytännössä eristetty lanka resonoi hieman lyhyempänä, mutta avaimen mukaan päällysteen eristevakio ei ole vaikuttava tekijä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 30.).
 
 ### 56006. Rakennat 432 MHz:n alueelle lähetysantennia. Käyttötarkoitukseen sopivan antennin oikea mitta ja tyyppi voi olla
 - ✅ a) 43 cm korkea 5/8-aallon 'piiska'
@@ -1621,6 +1667,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Yagi voidaan suunnitella suoraan 50 ohmin syöttöimpedanssille. Yhden antennin syöttö ei tarvitse tehonjakajaa eikä vaiheistuskaapeleita, toisin kuin kahden kerrostetun antennin ryhmä. Jää pidentää elementtejä sähköisesti, jolloin resonanssitaajuus laskee. Paksumpi elementti resonoi lyhyempänä, joten paksuus vaikuttaa resonanssiin.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
+
+### 56047. 432 MHz:n 8-elementtiselle quagi-antennille on ominaista, että
+- ✅ a) syöttö tapahtuu koaksiaalikaapelilla ilman sovituselintä
+- ❌ b) syöttöelementin ympäryysmitta on noin 1,5 aallonpituutta
+- ✅ c) suuntaajat ovat noin 29 cm pitkiä
+- ❌ d) pisimmät suuntaajat ovat kauempana syöttöelementissä
+
+**Perustelu:** Quagissa heijastin ja säteilijä ovat quad-silmukoita, ja suuntaajat ovat yagi-tyyppisiä suoria elementtejä. Silmukan impedanssi sopii koaksiaalikaapelille suoraan. Silmukan ympärysmitta on noin 1 λ (ks. 56031). 432 MHz:llä λ/2 on noin 35 cm, ja suuntaajat ovat sitä lyhyempiä, noin 29 cm. Suuntaajat lyhenevät, mitä kauempana ne ovat säteilijästä, joten pisimmät ovat lähimpänä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 30.).
 
 ### 56048. 1296 MHz:n antennissa
 - ❌ a) on tärkeää käyttää UHF-liittimiä (PL-259/SO-239)
