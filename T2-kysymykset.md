@@ -1134,6 +1134,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 12.).
 
+### 55026. Kuvan 5-11 lähettimessä antenniliittimen ja rungon väliin on kytketty suurtaajuuskuristin RFC2, jotta
+- ✅ a) kytkentäkondensaattorin Cc pettäessä tasajännitteen pääsy antenniin estyy
+- ❌ b) ylisuuren tehon pääsy antenniin estyy
+- ❌ c) kuristimen pieni resistanssi johtaa salamaniskun maahan
+- ❌ d) antennivirta voidaan mitata kiertokäämimittarilla
+
+**Perustelu:** RFC2 on turvakuristin. Jos kytkentäkondensaattori Cc oikosulkeutuu, anodin suurjännite päätyisi antenniliittimeen ja syöttöjohtoon. Kuristin oikosulkee tasajännitteen maahan, jolloin sulake palaa. Radiotaajuudella kuristimen reaktanssi on suuri, joten se ei kuormita lähtöä. Kuristin ei rajoita tehoa, eikä se ole salamasuoja. Vrt. RFC1 (anodikuristin, ks. 55045).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 40.).
+
 ### 55028. Oskillaattorin taajuusvakavuuden ehtoja ovat
 - ✅ a) tukeva rakenne
 - ✅ b) vähäinen kuormittaminen
@@ -2306,6 +2316,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** HF:n kaukoyhteydet kulkevat F-kerroksen kautta. 10 MHz on niin matala taajuus, että se toimii myös pilkkuminimin aikana, toisin kuin esimerkiksi 28 MHz. Sporadista E:tä käytetään lyhyempiin hyppyihin, lähinnä ylemmillä HF-alueilla ja VHF:llä. EME on VHF:n ja UHF:n tekniikka, koska HF-signaali ei läpäise ionosfääriä.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 6.).
+
+### 57021. Radiolähete 50 ja 144 MHz:n taajuusalueilla voi edetä huomattavasti optista horisonttia kauemmaksi
+- ❌ a) sijoittamalla vasta-asemat korkeiden mäkien päälle
+- ✅ b) avaruusrakettien ionisaatiovanoista heijastumalla
+- ✅ c) ionosfäärin E-kerroksesta heijastumalla
+- ❌ d) pilviheijastusta apuna käyttäen
+
+**Perustelu:** Sporadinen E-kerros heijastaa 50 MHz:ä ja joskus 144 MHz:ä (ks. 57004). Myös ionisoituneet vanat, kuten meteorien ja rakettien vanat, voivat heijastaa VHF-signaaleja. Korkeat paikat pidentävät näköyhteyttä mutta eivät vie signaalia horisontin taakse. Pilvet eivät heijasta VHF:ää.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 40.).
 
 ### 57023. Työskenneltäessä revontuliheijastusta apuna käyttäen
 - ❌ a) tarvitaan aina suuri esimerkiksi 150 W säteilyteho ja nelikkoantenni
