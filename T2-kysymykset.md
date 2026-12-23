@@ -238,6 +238,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 18.).
 
+### 53005. Alipäästösuodatin
+- ❌ a) muodostuu aina kahdesta kondensaattorista ja yhdestä kelasta
+- ✅ b) voi muuntaa lähettimen päätevahvistimen suuren impedanssin syöttöjohdon 50 ohmin impedanssiksi
+- ✅ c) voi muuntaa lähettimen päätevahvistimen pienen impedanssin syöttöjohdon 50 ohmin impedanssiksi
+- ❌ d) voi estää television antennikaapelissa lähetystaajuuden harmonisten pääsyn televisiovastaanottimeen
+
+**Perustelu:** π-suodatin on alipäästösuodatin, jolla voi myös sovittaa impedansseja: putken suuren tai transistorin pienen impedanssin 50 ohmiin (ks. kuva 5-11 ja 55018). Rakenne vaihtelee: π, T ja monivaiheiset suodattimet (ks. 53010). Harmoniset osuvat TV-kaistalle, joten television antennikaapeliin kytketty alipäästösuodatin poistaisi myös TV-signaalin. Harmoniset poistetaan lähettimen päässä (ks. 59016).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 28.).
+
 ### 53006. Induktiivisessa kytkennässä
 - ❌ a) piirit on yhdistetty toisiinsa kytkentälangalla
 - ✅ b) piirit on kytketty toisiinsa magneettikentän välityksellä
@@ -622,6 +632,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 8.).
 
+### 54027. SSB-lähete voidaan ilmaista
+- ❌ a) verhokäyräilmaisimella
+- ✅ b) tuloilmaisimella (Product Detector)
+- ❌ c) diskriminaattorilla
+- ❌ d) vaihelukitulla silmukalla, jolloin ilmaistu pientaajuus saadaan integraattorilta
+
+**Perustelu:** SSB:stä puuttuu kantoaalto, joten tarvitaan tuloilmaisin ja apuoskillaattori (BFO), joka palauttaa kantoaallon (ks. 54018 ja 54040). Verhokäyräilmaisin sopii AM:lle (ks. 54025). Diskriminaattori ja PLL-ilmaisin sopivat FM:lle.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 28.).
+
 ### 54028. Hyvässä radioamatöörivastaanottimessa
 - ❌ a) herkkyys on parhaimmillaan 0,1 mV
 - ✅ b) vastaanottimen oma kohina on pieni
@@ -681,6 +701,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Ilman suurtaajuusastetta paikallisoskillaattorin signaali vuotaa sekoittimen kautta suoraan antenniin. Suurtaajuusaste erottaa sekoittimen antennista. Maadoitettu metallikotelo estää säteilyn suoraan laitteesta. Ilmaisin ja apuoskillaattori (BFO) eivät liity tähän.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.).
+
+### 54037. Vastaanottimen edessä oleva aaltoloukku
+- ❌ a) estää oman lähettimen CW-signaalin pääsyn vastaanottimeen
+- ❌ b) rajoittaa vastaanotettavalla taajuudella liian voimakkaita signaaleja
+- ✅ c) estää välitaajuisen signaalin pääsyn vastaanottimeen
+- ❌ d) muuttaa vastaanotettavan signaalin taajuuden vapaalle taajuudelle
+
+**Perustelu:** Aaltoloukku on antennitulossa oleva kaistanestosuodatin, joka on viritetty välitaajuudelle. Muuten välitaajuudella toimiva voimakas asema pääsisi suoraan välitaajuusasteeseen ja kuuluisi kaikilla taajuuksilla (vrt. 59007). Voimakkaita signaaleja rajoitetaan vaimentimella (ks. 54038).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 28.).
 
 ### 54038. Vastaanottimen suurtaajuusvaimennin
 - ❌ a) toimii heikkojen signaalien esivahvistimena
@@ -1358,6 +1388,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 11.). Vaihtoehto e lisätty.
 
+### 56017. Siirtolinjamuuntajaa eli balunia käytetään symmetrisen antennin ja epäsymmetrisen syöttöjohdon välissä sovittimena, jolla
+- ✅ a) estetään virran kulku koaksiaalikaapelin ulkojohtimessa
+- ❌ b) saadaan syöttöjohdon häviöt nollaan
+- ❌ c) estetään harmoonisten signaalien pääsy antenniin
+- ✅ d) pidetään dipoliantennin säteilykuvio symmetrisenä
+
+**Perustelu:** Ilman baluunia osa virrasta kulkee koaksiaalikaapelin vaipan ulkopintaa. Silloin kaapeli säteilee, dipolin säteilykuvio vääristyy ja häiriöt lisääntyvät (ks. 56059 ja 56042). Baluuni ei poista harmonisia, joten siihen tarvitaan alipäästösuodatin (ks. 59028), eikä se tee syöttöjohdosta häviötöntä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 28.).
+
 ### 56019. Antennin suuntakuvio riippuu
 - ✅ a) antennin vahvistuksesta
 - ✅ b) elementtien välisestä etäisyydestä
@@ -1576,12 +1616,15 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ e) antenni ei toimi räntäsateessa, koska avolinjan (nauhajohdon) impedanssi muuttuu liikaa
 - ✅ f) antennin käyttämiseksi tarvitaan sovituslaitetta
 - ✅ g) antenni on tyydyttävästi vireessä useilla radioamatöörialueilla
+- ❌ h) antennia voidaan syöttää vain koaksiaalikaapelilla, jotta tehohäviöitä ei syntyisi liikaa lähettimen ja antennin välillä
+- ✅ i) antenni tarvitsee vain yhden korkealla olevan ripustuspisteen
 
-**Perustelu:** G5RV on noin 31 m pitkä dipoli. Siinä on avojohdosta tehty sovitusosa, jonka jälkeen syöttö jatkuu koaksiaalikaapelilla, joten tavallinen epäsymmetrinen viritin riittää. SWR on useimmilla alueilla yli 2, joten transistoripääteaste tarvitsee virittimen. G5RV on tyydyttävästi vireessä useilla alueilla, mutta sen käyttö vaatii sovituslaitteen. Märkä sää muuttaa avojohdon ominaisuuksia hieman, mutta antenni toimii silti.
+**Perustelu:** G5RV on noin 31 m pitkä dipoli. Siinä on avojohdosta tehty sovitusosa, jonka jälkeen syöttö jatkuu koaksiaalikaapelilla, joten tavallinen epäsymmetrinen viritin riittää. SWR on useimmilla alueilla yli 2, joten transistoripääteaste tarvitsee virittimen. G5RV on tyydyttävästi vireessä useilla alueilla, mutta sen käyttö vaatii sovituslaitteen. Märkä sää muuttaa avojohdon ominaisuuksia hieman, mutta antenni toimii silti. G5RV voidaan ripustaa käännetyksi V:ksi yhden keskimaston varaan. Sitä voi syöttää myös kokonaan avojohdolla virittimen kautta, joten "vain koaksiaalikaapelilla" ei pidä paikkaansa.
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 16.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 24.). Vaihtoehdot e, f ja g lisätty.
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 28.). Vaihtoehdot h ja i lisätty.
 
 ### 56052. 3,5 MHz:lla ajoneuvosta työskenneltäessä kannattaa operoida pysähtyneestä ajoneuvosta, jotta
 - ✅ a) päästään edulliseen kohtaan lähellä olevien sähkölinjojen aiheuttamien häiriöiden kannalta katsottuna
@@ -1805,10 +1848,15 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ❌ b) aiheutuu F-kerroksen ionisaation nopeasta vaihtelusta
 - ✅ c) aiheutuu signaalin monitie-etenemisestä esimerkiksi ionosfääriheijastuksessa
 - ✅ d) voidaan havaita silloin, kun voimakas signaali katoaa välillä täysin kuulumattomiin
+- ❌ e) esiintyy myös 144 MHz:n alueella
+- ✅ f) voidaan vähentää vastaanottamalla lähetettä kahden antennin avulla
+- ❌ g) voidaan kokonaan poistaa vastaanottimen vahvistusta säätämällä (AGC)
 
-**Perustelu:** Häipymä syntyy, kun sama signaali saapuu useaa reittiä (eri hypyt tai kerrokset) ja eri vaiheissa, jolloin osat vahvistavat tai kumoavat toisiaan. Signaali voi hetkellisesti kadota kokonaan. Avaimen mukaan syy on monitie-eteneminen eikä F-kerroksen ionisaation vaihtelu.
+**Perustelu:** Häipymä syntyy, kun sama signaali saapuu useaa reittiä (eri hypyt tai kerrokset) ja eri vaiheissa, jolloin osat vahvistavat tai kumoavat toisiaan. Signaali voi hetkellisesti kadota kokonaan. Avaimen mukaan syy on monitie-eteneminen eikä F-kerroksen ionisaation vaihtelu. Häipymää voi vähentää tilajakovastaanotolla (diversity) eli kahdella erillään olevalla antennilla, koska ne harvoin häipyvät yhtä aikaa. AGC tasoittaa vaihtelua, mutta ei voi palauttaa kokonaan kadonnutta signaalia. Avaimen mukaan ionosfäärihäipymää ei esiinny 144 MHz:llä, koska ionosfääri ei yleensä heijasta sitä.
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 16.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 28.). Vaihtoehdot e, f ja g lisätty.
 
 ### 57010. Ionosfäärin kerroksista
 - ✅ a) alin on D-kerros
@@ -1943,6 +1991,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Avaimen mukaan ainoa välttämättömyys on tuntea eteneminen: mikä alue on auki mihinkin aikaan ja kelin mukaan. Teho, suunta-antenni ja DX-vihjeet auttavat (ks. 57025), mutta ilman niitäkin saa kaukoyhteyksiä.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
+
+### 57027. Kaukoyhteydet onnistuvat VHF-alueella, kun
+- ❌ a) käytetään aina maksimitehoa
+- ❌ b) huudetaan jatkuvasti yleistä kutsua kaikkiin mahdollisiin ilmansuuntiin
+- ✅ c) käytetään hyväksi tropokanavoitumista
+- ✅ d) käytetään hyväksi troposirontaa
+
+**Perustelu:** VHF-alueen kaukoyhteydet perustuvat erikoisiin etenemistapoihin: tropokanavaan (ks. 57007), troposirontaan (ks. 57033), Es-heijastukseen, revontuliin ja meteoreihin (ks. 57004). Pelkkä teho tai jatkuva yleiskutsu ei tuo yhteyksiä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 28.).
 
 ### 57028. Kuuheijastusyhteyksiä (Earth-Moon-Earth; EME) käytettäessä
 - ✅ a) kuulee oman signaalin kaiun ja se on osoitus laitteiden toimintakunnosta
