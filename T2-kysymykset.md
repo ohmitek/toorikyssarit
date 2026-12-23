@@ -163,6 +163,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 49.).
 
+### 52025. Kvartsikidettä voidaan käyttää
+- ✅ a) vastaanottimen paikallisoskillaattorissa
+- ✅ b) SSB-lähetettä muodostettaessa
+- ❌ c) vastaanottimen sekoitusasteessa
+- ✅ d) PLL-synteesissä
+
+**Perustelu:** Kide toimii vakaana taajuuslähteenä oskillaattoreissa, kuten paikallisoskillaattorissa, kantoaalto-oskillaattorissa ja PLL:n referenssioskillaattorissa, sekä SSB:n sivukaistasuodattimessa (ks. 55017 ja 53025). Sekoitusaste on epälineaarinen komponentti, kuten diodi tai transistori, eikä kide toimi sekoittimena.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 51.).
+
 ### 52027. Ohjaavan signaalin taajuudenkertojana käytetään
 - ✅ a) push-push -astetta, kun halutaan saada ulos alkuperäisen taajuuden toinen harmoninen yliaalto
 - ❌ b) push-pull -astetta, kun halutaan saada ulos alkuperäisen taajuuden parillinen harmoninen
@@ -1499,10 +1509,13 @@ Tämä on syy siihen, että 80 m:llä käytetään LSB:tä ja 20 m:llä USB:tä.
 - ❌ b) ei saada kideoskillaattoria moduloimalla, koska taajuudenmuutos on aina niin vähäinen, ettei riittävää deviaatiota saavuteta
 - ✅ c) voidaan vahvistaa myös C-luokan päätevahvistimella
 - ✅ d) voidaan muodostaa myös vaihemodulaattorilla
+- ✅ e) voidaan muodostaa ohjaamalla lähettimen taajuussyntetisaattorin VCO:ta suoraan audiosignaalilla
 
-**Perustelu:** Reaktanssimodulaattori, esimerkiksi kapasitanssidiodi, muuttaa oskillaattorin taajuutta äänen tahdissa. Myös vaihemodulaatiolla saadaan FM-yhteensopiva lähete. Kideoskillaattoria voi moduloida, jos taajuus kerrotaan, koska kertominen kertoo myös deviaation. FM:n amplitudi on vakio (ks. 55042), joten epälineaarinen C-luokan vahvistin käy.
+**Perustelu:** Reaktanssimodulaattori, esimerkiksi kapasitanssidiodi, muuttaa oskillaattorin taajuutta äänen tahdissa. Myös vaihemodulaatiolla saadaan FM-yhteensopiva lähete. Kideoskillaattoria voi moduloida, jos taajuus kerrotaan, koska kertominen kertoo myös deviaation. FM:n amplitudi on vakio (ks. 55042), joten epälineaarinen C-luokan vahvistin käy. Nykyradioissa FM tehdään usein syöttämällä audio suoraan syntetisaattorin VCO:n viritysjännitteeseen (ks. 55007).
+Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 45.).
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 51.). Vaihtoehto e lisätty.
 
 ### 55051. Lähettimen pääteasteen säätökondensaattorissa on viisitoista (15) staattorilevyä ja neljätoista (14) roottorilevyä. Kunkin puolipyöreän levyn säde on 3,0 cm. Levyjen ilmaväli on 1,4 mm sekä ilman eristevakio on 8,85 pF/m. Tuolloin
 - ✅ a) kondensaattorin kapasitanssi on noin 250 pF
@@ -2903,6 +2916,16 @@ Huom.: Kysymyksessä 58006 (1000 W:n lineaarinen putkipääte) hilavirtamittari 
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 15.).
 
+### 58030. Kun 100 watin teho nousee 6 dB, teho on
+- ❌ a) 25 W
+- ❌ b) 100 W
+- ✅ c) 400 W
+- ❌ d) 1000 W
+
+**Perustelu:** 6 dB vastaa nelinkertaista tehoa, joten 100 W × 4 = 400 W (ks. 58016 ja 58019).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 51.).
+
 ## 59000 Häiriöt ja niiden ehkäiseminen
 
 ### 59001. 434 MHz:n radioamatöörilähettimen harhalähete tukkii matkapuhelinverkon tukiaseman vastaanottimen. Häiriön poistamiseksi kannattaa
@@ -3106,13 +3129,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ✅ e) vastaanottosignaalin voimakkuus, joka on kesällä keskimääräistä huonompi, koska puissa on lehdet ja ilmankosteus lisääntyy
 - ✅ f) naapurin television katselun kannalta haasteellinen sijainti, jolloin vastaanotettavalla digi-tv-signaalilla ei ole riittävästi häipymävaraa
 - ❌ g) 300 metrin päässä sijaitsevan teollisuuslaitoksen viallinen sähkömoottori
+- ❌ h) naapurin oman tietokoneen aiheuttama häiriö
+- ✅ i) sateet, jotka vaimentavat vastaanotettavaa signaalia
 
-**Perustelu:** Jos vain osa kanavanipuista pätkii, signaali on heikko joillakin taajuuksilla. Syynä voi olla antenni, joka ei toimi koko kaistalla, huono sisäantenni tai sääolosuhteet, ja syy on häipymävaran puutteessa. Radioamatööriasema ei siis välttämättä ole syyllinen (vrt. 59018 ja 59024). Avaimen mukaan ajoneuvojen kipinähäiriöt eivät ole selitys. Puiden lehdet ja kosteus vaimentavat UHF-signaalia, ja heikolla paikalla tämä riittää katkomaan kuvan. Avaimen mukaan myöskään kaukana olevan teollisuuslaitoksen sähkömoottori ei ole selitys.
+**Perustelu:** Jos vain osa kanavanipuista pätkii, signaali on heikko joillakin taajuuksilla. Syynä voi olla antenni, joka ei toimi koko kaistalla, huono sisäantenni tai sääolosuhteet, ja syy on häipymävaran puutteessa. Radioamatööriasema ei siis välttämättä ole syyllinen (vrt. 59018 ja 59024). Avaimen mukaan ajoneuvojen kipinähäiriöt eivät ole selitys. Puiden lehdet ja kosteus vaimentavat UHF-signaalia, ja heikolla paikalla tämä riittää katkomaan kuvan. Avaimen mukaan myöskään kaukana olevan teollisuuslaitoksen sähkömoottori ei ole selitys. Avaimen mukaan myöskään naapurin oma tietokone ei ole tässä selitys; sateen vaimennus sen sijaan on (vrt. c).
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 29.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 33.). Vaihtoehdot e ja f lisätty.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 34.). Vaihtoehto g lisätty.
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 51.). Vaihtoehdot h ja i lisätty.
 
 ### 59020. Harmonisia taajuuksia
 - ✅ a) voidaan pitää pahojen televisiohäiriöiden aiheuttajana
