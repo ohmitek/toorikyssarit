@@ -173,6 +173,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 2.).
 
+### 52046. LDR-komponentti (lyhenne sanoista Light Dependent Resistor)
+- ✅ a) voisi olla suomeksi "valovastus"
+- ✅ b) on valmistettu kadmiumsulfidista
+- ❌ c) sopii 13,8 voltin jännitelähteen volttimittarin asteikkovaloksi
+- ❌ d) sopii virtalähteen purkausvastukseksi
+
+**Perustelu:** LDR on valovastus, jonka resistanssi pienenee valon voimistuessa, ja se on tyypillisesti valmistettu kadmiumsulfidista (CdS). Se ei tuota valoa, joten se ei kelpaa asteikkovaloksi. Sen resistanssi vaihtelee valaistuksen mukaan, joten se ei kelpaa purkausvastukseksikaan.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
+
 ### 52048. Mitkä seuraavista vastuksia koskevista väittämistä ovat tosia?
 - ❌ a) vastuksen sähkönjohtokyky on vaikeasti mitattavissa
 - ✅ b) vastuksilla on rajallinen tehonkesto, joka määrää suurimman keskimääräisen tehon tietyssä ympäristön lämpötilassa, jonka vastus kestää ilman ilmoitetun toleranssin ylittymistä
@@ -326,6 +336,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
 
+### 53026. Vastaanotettava signaali kytketään suurtaajuudelle viritettyyn piiriin
+- ✅ a) kelan ulosottoon
+- ✅ b) kytkentälinkillä
+- ❌ c) säätökondensaattorilla
+- ❌ d) takaisinkytkentäpotentiometrillä
+
+**Perustelu:** Antennin matala impedanssi sovitetaan viritetyn piirin suureen impedanssiin kelan ulosotolla tai muutaman kierroksen kytkentälinkillä, joka on induktiivinen kytkentä (ks. 53006). Säätökondensaattorilla piiri viritetään, eikä sitä käytetä signaalin kytkemiseen.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
+
 ### 53031. Sarjapiirin kelan induktanssi on 7,3 mH ja kondensaattorin kapasitanssi on 0,3 µF. Piirin impedanssi on minimissä taajuudella
 - ❌ a) 34 Hz
 - ❌ b) 3000 Hz
@@ -468,6 +488,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Noise blanker katkaisee vastaanottimen signaalitien lyhyiden häiriöpulssien ajaksi, esimerkiksi auton sytytyksen tai sähköaitojen pulssien aikana. Keskinäismodulaatio ja toisen aseman yliohjaus ovat signaalin sisäisiä häiriöitä, joita se ei poista (vrt. 54013 imupiiri ja 54038 vaimennin).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 21.).
+
+### 54016. Vastaanotin, jonka automaattisella vahvistuksen säädöllä (AGC) on lyhyt nousuaika ja pitkä laskuaika, soveltuu erityisesti
+- ✅ a) SSB-signaalien vastaanottoon
+- ✅ b) CW-signaalien vastaanottoon
+- ❌ c) AM-signaalien vastaanottoon
+- ❌ d) FM-signaalien vastaanottoon
+
+**Perustelu:** SSB- ja CW-signaaleista puuttuu kantoaalto, joten niiden taso vaihtelee jatkuvasti puheen tai avainnuksen mukaan. Nopea nousu estää ensimmäisen tavun tai merkin räjähtämisen, ja hidas lasku pitää vahvistuksen tasaisena taukojen yli, jolloin kohina ei nouse jokaisessa tauossa. AM:n kantoaalto antaa tasaisen tason, ja FM:n amplitudi on vakio (ks. 55042).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
 
 ### 54017. Taajuudelle 24,9 MHz viritetyn supervastaanottimen oskillaattoritaajuus on 33,9 MHz ja välitaajuus on 9,0 MHz. Peilitaajuus on
 - ❌ a) 15,9 MHz
@@ -857,6 +887,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla. S
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 20.).
 
+### 55036. Rakennat 2,4 kV:n jännitelähdettä lineaarista päätevahvistinta varten. Jännitelähde on
+- ✅ a) koteloitava hyvin, jolloin pääsy laitteen jännitteisiin osiin on estetty
+- ❌ b) tyyppihyväksytettävä viranomaisella
+- ✅ c) varustettava kaikki vaiheet katkaisevalla verkkokytkimellä
+- ✅ d) varustettava oikein mitoitetuilla verkkosulakkeilla
+
+**Perustelu:** Radioamatööri saa rakentaa laitteensa itse ilman tyyppihyväksyntää, mutta vastaa niiden turvallisuudesta (ks. 55001). Suurjännitelähteen on oltava kosketussuojattu ja varustettu kaikki vaiheet katkaisevalla kytkimellä ja oikein mitoitetuilla sulakkeilla. Lisäksi tarvitaan purkausvastus (ks. 55032).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
+
 ### 55039. Säteilyhäviöiden osuus kokonaistehohäviöistä pyritään saamaan mahdollisimman suureksi
 - ✅ a) antennissa
 - ❌ b) keinokuormassa
@@ -1010,6 +1050,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla. S
 **Perustelu:** Jokainen laite kytketään omalla johdollaan yhteiseen maadoituskiskoon. Liitos tehdään luotettavasti ruuvilla, jota ei saa auki ilman työkalua. Koaksiaalikaapelin vaippa ei kelpaa maadoitusjohtimeksi (vrt. 59023).
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 17.).
+
+### 55062. Maattohilavahvistimessa
+- ❌ a) ohjaushila on katodin potentiaalissa
+- ✅ b) ohjaushila on suurtaajuisesti maadoitettu
+- ❌ c) ohjaus viedään hilalle
+- ✅ d) ohjaus viedään katodille
+
+**Perustelu:** Maattohilakytkennässä hila on RF-maadoitettu, ja se toimii suojana tulon ja lähdön välillä, joten neutrointia ei yleensä tarvita (ks. 55035). Ohjaussignaali syötetään katodille. Vrt. 58006 ja 58025 (viritys).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
 
 ### 55063. Balansoidussa modulaattorissa
 - ✅ a) voidaan käyttää hyvin sovitettua diodinelikkoa
@@ -1401,6 +1451,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 10.).
 
+### 56056. Maatasoantenni eli GP (Ground Plane) on kerrostaloasujalle hyvä kompromissiantenni, koska
+- ❌ a) sitä on käänneltävä eri suuntiin
+- ✅ b) se säteilee kaikkiin ilmansuuntiin
+- ✅ c) se saadaan asennettua yleensä korkealle ja säteilemään vapaaseen tilaan
+- ❌ d) sillä on kapea suuntakuvio ja suuri vahvistus
+
+**Perustelu:** GP on ympärisäteilevä, joten sitä ei tarvitse kääntää. Se on pienikokoinen, joten sen saa asennettua esimerkiksi katolle vapaaseen tilaan. Sen vahvistus on pieni, eikä sillä ole kapeaa suuntakuviota (impedanssi noin 36 Ω, ks. 56011).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
+
 ### 56057. Koaksiaalikaapelia käytettäessä pyritään mahdollisimman pieneen seisovan aallon suhteeseen (SWR), jotta
 - ❌ a) heijastushäviöt saadaan maksimoitua
 - ✅ b) häviöt kaapelissa saadaan minimoitua
@@ -1475,6 +1535,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 17.).
 
+### 56066. Gammasyötössä on oltava
+- ✅ a) galvaaninen yhteys gamma- ja syöttöelementin välillä
+- ❌ b) galvaaninen yhteys gammaelementistä koaksiaalikaapelin sisäjohtimeen
+- ❌ c) syöttöjohtona aina 75-ohminen koaksiaalikaapeli
+- ❌ d) aina puolen aallon mittainen syötettävä elementti
+
+**Perustelu:** Gammasauva liitetään syöttöelementtiin säädettävällä oikosululla (galvaaninen yhteys). Koaksiaalikaapelin sisäjohdin kytketään gammasauvaan sarjakondensaattorin kautta, joka kumoaa induktiivisen reaktanssin. Gammasyötöllä voidaan sovittaa esimerkiksi 50 Ω, ja se on epäsymmetrinen (vrt. 56042 ja 56067).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
+
 ### 56067. Hairpin-syötössä
 - ❌ a) yagi-antennin suuntaajat eivät ole galvaanisesti kiinni puomissa
 - ❌ b) tehonkesto on vain 100 W
@@ -1496,6 +1566,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 4.).
 
 ## 57000 Radioaaltojen eteneminen
+
+### 57002. Ionosfäärin kerrokset
+- ✅ a) vaikuttavat kaikilla HF-alueilla pidettäviin radioyhteyksiin
+- ❌ b) vaikuttavat ensisijaisesti yli 432 MHz:n taajuusalueilla pidettävien kaukoyhteyksien (DX) syntyyn
+- ✅ c) vaihtelevat vuorokauden aikojen mukaan
+- ❌ d) johtuvat auringon vetovoimasta
+
+**Perustelu:** Ionosfääri syntyy, kun auringon UV- ja röntgensäteily ionisoi yläilmakehää. Siksi kerrokset vaihtelevat vuorokauden ajan, vuodenajan ja auringonpilkkujakson mukaan (ks. 57010 ja 57017). HF-yhteydet perustuvat ionosfääriin, mutta UHF-signaalit kulkevat sen läpi (ks. 57005).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
 
 ### 57004. VHF-alueella kaukoyhteyksiä (Distant X; DX) voidaan saada
 - ✅ a) meteoriheijastuksen (meteor scatter) avulla
@@ -1659,6 +1739,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Signaali voi saapua sekä lyhyttä että pitkää tietä, ja kahden reitin aikaero kuuluu kaikuna. Suunta-antenni vaimentaa toisen reitin. SWR ei riipu antennin suuntaavuudesta.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 9.).
+
+### 57026. Kaukoyhteyksien saamiseksi HF-alueella on
+- ❌ a) käytettävä mahdollisimman suurta lähetystehoa
+- ❌ b) käytettävä suunta-antenneja
+- ✅ c) tunnettava radioaaltojen etenemisominaisuudet eri olosuhteissa
+- ❌ d) seurattava jatkuvasti päivitettyjä DX-vihjeitä
+
+**Perustelu:** Avaimen mukaan ainoa välttämättömyys on tuntea eteneminen: mikä alue on auki mihinkin aikaan ja kelin mukaan. Teho, suunta-antenni ja DX-vihjeet auttavat (ks. 57025), mutta ilman niitäkin saa kaukoyhteyksiä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 22.).
 
 ### 57028. Kuuheijastusyhteyksiä (Earth-Moon-Earth; EME) käytettäessä
 - ✅ a) kuulee oman signaalin kaiun ja se on osoitus laitteiden toimintakunnosta
