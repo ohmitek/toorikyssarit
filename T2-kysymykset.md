@@ -356,6 +356,16 @@ sivut myös kuvina [sivu 1](kuvat/sivu-1.png) (kuvat 2-1 … 3-9) ja [sivu 2](ku
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 3.).
 
+### 53036. Akkuja sarjaan kytkettäessä
+- ✅ a) akuilla on oltava sama kapasiteetti (Ah)
+- ❌ b) kasvaa niiden kuormitettavuus eli virranantokyky
+- ❌ c) voidaan myös niitä käyttävät laitteet, kuten esimerkiksi erilaiset radiolaitteet kytkeä sarjaan johtimien jännitehäviön pienentämiseksi
+- ❌ d) on kytkimen oltava kaksinapaista tyyppiä
+
+**Perustelu:** Sarjaankytkennässä jännitteet summautuvat, mutta kaikkien akkujen läpi kulkee sama virta. Pienempikapasiteettinen akku tyhjenisi ensin ja voisi vaurioitua, joten kapasiteettien on oltava samat. Virranantokyky kasvaa rinnankytkennässä eikä sarjaankytkennässä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 21.).
+
 ## 54000 Vastaanottimet
 
 ### 54004. Suurtaajuusvahvistimen tehtävä vastaanottimessa on
@@ -448,6 +458,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** P = 1 mW × 10^(7/10) = 1 mW × 5,0 = 5 mW. Muistisääntö: 3 dB on kaksinkertainen ja 10 dB kymmenkertainen teho, joten 7 dB = 10 dB − 3 dB eli 10 / 2 = 5 kertaa.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 6.).
+
+### 54015. Häiriönpoistimen (Noise Blanker) tehtävänä on vaimentaa
+- ✅ a) pulssimaisia häiriöitä
+- ✅ b) häiriöitä
+- ❌ c) voimakkaiden asemien aiheuttamia keskinäismodulaatiohäiriöitä
+- ❌ d) vasta-aseman liiallisesta modulaatiosta aiheutuvia häiriöitä
+
+**Perustelu:** Noise blanker katkaisee vastaanottimen signaalitien lyhyiden häiriöpulssien ajaksi, esimerkiksi auton sytytyksen tai sähköaitojen pulssien aikana. Keskinäismodulaatio ja toisen aseman yliohjaus ovat signaalin sisäisiä häiriöitä, joita se ei poista (vrt. 54013 imupiiri ja 54038 vaimennin).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 21.).
 
 ### 54017. Taajuudelle 24,9 MHz viritetyn supervastaanottimen oskillaattoritaajuus on 33,9 MHz ja välitaajuus on 9,0 MHz. Peilitaajuus on
 - ❌ a) 15,9 MHz
@@ -1151,6 +1171,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 5.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 11.). Vaihtoehto e lisätty.
 
+### 56019. Antennin suuntakuvio riippuu
+- ✅ a) antennin vahvistuksesta
+- ✅ b) elementtien välisestä etäisyydestä
+- ❌ c) antennin ja syöttöjohdon välisestä sovituksesta
+- ❌ d) käytetystä lähetystehosta
+
+**Perustelu:** Vahvistus ja suuntakuvio liittyvät toisiinsa: mitä kapeampi keila, sitä suurempi vahvistus. Elementtien välit muokkaavat kuviota (ks. 56007). Sovitus vaikuttaa vain siihen, kuinka paljon tehoa antenniin menee, eikä teho muuta kuvion muotoa.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 21.).
+
 ### 56020. Antenninvirityslaite
 - ❌ a) säätää antennin ja syöttöjohdon välisen seisovan aallon suhteen (SWR) nollaan
 - ✅ b) voi vaimentaa signaalia 10 % (A = 0,5 dB)
@@ -1577,12 +1607,14 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 - ✅ e) maksimien väli on noin 11 vuotta
 - ❌ f) maksimin aikana ei voi saada päivisin yhteyksiä 1,8 MHz:n radioamatöörialueella
 - ✅ g) määrää kuvataan auringonpilkkuluvulla, jonka englanninkielinen nimi on Sun Spot Number
+- ❌ h) esiintymistiheyden mitta on pilkkumaksimi
 
-**Perustelu:** Auringonpilkkujakso on noin 11 vuotta, joten minimistä maksimiin kuluu noin 5–6 vuotta. Maksimin aikana voimakas ionisaatio avaa 21–28 MHz:n alueet, mutta minimin aikana ne ovat usein kiinni (vrt. 57020). Solar Flux (10,7 cm:n radiovuo) on auringon aktiivisuuden mittari eikä jakson nimi. Pilkkujen määrää kuvataan auringonpilkkuluvulla (Sun Spot Number, SSN). Maksimien väli on noin 11 vuotta, mutta minimistä maksimiin on vain puolet siitä (a väärin, e oikein). D-kerros vaimentaa 1,8 MHz:ä päivällä aina (ks. 57013), mutta avaimen mukaan väite "ei voi saada yhteyksiä" on liian ehdoton.
+**Perustelu:** Auringonpilkkujakso on noin 11 vuotta, joten minimistä maksimiin kuluu noin 5–6 vuotta. Maksimin aikana voimakas ionisaatio avaa 21–28 MHz:n alueet, mutta minimin aikana ne ovat usein kiinni (vrt. 57020). Solar Flux (10,7 cm:n radiovuo) on auringon aktiivisuuden mittari eikä jakson nimi. Pilkkujen määrää kuvataan auringonpilkkuluvulla (Sun Spot Number, SSN), joten esiintymistiheyden mitta ei ole "pilkkumaksimi". Maksimien väli on noin 11 vuotta, mutta minimistä maksimiin on vain puolet siitä (a väärin, e oikein). D-kerros vaimentaa 1,8 MHz:ä päivällä aina (ks. 57013), mutta avaimen mukaan väite "ei voi saada yhteyksiä" on liian ehdoton.
 Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 13.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 19.). Vaihtoehdot e, f ja g lisätty.
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 21.). Vaihtoehto h lisätty.
 
 ### 57019. SHF-alueen työskentelyssä
 - ✅ a) voidaan käyttää paraboloidisella heijastimella varustettua antennia
