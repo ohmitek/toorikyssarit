@@ -598,6 +598,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 4.).
 
+### 54029. Kaksoissupervastaanottimessa
+- ❌ a) ei tarvita suurtaajuusvahvistinta
+- ✅ b) ensimmäinen välitaajuus on suurempi kuin toinen välitaajuus
+- ✅ c) peilitaajuudella esiintyvä signaali on tehokkaasti vaimennettu
+- ✅ d) voi esiintyä oskillaattorien taajuuksien sekoitustuloksena syntyviä 'vihellyksiä'
+
+**Perustelu:** Korkea ensimmäinen välitaajuus antaa hyvän peilitaajuusvaimennuksen, ja matala toinen välitaajuus hyvän selektiivisyyden (ks. 54035). Useampi oskillaattori tarkoittaa enemmän sekoitustuloksia, jotka voivat kuulua vihellyksinä (ks. 54034). Suurtaajuusvahvistinta tarvitaan silti herkkyyden vuoksi (ks. 54004).
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 25.).
+
 ### 54033. Supervastaanottimen peilitaajuusvaimennus määräytyy lähinnä
 - ✅ a) suurtaajuusvahvistimen kaistanleveyden perusteella
 - ❌ b) välitaajuusvahvistusasteiden lukumäärän perusteella
@@ -996,6 +1006,20 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla. S
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 9.).
 
+### 55046. SSB-lähettimessä suodattimen keskitaajuus on 9 MHz ja kaistanleveys on 2,7 kHz. Sekoitusoskillaattori toimii taajuudella 5,25 MHz. Kantoaalto-oskillaattorin kiteen taajuus on 8 998,5 kHz. Lähetystaajuudet sekä vastaava sivukaista ovat
+- ✅ a) 3 748,5 kHz ja LSB
+- ❌ b) 3 748,5 kHz ja USB
+- ❌ c) 14 248,5 kHz ja LSB
+- ✅ d) 14 248,5 kHz ja USB
+
+**Perustelu:** Suodattimen päästökaista on 8998,65–9001,35 kHz, ja kantoaalto (8998,5 kHz) on sen alareunan alapuolella. Läpi pääsee siis ylempi sivukaista (USB), ja se on 9 MHz:n välitaajuudella. Sekoitus 5,25 MHz:n kanssa tuottaa kaksi tulosta:
+- Summataajuus 8998,5 + 5250 = 14 248,5 kHz säilyttää sivukaistan, joten se on USB.
+- Erotustaajuus 8998,5 − 5250 = 3748,5 kHz kääntää spektrin, joten se on LSB (ks. 55029).
+
+Tämä on syy siihen, että 80 m:llä käytetään LSB:tä ja 20 m:llä USB:tä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 25.).
+
 ### 55047. Lähettimen sähkötysmerkkien nousu- ja laskuajat
 - ✅ a) voidaan asetella avainsuodattimen komponenttien arvoilla
 - ❌ b) vaikuttavat päätevahvistimen hyötysuhteeseen
@@ -1379,6 +1403,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 **Perustelu:** Yagin elementit ovat noin λ/2 pitkiä eivätkä lähes aallonpituuden mittaisia, kuten quadin silmukat. Puomin pituus määrää vahvistuksen (ks. 56007), ja elementtien välit vaikuttavat syöttöimpedanssiin. Quadilla on yleensä noin 1–2 dB enemmän vahvistusta kuin yhtä monielementtisellä yagilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 9.).
+
+### 56035. Avojohdolle on ominaista, että
+- ✅ a) se ei säteile HF-alueilla merkittävästi
+- ✅ b) sen ominaisimpedanssiin vaikuttaa johtimien välinen etäisyys
+- ❌ c) sen voi asentaa peltikatolle, jos johtimet on eristetty
+- ✅ d) se vaatii symmetrisen virityslaitteen
+
+**Perustelu:** Avojohdon johtimissa kulkevat yhtä suuret ja vastakkaissuuntaiset virrat, joten niiden kentät kumoavat toisensa (ks. 56037). Ominaisimpedanssi riippuu johtimien välistä ja paksuudesta (ks. 56032). Johto on symmetrinen, joten se tarvitsee symmetrisen virittimen (ks. 56027). Kenttä ulottuu johdon ympärille, joten lähellä oleva metalli, kuten peltikatto, epäsymmetroi sen. Vrt. koaksiaalikaapeli 56016.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 25.).
 
 ### 56037. Totta on, että
 - ✅ a) antennia ei tarvitse mitoittaa tarkasti tietylle taajuudelle, ellei aio työskennellä yksinomaan tällä taajuudella
@@ -1815,6 +1849,16 @@ Vaihtoehtojoukko vaihtelee: sama kysymys on tullut vastaan eri vaihtoehdoilla.
 
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 4.).
 ✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 15.). Vaihtoehdot e ja f lisätty.
+
+### 57024. Ionosfäärihyppyä käytettäessä
+- ✅ a) auttaa hämärän rajan (Grey Line) esiintymisajankohdan seuraaminen alemmilla lyhytaaltotaajuuksilla kaukoyhteyksien saamista
+- ❌ b) yhteys voidaan aina saada tarkasti isoympyrää pitkin
+- ✅ c) yhteyden Suomesta Australiaan voi saada 14 MHz:n alueella jopa muutaman watin teholla ja pystyantennilla (GP)
+- ❌ d) on antennin korkeussuuntainen kääntäminen (tilt) ehdoton edellytys kaukoyhteyksien saamiselle
+
+**Perustelu:** Hämärän rajalla D-kerros on jo kadonnut, mutta F-kerros on vielä voimakas, joten alemmilla alueilla syntyy hyviä DX-yhteyksiä. Hyvällä kelillä 20 m:n alueella pääsee toiselle puolelle maapalloa pienellä teholla. Signaali voi poiketa isoympyrästä, esimerkiksi sironnan tai ionosfäärin kallistumien vuoksi. Korotussäätöä (tilt) tarvitaan EME:ssä (ks. 57028), ei HF-DX:ssä.
+
+✔ Tarkistettu virallisesta avaimesta (koe 2026-12-23, 25.).
 
 ### 57025. Kaukoyhteyksiä (Distant X; DX) pidettäessä on suuntaavasta antennista hyötyä, koska
 - ❌ a) saadaan pienempi seisovan aallon suhde (SWR)
